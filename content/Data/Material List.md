@@ -1,0 +1,107 @@
+---
+title: Material List
+tags: [data]
+---
+
+> [!info] Generated automatically
+> This page is generated from the server configs. The values are the defaults; single values may be adjusted on the live server.
+
+Refined, compressed and special materials. Explanation: [[Refined and Compressed]].
+
+| Material | Rarity | Skill | Description |
+|---|---|---|---|
+| Bastion Armor Plate | Rare | Combat | Layered plates of bone and flesh. |
+| Compressed Acacia Log | Rare | Foraging | Compressed from 1,600 Acacia Log. |
+| Compressed Bamboo | Rare | Foraging | Compressed from 6,400 Bamboo. |
+| Compressed Beetroot | Rare | Farming | Compressed from 3,200 Beetroot. |
+| Compressed Birch Log | Rare | Foraging | Compressed from 1,600 Birch Log. |
+| Compressed Bone | Rare | Combat | Compressed from 20 Refined Bone. |
+| Compressed Brown Mushroom | Rare | Farming | Compressed from 3,200 Brown Mushroom. |
+| Compressed Carrot | Rare | Farming | Compressed from 6,400 Carrot. |
+| Compressed Cherry Log | Rare | Foraging | Compressed from 1,600 Cherry Log. |
+| Compressed Coal | Rare | Mining | Compressed from 1,600 Coal. |
+| Compressed Cobblestone | Rare | Mining | Compressed from 3,200 Cobblestone. |
+| Compressed Cocoa Beans | Rare | Farming | Compressed from 3,200 Cocoa Beans. |
+| Compressed Crimson Stem | Rare | Foraging | Compressed from 1,600 Crimson Stem. |
+| Compressed Dark Oak Log | Rare | Foraging | Compressed from 1,600 Dark Oak Log. |
+| Compressed Feather | Rare | Farming | Compressed from 20 Refined Feathers. |
+| Compressed Jungle Log | Rare | Foraging | Compressed from 1,600 Jungle Log. |
+| Compressed Leather | Rare | Combat | Compressed from 20 Refined Leather. |
+| Compressed Mangrove Log | Rare | Foraging | Compressed from 1,600 Mangrove Log. |
+| Compressed Melon Slice | Rare | Farming | Compressed from 6,400 Melon Slice. |
+| Compressed Nether Wart | Rare | Farming | Compressed from 3,200 Nether Wart. |
+| Compressed Oak Log | Rare | Foraging | Compressed from 1,600 Oak Log. |
+| Compressed Pale Oak Log | Rare | Foraging | Compressed from 1,600 Pale Oak Log. |
+| Compressed Porkchop | Rare | Farming | Compressed from 20 Refined Porkchop. |
+| Compressed Potato | Rare | Farming | Compressed from 6,400 Potato. |
+| Compressed Pumpkin | Rare | Farming | Compressed from 1,600 Pumpkin. |
+| Compressed Rabbit Hide | Rare | Farming | Compressed from 20 Refined Rabbit Hide. |
+| Compressed Red Mushroom | Rare | Farming | Compressed from 3,200 Red Mushroom. |
+| Compressed Spruce Log | Rare | Foraging | Compressed from 1,600 Spruce Log. |
+| Compressed Sugar Cane | Rare | Farming | Compressed from 3,200 Sugar Cane. |
+| Compressed Warped Stem | Rare | Foraging | Compressed from 1,600 Warped Stem. |
+| Compressed Wheat | Rare | Farming | Compressed from 3,200 Wheat. |
+| Compressed Wool | Rare | Farming | Compressed from 20 Refined Wool. |
+| Geode Shard | Legendary | Mining | Found deep inside ore veins. |
+| Heartwood | Epic | Foraging | The living core of an old tree. |
+| Paragon Crest | Epic | Combat | Taken from a fallen boss. |
+| Refined Acacia Log | Uncommon | Foraging | Compressed from 80 Acacia Log. |
+| Refined Armadillo Scute | Uncommon | Mining | Compressed from 40 Armadillo Scutes. |
+| Refined Bamboo | Uncommon | Foraging | Compressed from 320 Bamboo. |
+| Refined Beef | Uncommon | Farming | Compressed from 160 Raw Beef. |
+| Refined Beetroot | Uncommon | Farming | Compressed from 160 Beetroot. |
+| Refined Beetroot Seeds | Uncommon | Farming | Compressed from 160 Beetroot Seeds. Saves space and sells well to the Farmer. |
+| Refined Birch Log | Uncommon | Foraging | Compressed from 80 Birch Log. |
+| Refined Blaze Rod | Uncommon | Combat | Compressed from 80 Blaze Rods. |
+| Refined Bone | Uncommon | Combat | Compressed from 5 Bone. |
+| Refined Brown Mushroom | Uncommon | Farming | Compressed from 160 Brown Mushroom. |
+| Refined Carrot | Uncommon | Farming | Compressed from 320 Carrot. |
+| Refined Cherry Log | Uncommon | Foraging | Compressed from 80 Cherry Log. |
+| Refined Chicken | Uncommon | Farming | Compressed from 160 Raw Chicken. |
+| Refined Coal | Uncommon | Mining | Compressed from 80 Coal. |
+| Refined Cobblestone | Uncommon | Mining | Compressed from 160 Cobblestone. |
+| Refined Cocoa Beans | Uncommon | Farming | Compressed from 160 Cocoa Beans. |
+| Refined Copper Ingot | Uncommon | Mining | Compressed from 160 Copper Ingot. |
+| Refined Crimson Stem | Uncommon | Foraging | Compressed from 80 Crimson Stem. |
+| Refined Dark Oak Log | Uncommon | Foraging | Compressed from 80 Dark Oak Log. |
+| Refined Diamond | Uncommon | Mining | Compressed from 5 Diamond. |
+| Refined Egg | Uncommon | Farming | Compressed from 144 Eggs. Used to hatch pets. |
+| Refined Emerald | Uncommon | Mining | Compressed from 5 Emerald. |
+| Refined Ender Pearl | Uncommon | Combat | Compressed from 5 Ender Pearl. |
+| Refined Feather | Uncommon | Foraging | Compressed from 160 Feathers. |
+| Refined Glass | Uncommon | Mining | Compressed from 160 Glass. |
+| Refined Gold Ingot | Uncommon | Mining | Compressed from 25 Gold Ingot. |
+| Refined Gravel | Uncommon | Mining | Compressed from 160 Gravel. |
+| Refined Iron Ingot | Uncommon | Mining | Compressed from 40 Iron Ingot. |
+| Refined Jungle Log | Uncommon | Foraging | Compressed from 80 Jungle Log. |
+| Refined Lapis Lazuli | Uncommon | Mining | Compressed from 80 Lapis Lazuli. |
+| Refined Leather | Uncommon | Combat | Compressed from 5 Leather. |
+| Refined Mangrove Log | Uncommon | Foraging | Compressed from 80 Mangrove Log. |
+| Refined Melon Seeds | Uncommon | Farming | Compressed from 160 Melon Seeds. Saves space and sells well to the Farmer. |
+| Refined Melon Slice | Uncommon | Farming | Compressed from 320 Melon Slice. |
+| Refined Mutton | Uncommon | Farming | Compressed from 160 Raw Mutton. |
+| Refined Nether Wart | Uncommon | Farming | Compressed from 160 Nether Wart. |
+| Refined Oak Log | Uncommon | Foraging | Compressed from 80 Oak Log. |
+| Refined Pale Oak Log | Uncommon | Foraging | Compressed from 80 Pale Oak Log. |
+| Refined Porkchop | Uncommon | Farming | Compressed from 160 Porkchop. |
+| Refined Potato | Uncommon | Farming | Compressed from 320 Potato. |
+| Refined Pumpkin | Uncommon | Farming | Compressed from 80 Pumpkin. |
+| Refined Pumpkin Seeds | Uncommon | Farming | Compressed from 160 Pumpkin Seeds. Saves space and sells well to the Farmer. |
+| Refined Quartz | Uncommon | Mining | Compressed from 40 Quartz. |
+| Refined Rabbit Hide | Uncommon | Farming | Compressed from 160 Rabbit Hide. |
+| Refined Red Mushroom | Uncommon | Farming | Compressed from 160 Red Mushroom. |
+| Refined Redstone | Uncommon | Mining | Compressed from 80 Redstone. |
+| Refined Rotten Flesh | Uncommon | Combat | Compressed from 5 Rotten Flesh. |
+| Refined Sand | Uncommon | Mining | Compressed from 160 Sand. |
+| Refined Sculk | Uncommon | Mining | Compressed from 160 Sculk. |
+| Refined Seeds | Uncommon | Farming | Compressed from 160 Wheat Seeds. Saves space and sells well to the Farmer. |
+| Refined Spider Eye | Uncommon | Combat | Compressed from 5 Spider Eye. |
+| Refined Spruce Log | Uncommon | Foraging | Compressed from 80 Spruce Log. |
+| Refined String | Uncommon | Combat | Compressed from 5 String. |
+| Refined Sugar Cane | Uncommon | Farming | Compressed from 160 Sugar Cane. |
+| Refined Torchflower Seeds | Uncommon | Farming | Compressed from 80 Torchflower Seeds. |
+| Refined Warped Stem | Uncommon | Foraging | Compressed from 80 Warped Stem. |
+| Refined Wheat | Uncommon | Farming | Compressed from 160 Wheat. |
+| Refined Wool | Uncommon | Farming | Compressed from 160 Wool. |
+| Resonant Geode | Mythic | Mining | Eight shards, bound into one. |
+| Verdant Seed | Epic | Farming | A seed that never stops growing. |

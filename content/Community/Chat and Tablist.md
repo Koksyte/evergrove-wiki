@@ -1,0 +1,13 @@
+---
+title: Chat and Tablist
+tags: [community]
+---
+
+## Chat
+Chat goes across all servers. Format: `[Level] Name: message`, the level in the color of your [[Server Level]], the name in your rank color, with your guild tag in front if you have one.
+
+## Tablist
+The tablist shows the players of the whole network: you at the very top, then your [[Friends]], then everyone else by level. Plus info like skills, coins and the server address.
+
+## Scoreboard
+On the right of your screen you see your most important values depending on the server, for example coins, level and quests.
