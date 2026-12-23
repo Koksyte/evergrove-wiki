@@ -8,7 +8,7 @@ Pets follow you as a floating head, give stats and have perks. Manage them with 
 ## Leveling
 - A pet gets **100% of the XP of its skill** (a mining pet from mining XP, for example) and **25% of the XP of all other skills**.
 - It goes up to **level 100**.
-- **XP for the step to level n** (Common): **3.75 × n^1.2**. Level 100 needs about 43,000 XP in total.
+- **XP for the step to level n** (Common): **3.75 × n^1.7**. Level 20 needs about 4,800 XP in total, level 50 about 55,000 and level 100 about 354,000. With focused mining in the [[Farm World]] that is roughly 45 minutes to level 20, 8.5 hours to level 50 and 55 hours to level 100.
 
 ## Stats and perks
 - Stats grow per level, for example +0.25 Mining Speed per level.
