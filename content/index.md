@@ -11,7 +11,7 @@ Welcome to the **Evergrove** wiki (`mc.evergrove.eu`). This is where you find ou
 > [!warning] Work in progress
 > Evergrove is still in active development. Content on the server often changes faster than this wiki is updated, so some values or features may already be different in game.
 >
-> **Wiki last updated:** 23 December 2026, 04:30 (CET)
+> **Wiki last updated:** 25 December 2026, 04:45 (CET)
 
 > [!info] Textures wanted: looking for artists
 > All custom items currently use vanilla Minecraft textures. If you'd like to contribute textures, we'd be very happy to hear from you. The infrastructure for a network-wide resource pack is already in place.

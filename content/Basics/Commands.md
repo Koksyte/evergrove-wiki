@@ -10,6 +10,7 @@ All player commands. Many menus can also be opened through NPCs in the lobby.
 |---|---|
 | `/guide`, `/tutorial` | "Server Progression" introduction |
 | `/wiki` | link to this wiki |
+| `/ranks` (`/store`) | link to the store |
 | `/profile` | [[Profiles]] |
 | `/stats` | your [[Stats]] |
 | `/skills` | [[Skills]] and [[Server Level]] |

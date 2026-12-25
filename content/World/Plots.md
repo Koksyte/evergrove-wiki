@@ -19,7 +19,7 @@ On Survival, your plot belongs to you: only you and your members can build, brea
 | `/plot trust <name>`, `/plot untrust <name>` | members who may build with you |
 | `/plot neighbor <name>`, `/plot unneighbor <name>` | player may claim right next to your plot, without building here |
 | `/plot guild`, `/plot unguild` | give the plot to your [[Guilds|guild]] or take it back |
-| `/plot fly` | fly on plots where you can build |
+| `/plot fly` | fly on plots where you can build (VIP) |
 
 - **Seeing the border:** on your own plot you always see its border as white particles.
 - **TNT** only destroys blocks inside plots, not in the wilderness.

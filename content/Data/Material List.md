@@ -12,33 +12,62 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 |---|---|---|---|
 | Bastion Armor Plate | Rare | Combat | Layered plates of bone and flesh. |
 | Compressed Acacia Log | Rare | Foraging | Compressed from 1,600 Acacia Log. |
+| Compressed Armadillo Scute | Rare | Mining | Compressed from 800 Armadillo Scutes. |
 | Compressed Bamboo | Rare | Foraging | Compressed from 6,400 Bamboo. |
+| Compressed Beef | Rare | Farming | Compressed from 3,200 Raw Beef. |
 | Compressed Beetroot | Rare | Farming | Compressed from 3,200 Beetroot. |
+| Compressed Beetroot Seeds | Rare | Farming | Compressed from 3,200 Beetroot Seeds. |
 | Compressed Birch Log | Rare | Foraging | Compressed from 1,600 Birch Log. |
+| Compressed Blaze Rod | Rare | Combat | Compressed from 1,600 Blaze Rods. |
 | Compressed Bone | Rare | Combat | Compressed from 20 Refined Bone. |
 | Compressed Brown Mushroom | Rare | Farming | Compressed from 3,200 Brown Mushroom. |
 | Compressed Carrot | Rare | Farming | Compressed from 6,400 Carrot. |
 | Compressed Cherry Log | Rare | Foraging | Compressed from 1,600 Cherry Log. |
+| Compressed Chicken | Rare | Farming | Compressed from 3,200 Raw Chicken. |
 | Compressed Coal | Rare | Mining | Compressed from 1,600 Coal. |
 | Compressed Cobblestone | Rare | Mining | Compressed from 3,200 Cobblestone. |
 | Compressed Cocoa Beans | Rare | Farming | Compressed from 3,200 Cocoa Beans. |
+| Compressed Copper Ingot | Rare | Mining | Compressed from 3,200 Copper Ingot. |
 | Compressed Crimson Stem | Rare | Foraging | Compressed from 1,600 Crimson Stem. |
 | Compressed Dark Oak Log | Rare | Foraging | Compressed from 1,600 Dark Oak Log. |
+| Compressed Diamond | Rare | Mining | Compressed from 100 Diamond. |
+| Compressed Egg | Rare | Farming | Compressed from 2,880 Eggs. |
+| Compressed Emerald | Rare | Mining | Compressed from 100 Emerald. |
+| Compressed Ender Pearl | Rare | Combat | Compressed from 100 Ender Pearl. |
 | Compressed Feather | Rare | Farming | Compressed from 20 Refined Feathers. |
+| Compressed Glass | Rare | Mining | Compressed from 3,200 Glass. |
+| Compressed Gold Ingot | Rare | Mining | Compressed from 500 Gold Ingot. |
+| Compressed Gravel | Rare | Mining | Compressed from 3,200 Gravel. |
+| Compressed Iron Ingot | Rare | Mining | Compressed from 800 Iron Ingot. |
 | Compressed Jungle Log | Rare | Foraging | Compressed from 1,600 Jungle Log. |
+| Compressed Lapis Lazuli | Rare | Mining | Compressed from 1,600 Lapis Lazuli. |
 | Compressed Leather | Rare | Combat | Compressed from 20 Refined Leather. |
 | Compressed Mangrove Log | Rare | Foraging | Compressed from 1,600 Mangrove Log. |
+| Compressed Melon Seeds | Rare | Farming | Compressed from 3,200 Melon Seeds. |
 | Compressed Melon Slice | Rare | Farming | Compressed from 6,400 Melon Slice. |
+| Compressed Mutton | Rare | Farming | Compressed from 3,200 Raw Mutton. |
 | Compressed Nether Wart | Rare | Farming | Compressed from 3,200 Nether Wart. |
 | Compressed Oak Log | Rare | Foraging | Compressed from 1,600 Oak Log. |
 | Compressed Pale Oak Log | Rare | Foraging | Compressed from 1,600 Pale Oak Log. |
 | Compressed Porkchop | Rare | Farming | Compressed from 20 Refined Porkchop. |
 | Compressed Potato | Rare | Farming | Compressed from 6,400 Potato. |
 | Compressed Pumpkin | Rare | Farming | Compressed from 1,600 Pumpkin. |
+| Compressed Pumpkin Seeds | Rare | Farming | Compressed from 3,200 Pumpkin Seeds. |
+| Compressed Quartz | Rare | Mining | Compressed from 800 Quartz. |
+| Compressed Rabbit | Rare | Farming | Compressed from 3,200 Raw Rabbit. |
+| Compressed Rabbit Foot | Rare | Farming | Compressed from 1,600 Rabbit's Feet. |
 | Compressed Rabbit Hide | Rare | Farming | Compressed from 20 Refined Rabbit Hide. |
 | Compressed Red Mushroom | Rare | Farming | Compressed from 3,200 Red Mushroom. |
+| Compressed Redstone | Rare | Mining | Compressed from 1,600 Redstone. |
+| Compressed Rotten Flesh | Rare | Combat | Compressed from 100 Rotten Flesh. |
+| Compressed Sand | Rare | Mining | Compressed from 3,200 Sand. |
+| Compressed Sculk | Rare | Mining | Compressed from 3,200 Sculk. |
+| Compressed Seeds | Rare | Farming | Compressed from 3,200 Wheat Seeds. |
+| Compressed Spider Eye | Rare | Combat | Compressed from 100 Spider Eye. |
 | Compressed Spruce Log | Rare | Foraging | Compressed from 1,600 Spruce Log. |
+| Compressed String | Rare | Combat | Compressed from 100 String. |
 | Compressed Sugar Cane | Rare | Farming | Compressed from 3,200 Sugar Cane. |
+| Compressed Torchflower Seeds | Rare | Farming | Compressed from 1,600 Torchflower Seeds. |
 | Compressed Warped Stem | Rare | Foraging | Compressed from 1,600 Warped Stem. |
 | Compressed Wheat | Rare | Farming | Compressed from 3,200 Wheat. |
 | Compressed Wool | Rare | Farming | Compressed from 20 Refined Wool. |
@@ -68,7 +97,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Refined Egg | Uncommon | Farming | Compressed from 144 Eggs. Used to hatch pets. |
 | Refined Emerald | Uncommon | Mining | Compressed from 5 Emerald. |
 | Refined Ender Pearl | Uncommon | Combat | Compressed from 5 Ender Pearl. |
-| Refined Feather | Uncommon | Foraging | Compressed from 160 Feathers. |
+| Refined Feather | Uncommon | Farming | Compressed from 160 Feathers. |
 | Refined Glass | Uncommon | Mining | Compressed from 160 Glass. |
 | Refined Gold Ingot | Uncommon | Mining | Compressed from 25 Gold Ingot. |
 | Refined Gravel | Uncommon | Mining | Compressed from 160 Gravel. |
@@ -88,6 +117,8 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Refined Pumpkin | Uncommon | Farming | Compressed from 80 Pumpkin. |
 | Refined Pumpkin Seeds | Uncommon | Farming | Compressed from 160 Pumpkin Seeds. Saves space and sells well to the Farmer. |
 | Refined Quartz | Uncommon | Mining | Compressed from 40 Quartz. |
+| Refined Rabbit | Uncommon | Farming | Compressed from 160 Raw Rabbit. |
+| Refined Rabbit Foot | Uncommon | Farming | Compressed from 80 Rabbit's Feet. |
 | Refined Rabbit Hide | Uncommon | Farming | Compressed from 160 Rabbit Hide. |
 | Refined Red Mushroom | Uncommon | Farming | Compressed from 160 Red Mushroom. |
 | Refined Redstone | Uncommon | Mining | Compressed from 80 Redstone. |
