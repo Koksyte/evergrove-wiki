@@ -14,4 +14,5 @@ tags: [combat]
 
 ## Graves
 - A gravestone with your head stands at the place of death for 3 minutes.
+- If you fall into the void, it stands on the nearest island, and in lava on the nearest shore. With no ground nearby, your items go straight to the Gravedigger.
 - At the **Gravedigger** (`/graves` or at the NPC) you buy back lost items, within **48 hours**.

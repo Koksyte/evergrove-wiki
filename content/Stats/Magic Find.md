@@ -44,6 +44,6 @@ The drop chance of a set bonus is multiplied directly. A 0.2% Geode Shard chance
 | **Clover Talisman** / **Clover Ring** | +3 / +6, only the higher one counts |
 | **Phantom** pet | +0.075 per level, from level 40 +5 at night (times the rarity multiplier) |
 
-For **treasure finds** only, enchants on the tool in your hand count as well, +2 per level each: Geologist (pickaxe) and Archaeologist (shovel) for Mining, Woodland Luck (axe) for Foraging, Green Thumb (hoe) for Farming.
+For **treasure finds** only, enchants on the tool in your hand count as well, +2 per level each: Geologist (pickaxe) and Archaeologist (shovel) for Mining, Woodland Luck (axe) for Woodchopping, Green Thumb (hoe) for Farming.
 
 More about lootboxes, treasure finds and components: [[Loot and Treasure]].

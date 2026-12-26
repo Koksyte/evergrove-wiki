@@ -16,10 +16,10 @@ All pets with stats and perks. Explanation: [[Pets]].
 | Bat | Common | Mining | Melon Slice | Mining Speed +0.2/Level, Speed +0.1/Level |
 | Armadillo | Common | Mining | Beetroot | Mining Fortune +0.2/Level, Defense +0.3/Level |
 | Warden | Common | Mining | Brown Mushroom | Mining Fortune +0.4/Level, Health +0.5/Level |
-| Ocelot | Common | Foraging | Cocoa Beans | Foraging Fortune +0.15/Level, Speed +0.15/Level |
-| Fox | Common | Foraging | Carrot | Foraging Fortune +0.2/Level, Speed +0.2/Level |
-| Parrot | Common | Foraging | Wheat | Sweep +0.025/Level, Foraging Fortune +0.15/Level |
-| Panda | Common | Foraging | Bamboo | Foraging Fortune +0.35/Level, Health +0.4/Level |
+| Ocelot | Common | Woodchopping | Cocoa Beans | Woodchopping Fortune +0.15/Level, Speed +0.15/Level |
+| Fox | Common | Woodchopping | Carrot | Woodchopping Fortune +0.2/Level, Speed +0.2/Level |
+| Parrot | Common | Woodchopping | Wheat | Sweep +0.025/Level, Woodchopping Fortune +0.15/Level |
+| Panda | Common | Woodchopping | Bamboo | Woodchopping Fortune +0.35/Level, Health +0.4/Level |
 | Rabbit | Common | Farming | Carrot | Farming Fortune +0.2/Level, Speed +0.15/Level |
 | Bee | Common | Farming | Sugar Cane | Farming Fortune +0.25/Level |
 | Mooshroom | Common | Farming | Red Mushroom | Farming Fortune +0.25/Level, Health +0.3/Level |
@@ -42,14 +42,14 @@ All pets with stats and perks. Explanation: [[Pets]].
 | Warden | 1 | Deep Sense | +30% Mining Fortune below Y 0. |
 | Warden | 40 | Silence | Mobs only notice you within 8 blocks. |
 | Warden | 80 | Ancient | +15% Mining XP. |
-| Ocelot | 1 | Light Paws | +10% Foraging XP. |
-| Fox | 1 | Sly Instinct | 10% chance per felled log to gain +50 Foraging Fortune on that block. |
+| Ocelot | 1 | Light Paws | +10% Woodchopping XP. |
+| Fox | 1 | Sly Instinct | 10% chance per felled log to gain +50 Woodchopping Fortune on that block. |
 | Fox | 40 | Forest Runner | +20 Speed in forest biomes. |
 | Parrot | 1 | Chatter | +5% XP for all Proficiencies. |
 | Parrot | 40 | Flock | Players within 10 blocks get +2.5% XP. |
-| Panda | 1 | Bamboo Lover | Pet Foraging Fortune counts twice on Jungle Log and Bamboo. |
+| Panda | 1 | Bamboo Lover | Pet Woodchopping Fortune counts twice on Jungle Log and Bamboo. |
 | Panda | 40 | Rooted | +1 Sweep per collection tier of the log you are chopping. |
-| Panda | 80 | Old Grove | +15% Foraging XP. |
+| Panda | 80 | Old Grove | +15% Woodchopping XP. |
 | Rabbit | 1 | Hop | +10% Farming XP. |
 | Bee | 1 | Pollination | Crops within 8 blocks grow 20% faster. |
 | Bee | 40 | Buzz | +10 Speed on farmland. |

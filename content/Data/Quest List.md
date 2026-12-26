@@ -34,7 +34,7 @@ All 5 in one day: +5 lootbox keys.
 | Common | Farming Grind I | Earn 1,000 Farming XP |
 | Common | Potato Apprentice | Collect 256 Potatoes |
 | Common | Web Cutter I | Kill 25 Spiders |
-| Common | Foraging Grind I | Earn 1,000 Foraging XP |
+| Common | Woodchopping Grind I | Earn 1,000 Woodchopping XP |
 | Common | Beetroot Apprentice | Collect 192 Beetroots |
 | Common | Sticky Situation I | Kill 25 Slimes |
 | Common | Combat Grind I | Earn 1,000 Combat XP |
@@ -75,7 +75,7 @@ All 5 in one day: +5 lootbox keys.
 | Uncommon | Potato Journeyman | Collect 640 Potatoes |
 | Uncommon | Web Cutter II | Kill 62 Spiders |
 | Uncommon | Nether Miner II | Break 1,280 Netherrack |
-| Uncommon | Foraging Grind II | Earn 2,500 Foraging XP |
+| Uncommon | Woodchopping Grind II | Earn 2,500 Woodchopping XP |
 | Uncommon | Beetroot Journeyman | Collect 480 Beetroots |
 | Uncommon | Defuser II | Kill 38 Creepers |
 | Uncommon | Leaf Blower II | Break 640 Leaves |
@@ -115,7 +115,7 @@ All 5 in one day: +5 lootbox keys.
 | Rare | Potato Expert | Collect 1,280 Potatoes |
 | Rare | Web Cutter III | Kill 125 Spiders |
 | Rare | Nether Miner III | Break 2,560 Netherrack |
-| Rare | Foraging Grind III | Earn 5,000 Foraging XP |
+| Rare | Woodchopping Grind III | Earn 5,000 Woodchopping XP |
 | Rare | Beetroot Expert | Collect 960 Beetroots |
 | Rare | Defuser III | Kill 75 Creepers |
 | Rare | Void Miner III | Break 1,920 End Stone |
@@ -155,7 +155,7 @@ All 5 in one day: +5 lootbox keys.
 | Epic | Pumpkin Master | Collect 1,152 Pumpkins |
 | Epic | Witch Hunt IV | Kill 45 Witches |
 | Epic | Void Miner IV | Break 3,456 End Stone |
-| Epic | Foraging Grind IV | Earn 9,000 Foraging XP |
+| Epic | Woodchopping Grind IV | Earn 9,000 Woodchopping XP |
 | Epic | Sugar Master | Collect 2,304 Sugar Cane |
 | Epic | Hot Jelly IV | Kill 180 Magma Cubes |
 | Epic | Debris Hunter IV | Break 18 Ancient Debris |
@@ -195,7 +195,7 @@ All 5 in one day: +5 lootbox keys.
 | Legendary | Sugar Legend | Collect 3,840 Sugar Cane |
 | Legendary | Skull Hunter V | Kill 150 Wither Skeletons |
 | Legendary | Obsidian Breaker V | Break 240 Obsidian |
-| Legendary | Foraging Grind V | Earn 15,000 Foraging XP |
+| Legendary | Woodchopping Grind V | Earn 15,000 Woodchopping XP |
 | Legendary | Wart Legend | Collect 3,840 Nether Wart |
 | Legendary | Boar Hunt V | Kill 150 Hoglins |
 | Legendary | Crystal Clear V | Break 120 Amethyst Clusters |

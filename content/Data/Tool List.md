@@ -10,14 +10,14 @@ All tools, weapons and bows. Explanation: [[Tools]], [[Weapons and Bows]].
 
 | Item | Rarity | Type | Stats | Description |
 |---|---|---|---|---|
-| Golden Axe | Common | Axe | +2 Sweep, +10 Foraging Fortune |  |
-| Lumberjack's Axe | Common | Axe | +10 Foraging Fortune |  |
-| Feller's Axe | Uncommon | Axe | +4 Sweep, +20 Foraging Fortune | ABILITY · RIGHT CLICK Timberfall Your next 3 trees fall completely. Cooldown: 60s |
+| Golden Axe | Common | Axe | +2 Sweep, +10 Woodchopping Fortune |  |
+| Lumberjack's Axe | Common | Axe | +10 Woodchopping Fortune |  |
+| Feller's Axe | Uncommon | Axe | +4 Sweep, +20 Woodchopping Fortune | ABILITY · RIGHT CLICK Timberfall Your next 3 trees fall completely. Cooldown: 60s |
 | Gourd Dicer | Uncommon | Axe | +60 Pumpkin Fortune, +60 Melon Fortune, +2 Gourd Sweep | +60 Farming Fortune on Pumpkin and Melon. Breaks Pumpkins and Melons in a 5x5 area. 1% chance to drop a Refined piece instead of the normal drop. |
-| Woodsman's Axe | Uncommon | Axe | +5 Sweep, +30 Foraging Fortune |  |
-| Grovewarden Axe | Rare | Axe | +9 Sweep, +50 Foraging Fortune | +1 Foraging Fortune per Collection tier of the felled wood (max +35). |
+| Woodsman's Axe | Uncommon | Axe | +5 Sweep, +30 Woodchopping Fortune |  |
+| Grovewarden Axe | Rare | Axe | +9 Sweep, +50 Woodchopping Fortune | +1 Woodchopping Fortune per Collection tier of the felled wood (max +35). |
 | Raider's Axe | Rare | Axe | +60 Damage, +20 Strength | +1 Strength per 1,000 logs in all wood Collections (max +80). |
-| Timberline Axe | Epic | Axe | +20 Sweep, +20 Foraging Fortune | GROWTH +1 Sweep for every 250 logs felled with this axe (max 100 Sweep). |
+| Timberline Axe | Epic | Axe | +20 Sweep, +20 Woodchopping Fortune | GROWTH +1 Sweep for every 250 logs felled with this axe (max 100 Sweep). |
 | Bow | Common | Bow | +20 Damage |  |
 | Thornwood Shortbow | Uncommon | Bow | +30 Damage, +10 Strength | ABILITY · PASSIVE Quickdraw Fires instantly on right click, always at full power. 0.4s between shots |
 | Frostbite Bow | Rare | Bow | +55 Damage, +20 Strength | ABILITY · PASSIVE Frostbite Hits slow the target by 60% for 3s. Every 5th hit freezes it for 2s. |

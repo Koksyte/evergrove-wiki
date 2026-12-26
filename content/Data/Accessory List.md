@@ -22,14 +22,14 @@ All accessories. Explanation: [[Accessories]].
 | Combat Compactor | Uncommon | Accessory |  | Automatically compacts combat drops into refined items. Left-click in inventory to configure! Right-click while holding it to configure! |
 | Ember Ward | Uncommon | Accessory |  | Fire and lava damage -30%. |
 | Farming Compactor | Uncommon | Accessory |  | Automatically compacts farming materials into refined items. Left-click in inventory to configure! Right-click while holding it to configure! |
-| Foraging Compactor | Uncommon | Accessory |  | Automatically compacts foraging materials into refined items. Left-click in inventory to configure! Right-click while holding it to configure! |
 | Heart Locket | Uncommon | Accessory | +2 Health Regen |  |
 | Mining Compactor | Uncommon | Accessory |  | Automatically compacts mining materials into refined items. Left-click in inventory to configure! Right-click while holding it to configure! |
 | Night Owl Charm | Uncommon | Accessory |  | Grants Night Vision in darkness. |
 | Scarecrow Charm | Uncommon | Accessory |  | Farmland is never trampled. +5 Speed on farmland. |
 | Speed Ring | Uncommon | Accessory | +6 Speed |  |
 | Undead Ring | Uncommon | Accessory |  | Damage from undead -10%. +5% Damage against undead. |
-| Woodcutter's Ring | Uncommon | Accessory | +10 Foraging Fortune |  |
+| Woodchopping Compactor | Uncommon | Accessory |  | Automatically compacts woodchopping materials into refined items. Left-click in inventory to configure! Right-click while holding it to configure! |
+| Woodcutter's Ring | Uncommon | Accessory | +10 Woodchopping Fortune |  |
 | Bloodfang Ring | Rare | Accessory | +5 Strength | Heals 1% of max Health per kill. |
 | Clover Ring | Rare | Accessory | +6 Magic Find |  |
 | Geode Ring | Rare | Accessory |  | +10 Fortune on Diamond, Emerald, Lapis, Redstone and Quartz. |

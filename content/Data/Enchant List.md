@@ -26,7 +26,6 @@ Up to level 5 in the enchanter, higher levels through books and the anvil. ⭐ =
 | Feather Falling | 4 | Boots |  | Less fall damage |
 | First Strike | 5 | Sword |  | +% damage on the first hit |
 | Flame | 1 | Bow |  | Arrows set targets on fire |
-| Foraging Wisdom | 5 | Axe |  | +3 Foraging Wisdom per level |
 | Forest Spirit ⭐ | 5 | Axe |  | % chance to fell the whole tree |
 | Geologist | 7 | Pickaxe |  | + Magic Find for mining treasure |
 | Green Thumb | 7 | Hoe |  | + Magic Find for farming treasure |
@@ -41,7 +40,7 @@ Up to level 5 in the enchanter, higher levels through books and the anvil. ⭐ =
 | Looting | 7 | Sword |  | +10 Combat Fortune per level |
 | Luck | 7 | Sword, Bow, Wand |  | +2 Magic Find per level |
 | Luck of the Sea | 3 | Fishing Rod |  | Better fishing loot |
-| Lumberjack | 7 | Axe |  | +8 Foraging Fortune per level |
+| Lumberjack | 7 | Axe |  | +8 Woodchopping Fortune per level |
 | Lure | 3 | Fishing Rod |  | Fish bite faster |
 | Mending Touch | 5 | Wand |  | +% healing from abilities |
 | Mining Wisdom | 5 | Pickaxe, Shovel |  | +3 Mining Wisdom per level |
@@ -68,4 +67,5 @@ Up to level 5 in the enchanter, higher levels through books and the anvil. ⭐ =
 | Volley ⭐ | 5 | Bow |  | % chance to shoot two extra arrows |
 | Wide Swing | 5 | Axe |  | +1 Sweep per level |
 | Wisdom ⭐ | 5 | Sword, Bow, Wand, Pickaxe, Axe, Shovel, Hoe, Shears, Fishing Rod, Helmet, Chestplate, Leggings, Boots |  | +% XP for this item's proficiency |
-| Woodland Luck | 7 | Axe |  | + Magic Find for foraging treasure |
+| Woodchopping Wisdom | 5 | Axe |  | +3 Woodchopping Wisdom per level |
+| Woodland Luck | 7 | Axe |  | + Magic Find for woodchopping treasure |

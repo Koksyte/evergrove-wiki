@@ -9,7 +9,7 @@ There are five skills (proficiencies). Each goes up to **level 50**. Overview in
 |---|---|---|
 | **Mining** | breaking stone and ores | +5 Mining Fortune |
 | **Farming** | harvesting crops, melons, pumpkins, sugar cane, cactus | +5 Farming Fortune |
-| **Foraging** | chopping wood | +5 Foraging Fortune |
+| **Woodchopping** | chopping wood | +5 Woodchopping Fortune |
 | **Combat** | killing mobs, see [[Mob Strength]] | |
 | **Building** | placing blocks on plots where you can build | |
 

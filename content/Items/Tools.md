@@ -6,7 +6,7 @@ tags: [items]
 Custom tools have their own stats like Mining Speed, Fortune and Sweep. Each one belongs to a skill.
 
 - **Pickaxes** for [[Skills|Mining]]: Mining Speed and Mining Fortune. Some pickaxes have their own mining tier (the Starter Pickaxe mines like a stone pickaxe, for example).
-- **Axes** for Foraging: Foraging Fortune and Sweep (whole trunks at once).
+- **Axes** for Woodchopping: Woodchopping Fortune and Sweep (whole trunks at once).
 - **Hoes** for Farming: Farming Fortune, Farming Sweep and replanting. Special hoes give Fortune on one crop only.
 - **Shovels**: Excavating Fortune on sand and gravel.
 

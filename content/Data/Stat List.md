@@ -20,7 +20,7 @@ All stats with their base value without gear. Explanation: [[Stats]].
 | ⸕ Mining Speed | `mining_speed` | 0 |
 | ☘ Mining Fortune | `mining_fortune` | 0 |
 | ☘ Farming Fortune | `farming_fortune` | 0 |
-| ☘ Foraging Fortune | `foraging_fortune` | 0 |
+| ☘ Woodchopping Fortune | `foraging_fortune` | 0 |
 | ☘ Combat Fortune | `combat_fortune` | 0 |
 | ☘ Gold Fortune | `gold_fortune` | 0 |
 | ☘ Leaf Fortune | `leaf_fortune` | 0 |
@@ -37,7 +37,7 @@ All stats with their base value without gear. Explanation: [[Stats]].
 | ❣ Health Regen | `health_regen` | 0 |
 | ☯ Mining Wisdom | `mining_wisdom` | 0 |
 | ☯ Farming Wisdom | `farming_wisdom` | 0 |
-| ☯ Foraging Wisdom | `foraging_wisdom` | 0 |
+| ☯ Woodchopping Wisdom | `foraging_wisdom` | 0 |
 | ∮ Sweep | `sweep` | 0 |
 | ❋ Farming Sweep | `farming_sweep` | 0 |
 | ❋ Gourd Sweep | `gourd_sweep` | 0 |

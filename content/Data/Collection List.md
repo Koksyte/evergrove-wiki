@@ -73,18 +73,6 @@ Explanation: [[Collections]].
 | Sugar Cane | Farming | Sugar Cane |
 | Wheat | Farming | Wheat |
 | Wool | Farming | White Wool |
-| Acacia Log | Foraging | Acacia Log |
-| Bamboo | Foraging | Bamboo |
-| Birch Log | Foraging | Birch Log |
-| Cherry Log | Foraging | Cherry Log |
-| Crimson Stem | Foraging | Crimson Stem |
-| Dark Oak Log | Foraging | Dark Oak Log |
-| Jungle Log | Foraging | Jungle Log |
-| Mangrove Log | Foraging | Mangrove Log |
-| Oak Log | Foraging | Oak Log |
-| Pale Oak Log | Foraging | Pale Oak Log |
-| Spruce Log | Foraging | Spruce Log |
-| Warped Stem | Foraging | Warped Stem |
 | Coal | Mining | Coal |
 | Cobblestone | Mining | Cobblestone |
 | Copper | Mining | Raw Copper, Copper Ingot |
@@ -98,3 +86,15 @@ Explanation: [[Collections]].
 | Quartz | Mining | Quartz |
 | Redstone | Mining | Redstone |
 | Sand | Mining | Sand, Red Sand |
+| Acacia Log | Woodchopping | Acacia Log |
+| Bamboo | Woodchopping | Bamboo |
+| Birch Log | Woodchopping | Birch Log |
+| Cherry Log | Woodchopping | Cherry Log |
+| Crimson Stem | Woodchopping | Crimson Stem |
+| Dark Oak Log | Woodchopping | Dark Oak Log |
+| Jungle Log | Woodchopping | Jungle Log |
+| Mangrove Log | Woodchopping | Mangrove Log |
+| Oak Log | Woodchopping | Oak Log |
+| Pale Oak Log | Woodchopping | Pale Oak Log |
+| Spruce Log | Woodchopping | Spruce Log |
+| Warped Stem | Woodchopping | Warped Stem |

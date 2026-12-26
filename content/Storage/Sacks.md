@@ -8,9 +8,9 @@ Sacks pick up items automatically and save space. Overview: `/sacks`.
 ## Kinds
 | Sack | What goes in |
 |---|---|
-| **Mining Sack** | stone, ores and ingots |
+| **Mining Sack** | stone, gravel, flint, netherrack, ores and ingots |
 | **Farming Sack** | crops, seeds, sugar cane, cactus, eggs |
-| **Foraging Sack** | logs, sticks, apples |
+| **Woodchopping Sack** | logs, sticks, apples |
 | **Combat Sack** | mob drops like bones, string, gunpowder, leather, arrows |
 | **Accessory Bag** | [[Accessories]] (each kind once) |
 | **Sack of Sacks** | other sacks |

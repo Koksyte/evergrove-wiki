@@ -180,9 +180,9 @@ Per level: **+5 Farming Fortune**
 | Sugar Cane | Breaking | 2 |
 | Cactus | Breaking | 2 |
 
-## Foraging
+## Woodchopping
 
-Per level: **+5 Foraging Fortune**
+Per level: **+5 Woodchopping Fortune**
 
 | Level | XP for this level | Total XP | Coins on level-up |
 |---|---|---|---|
@@ -237,7 +237,7 @@ Per level: **+5 Foraging Fortune**
 | 49 | 25,310 | 489,710 | 44,000 |
 | 50 | 26,141 | 515,851 | 45,000 |
 
-### XP sources: Foraging
+### XP sources: Woodchopping
 
 | Block / mob | Action | XP |
 |---|---|---|

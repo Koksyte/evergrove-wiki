@@ -37,12 +37,12 @@ Drops from Legendary upward are announced in chat.
 
 ## Treasure finds
 
-Every block and every ripe crop that gives Mining, Foraging or Farming XP has a **0.01% (1 in 10,000)** chance to find something from the table of that skill. Magic Find here = your Magic Find plus treasure enchants on the tool in your hand (see [[Enchant List]]). Finds from Epic upward are announced.
+Every block and every ripe crop that gives Mining, Woodchopping or Farming XP has a **0.01% (1 in 10,000)** chance to find something from the table of that skill. Magic Find here = your Magic Find plus treasure enchants on the tool in your hand (see [[Enchant List]]). Finds from Epic upward are announced.
 
 | Skill | Table |
 |---|---|
 | Mining | `mining_treasure` |
-| Foraging | `foraging_treasure` |
+| Woodchopping | `foraging_treasure` |
 | Farming | `farming_treasure` |
 
 ## Set component drops
@@ -251,7 +251,7 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 | Swift Pick VII (book) | 1 | Mythic | 0.006 | 0.003% (1 in 33,443) | 0.0086% (1 in 11,618) | 0.015% (1 in 6,483) |
 | Resonant Geode | 1 | Mythic | 0.005 | 0.0025% (1 in 40,131) | 0.0072% (1 in 13,942) | 0.013% (1 in 7,779) |
 
-## Foraging treasure finds (`foraging_treasure`)
+## Woodchopping treasure finds (`foraging_treasure`)
 
 **Chance per rarity**
 

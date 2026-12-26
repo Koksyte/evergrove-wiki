@@ -22,10 +22,10 @@ In the lobby, opened with keys (see [[Lootboxes and Keys]]). Every open draws se
 Finds from Legendary upward are announced in chat.
 
 ## 2. Treasure finds
-Every block and every ripe crop that gives Mining, Foraging or Farming XP has a **1 in 10,000** chance for a treasure find. Each skill has its own table:
+Every block and every ripe crop that gives Mining, Woodchopping or Farming XP has a **1 in 10,000** chance for a treasure find. Each skill has its own table:
 
 - **Mining:** refined ores, books for Prospector, Swift Pick, Geologist, Excavator, Efficiency, plus Geode Shard, Resonant Geode and the ultimates Vein Breaker and Wisdom.
-- **Foraging:** refined wood, books for Lumberjack, Woodland Luck, Power Strike, Efficiency, plus Heartwood and the ultimate Forest Spirit.
+- **Woodchopping:** refined wood, books for Lumberjack, Woodland Luck, Power Strike, Efficiency, plus Heartwood and the ultimate Forest Spirit.
 - **Farming:** refined crops, books for Harvesting, Green Thumb, Farming Wisdom, plus Verdant Seed and the ultimate Bountiful.
 
 Magic Find here is your own plus the treasure enchants on your tool (Geologist, Archaeologist, Woodland Luck, Green Thumb, +2 per level each). Finds from Epic upward are announced.
