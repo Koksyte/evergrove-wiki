@@ -30,7 +30,7 @@ Rolled in this order:
 |---|---|---|
 | **Sea creature** | 5% | open water only, half as often on plots, never in the lobby |
 | **Treasure** | 2% | open water only |
-| **Sea materials** | 15% of the rest | prismarine, coral, clay, ink and more |
+| **Sea materials** | 15% of the rest | prismarine, coral, clay, ink, string and more. The Driftwood Rod gets 20% and much more string for your first recipes |
 | **Fish** | the rest | depends on place, time and weather |
 
 **Open water** means about 5x5 blocks of water around your bobber with nothing in the way.

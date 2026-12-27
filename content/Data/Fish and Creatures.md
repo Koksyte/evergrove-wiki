@@ -72,7 +72,7 @@ Weight: how often a fish bites compared to the others that can bite at your spot
 | Bog Squid | 4-10x Ink Sac, 1-3x Glow Ink Sac (20%) |
 | Drowned Deckhand | 8-20x Raw Copper, 8-24x Spruce Planks, 1x Nautilus Shell (5%) |
 | Reef Stalker | 12-28x Prismarine Shard, 6-16x Prismarine Crystals, 1x Refined Prismarine Shard (8%) |
-| Tide Witch | 6-14x Experience Bottle, 4-8x Clover Bait (50%), 4-8x Golden Bait (30%), 2-4x Abyss Bait (10%) |
+| Tide Witch | 6-14x Enchanted Bottle, 1x Grand Enchanted Bottle (3%), 4-8x Clover Bait (50%), 4-8x Golden Bait (30%), 2-4x Abyss Bait (10%) |
 | Drowned Captain | 2-5x Refined Gold Ingot, 2-4x Refined Copper Ingot, 1x Angler IV (book) (10%), 1x Luck of the Sea V (book) (6%), 1x Abyssal Pearl (4%), 1x Captain's Compass (2%) |
 | Abyssal Warden | 1x Abyssal Pearl, 1x Abyssal Pearl (30%), 1x Compressed Prismarine Crystals (40%), 1x Angler V (book) (15%), 1x Twin Hook I (book) ⭐ (4%), 1x Warden's Eye (8%) |
 

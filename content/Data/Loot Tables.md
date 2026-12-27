@@ -90,7 +90,7 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Experience Bottle | 8-16 | Uncommon | 30 | 4.46% | 3.62% | 2.63% |
+| Enchanted Bottle | 8-16 | Uncommon | 30 | 4.46% | 3.62% | 2.63% |
 | Ender Pearl | 4-8 | Uncommon | 20 | 2.98% | 2.42% | 1.75% |
 | Refined Birch Log | 1-2 | Uncommon | 20 | 2.98% | 2.42% | 1.75% |
 | Refined Bone | 1-2 | Uncommon | 20 | 2.98% | 2.42% | 1.75% |
@@ -126,7 +126,7 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 | Compressed Spruce Log | 1 | Rare | 8 | 1.19% | 1.93% | 2.81% |
 | Compressed Sugar Cane | 1 | Rare | 8 | 1.19% | 1.93% | 2.81% |
 | Compressed Wheat | 1 | Rare | 8 | 1.19% | 1.93% | 2.81% |
-| Enchanted Bottle | 1 | Rare | 8 | 1.19% | 1.93% | 2.81% |
+| Enchanted Bottle | 16-32 | Rare | 8 | 1.19% | 1.93% | 2.81% |
 | Echo Shard | 1 | Rare | 6 | 0.89% | 1.45% | 2.11% |
 | Bastion Armor Plate | 1 | Rare | 4 | 0.6% | 0.97% | 1.4% |
 | Coast Armor Trim Smithing Template | 1 | Rare | 3 | 0.45% | 0.72% | 1.05% |
@@ -215,31 +215,65 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Common | 64.4% | 63.9% | 63.3% | 62.3% | 61.3% | 59.4% |
-| Uncommon | 33.9% | 33.6% | 33.3% | 32.8% | 32.3% | 31.2% |
-| Rare | 1.69% | 2.52% | 3.33% | 4.92% | 6.45% | 9.38% |
+| Common | 67.2% | 66.7% | 66.2% | 65.2% | 64.2% | 62.3% |
+| Uncommon | 31.2% | 31% | 30.8% | 30.3% | 29.9% | 29% |
+| Rare | 1.56% | 2.33% | 3.08% | 4.55% | 5.97% | 8.7% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Kelp | 4-12 | Common | 16 | 13.6% | 13.3% | 12.9% |
-| Clay Ball | 8-24 | Common | 14 | 11.9% | 11.7% | 11.3% |
-| Ink Sac | 2-6 | Common | 14 | 11.9% | 11.7% | 11.3% |
-| Prismarine Shard | 4-12 | Common | 14 | 11.9% | 11.7% | 11.3% |
-| Lily Pad | 1-4 | Common | 10 | 8.47% | 8.33% | 8.06% |
-| Raw Copper | 4-12 | Common | 8 | 6.78% | 6.67% | 6.45% |
-| Prismarine | 4-12 | Uncommon | 8 | 6.78% | 6.67% | 6.45% |
-| Prismarine Crystals | 2-6 | Uncommon | 8 | 6.78% | 6.67% | 6.45% |
-| Glow Ink Sac | 1-4 | Uncommon | 6 | 5.08% | 5% | 4.84% |
-| Dark Prismarine | 2-8 | Uncommon | 5 | 4.24% | 4.17% | 4.03% |
-| Sea Lantern | 1-3 | Uncommon | 3 | 2.54% | 2.5% | 2.42% |
-| Brain Coral Block | 1-4 | Uncommon | 2 | 1.69% | 1.67% | 1.61% |
-| Bubble Coral Block | 1-4 | Uncommon | 2 | 1.69% | 1.67% | 1.61% |
-| Fire Coral Block | 1-4 | Uncommon | 2 | 1.69% | 1.67% | 1.61% |
-| Horn Coral Block | 1-4 | Uncommon | 2 | 1.69% | 1.67% | 1.61% |
-| Tube Coral Block | 1-4 | Uncommon | 2 | 1.69% | 1.67% | 1.61% |
-| Nautilus Shell | 1 | Rare | 2 | 1.69% | 3.33% | 6.45% |
+| Kelp | 4-12 | Common | 16 | 12.5% | 12.3% | 11.9% |
+| Clay Ball | 8-24 | Common | 14 | 10.9% | 10.8% | 10.4% |
+| Ink Sac | 2-6 | Common | 14 | 10.9% | 10.8% | 10.4% |
+| Prismarine Shard | 4-12 | Common | 14 | 10.9% | 10.8% | 10.4% |
+| Lily Pad | 1-4 | Common | 10 | 7.81% | 7.69% | 7.46% |
+| String | 4-8 | Common | 10 | 7.81% | 7.69% | 7.46% |
+| Raw Copper | 4-12 | Common | 8 | 6.25% | 6.15% | 5.97% |
+| Prismarine | 4-12 | Uncommon | 8 | 6.25% | 6.15% | 5.97% |
+| Prismarine Crystals | 2-6 | Uncommon | 8 | 6.25% | 6.15% | 5.97% |
+| Glow Ink Sac | 1-4 | Uncommon | 6 | 4.69% | 4.62% | 4.48% |
+| Dark Prismarine | 2-8 | Uncommon | 5 | 3.91% | 3.85% | 3.73% |
+| Sea Lantern | 1-3 | Uncommon | 3 | 2.34% | 2.31% | 2.24% |
+| Brain Coral Block | 1-4 | Uncommon | 2 | 1.56% | 1.54% | 1.49% |
+| Bubble Coral Block | 1-4 | Uncommon | 2 | 1.56% | 1.54% | 1.49% |
+| Fire Coral Block | 1-4 | Uncommon | 2 | 1.56% | 1.54% | 1.49% |
+| Horn Coral Block | 1-4 | Uncommon | 2 | 1.56% | 1.54% | 1.49% |
+| Tube Coral Block | 1-4 | Uncommon | 2 | 1.56% | 1.54% | 1.49% |
+| Nautilus Shell | 1 | Rare | 2 | 1.56% | 3.08% | 5.97% |
+
+## Sea materials with the Driftwood Rod (`fishing_materials_starter`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Common | 73.4% | 73% | 72.5% | 71.6% | 70.7% | 69% |
+| Uncommon | 25.3% | 25.2% | 25% | 24.7% | 24.4% | 23.8% |
+| Rare | 1.27% | 1.89% | 2.5% | 3.7% | 4.88% | 7.14% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| String | 4-8 | Common | 40 | 25.3% | 25% | 24.4% |
+| Kelp | 4-12 | Common | 16 | 10.1% | 10% | 9.76% |
+| Clay Ball | 8-24 | Common | 14 | 8.86% | 8.75% | 8.54% |
+| Ink Sac | 2-6 | Common | 14 | 8.86% | 8.75% | 8.54% |
+| Prismarine Shard | 4-12 | Common | 14 | 8.86% | 8.75% | 8.54% |
+| Lily Pad | 1-4 | Common | 10 | 6.33% | 6.25% | 6.1% |
+| Raw Copper | 4-12 | Common | 8 | 5.06% | 5% | 4.88% |
+| Prismarine | 4-12 | Uncommon | 8 | 5.06% | 5% | 4.88% |
+| Prismarine Crystals | 2-6 | Uncommon | 8 | 5.06% | 5% | 4.88% |
+| Glow Ink Sac | 1-4 | Uncommon | 6 | 3.8% | 3.75% | 3.66% |
+| Dark Prismarine | 2-8 | Uncommon | 5 | 3.16% | 3.12% | 3.05% |
+| Sea Lantern | 1-3 | Uncommon | 3 | 1.9% | 1.88% | 1.83% |
+| Brain Coral Block | 1-4 | Uncommon | 2 | 1.27% | 1.25% | 1.22% |
+| Bubble Coral Block | 1-4 | Uncommon | 2 | 1.27% | 1.25% | 1.22% |
+| Fire Coral Block | 1-4 | Uncommon | 2 | 1.27% | 1.25% | 1.22% |
+| Horn Coral Block | 1-4 | Uncommon | 2 | 1.27% | 1.25% | 1.22% |
+| Tube Coral Block | 1-4 | Uncommon | 2 | 1.27% | 1.25% | 1.22% |
+| Nautilus Shell | 1 | Rare | 2 | 1.27% | 2.5% | 4.88% |
 
 ## Dredge (Salvage Rod) (`fishing_blocks`)
 
@@ -280,7 +314,7 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Experience Bottle | 8-24 | Uncommon | 20 | 14.5% | 13.7% | 12.3% |
+| Enchanted Bottle | 8-24 | Uncommon | 20 | 14.5% | 13.7% | 12.3% |
 | Nautilus Shell | 1-3 | Uncommon | 12 | 8.7% | 8.22% | 7.41% |
 | Refined Cod | 2-4 | Uncommon | 10 | 7.25% | 6.85% | 6.17% |
 | Refined Copper Ingot | 2-4 | Uncommon | 10 | 7.25% | 6.85% | 6.17% |
@@ -300,37 +334,39 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 5.83% | 3.9% | 2.93% | 1.96% | 1.47% | 0.98% |
-| Rare | 85.4% | 85.9% | 86.1% | 86.3% | 86.4% | 86.5% |
-| Epic | 8.74% | 10.2% | 11% | 11.8% | 12.1% | 12.5% |
+| Uncommon | 5.77% | 3.85% | 2.89% | 1.93% | 1.45% | 0.97% |
+| Rare | 84.6% | 84.8% | 84.8% | 84.9% | 84.9% | 85% |
+| Epic | 8.65% | 10.1% | 10.8% | 11.6% | 11.9% | 12.3% |
+| Legendary | 0.96% | 1.28% | 1.45% | 1.61% | 1.69% | 1.77% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Lucky Lure | 1 | Uncommon | 6 | 5.83% | 2.93% | 1.47% |
-| Compressed Cod | 1 | Rare | 8 | 7.77% | 7.82% | 7.85% |
-| Compressed Copper Ingot | 1 | Rare | 8 | 7.77% | 7.82% | 7.85% |
-| Compressed Gold Ingot | 1 | Rare | 8 | 7.77% | 7.82% | 7.85% |
-| Compressed Ink Sac | 1 | Rare | 8 | 7.77% | 7.82% | 7.85% |
-| Compressed Prismarine Shard | 1 | Rare | 8 | 7.77% | 7.82% | 7.85% |
-| Compressed Salmon | 1 | Rare | 8 | 7.77% | 7.82% | 7.85% |
-| Enchanted Bottle | 1 | Rare | 8 | 7.77% | 7.82% | 7.85% |
-| Angler IV (book) | 1 | Rare | 4 | 3.88% | 3.91% | 3.93% |
-| Bait Saver IV (book) | 1 | Rare | 4 | 3.88% | 3.91% | 3.93% |
-| Fishing Wisdom IV (book) | 1 | Rare | 4 | 3.88% | 3.91% | 3.93% |
-| Heart Of The Sea | 1 | Rare | 4 | 3.88% | 3.91% | 3.93% |
-| Luck IV (book) | 1 | Rare | 4 | 3.88% | 3.91% | 3.93% |
-| Luck of the Sea IV (book) | 1 | Rare | 4 | 3.88% | 3.91% | 3.93% |
-| Lure IV (book) | 1 | Rare | 4 | 3.88% | 3.91% | 3.93% |
-| Treasure Hunter IV (book) | 1 | Rare | 4 | 3.88% | 3.91% | 3.93% |
-| Abyss Bait | 4-8 | Epic | 3 | 2.91% | 3.67% | 4.05% |
-| Angler V (book) | 1 | Epic | 1 | 0.97% | 1.22% | 1.35% |
-| Bait Saver V (book) | 1 | Epic | 1 | 0.97% | 1.22% | 1.35% |
-| Fishing Wisdom V (book) | 1 | Epic | 1 | 0.97% | 1.22% | 1.35% |
-| Luck of the Sea V (book) | 1 | Epic | 1 | 0.97% | 1.22% | 1.35% |
-| Lure V (book) | 1 | Epic | 1 | 0.97% | 1.22% | 1.35% |
-| Trident | 1 | Epic | 1 | 0.97% | 1.22% | 1.35% |
+| Lucky Lure | 1 | Uncommon | 6 | 5.77% | 2.89% | 1.45% |
+| Compressed Cod | 1 | Rare | 8 | 7.69% | 7.71% | 7.72% |
+| Compressed Copper Ingot | 1 | Rare | 8 | 7.69% | 7.71% | 7.72% |
+| Compressed Gold Ingot | 1 | Rare | 8 | 7.69% | 7.71% | 7.72% |
+| Compressed Ink Sac | 1 | Rare | 8 | 7.69% | 7.71% | 7.72% |
+| Compressed Prismarine Shard | 1 | Rare | 8 | 7.69% | 7.71% | 7.72% |
+| Compressed Salmon | 1 | Rare | 8 | 7.69% | 7.71% | 7.72% |
+| Enchanted Bottle | 16-32 | Rare | 8 | 7.69% | 7.71% | 7.72% |
+| Angler IV (book) | 1 | Rare | 4 | 3.85% | 3.86% | 3.86% |
+| Bait Saver IV (book) | 1 | Rare | 4 | 3.85% | 3.86% | 3.86% |
+| Fishing Wisdom IV (book) | 1 | Rare | 4 | 3.85% | 3.86% | 3.86% |
+| Heart Of The Sea | 1 | Rare | 4 | 3.85% | 3.86% | 3.86% |
+| Luck IV (book) | 1 | Rare | 4 | 3.85% | 3.86% | 3.86% |
+| Luck of the Sea IV (book) | 1 | Rare | 4 | 3.85% | 3.86% | 3.86% |
+| Lure IV (book) | 1 | Rare | 4 | 3.85% | 3.86% | 3.86% |
+| Treasure Hunter IV (book) | 1 | Rare | 4 | 3.85% | 3.86% | 3.86% |
+| Abyss Bait | 4-8 | Epic | 3 | 2.88% | 3.61% | 3.98% |
+| Angler V (book) | 1 | Epic | 1 | 0.96% | 1.2% | 1.33% |
+| Bait Saver V (book) | 1 | Epic | 1 | 0.96% | 1.2% | 1.33% |
+| Fishing Wisdom V (book) | 1 | Epic | 1 | 0.96% | 1.2% | 1.33% |
+| Luck of the Sea V (book) | 1 | Epic | 1 | 0.96% | 1.2% | 1.33% |
+| Lure V (book) | 1 | Epic | 1 | 0.96% | 1.2% | 1.33% |
+| Trident | 1 | Epic | 1 | 0.96% | 1.2% | 1.33% |
+| Grand Enchanted Bottle | 1 | Legendary | 1 | 0.96% | 1.45% | 1.69% |
 
 ## Fishing treasure: Outstanding Catch (`fishing_treasure_outstanding`)
 
@@ -338,19 +374,22 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Epic | 90.1% | 88.9% | 88.4% | 88% | 87.8% | 87.6% |
-| Legendary | 9.86% | 11.1% | 11.6% | 12% | 12.2% | 12.4% |
+| Epic | 82.1% | 79.9% | 79% | 78.3% | 78% | 77.7% |
+| Legendary | 16.7% | 18.5% | 19.3% | 19.9% | 20.2% | 20.4% |
+| Mythic | 1.28% | 1.6% | 1.73% | 1.83% | 1.88% | 1.93% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Abyssal Pearl | 1 | Epic | 20 | 56.3% | 55.2% | 54.9% |
-| Luck of the Sea VI (book) | 1 | Epic | 6 | 16.9% | 16.6% | 16.5% |
-| Lure VI (book) | 1 | Epic | 6 | 16.9% | 16.6% | 16.5% |
-| Twin Hook I (book) ⭐ | 1 | Legendary | 1.5 | 4.23% | 4.97% | 5.24% |
-| Luck of the Sea VII (book) | 1 | Legendary | 1 | 2.82% | 3.31% | 3.49% |
-| Lure VII (book) | 1 | Legendary | 1 | 2.82% | 3.31% | 3.49% |
+| Abyssal Pearl | 1 | Epic | 20 | 51.3% | 49.4% | 48.7% |
+| Luck of the Sea VI (book) | 1 | Epic | 6 | 15.4% | 14.8% | 14.6% |
+| Lure VI (book) | 1 | Epic | 6 | 15.4% | 14.8% | 14.6% |
+| Grand Enchanted Bottle | 1 | Legendary | 3 | 7.69% | 8.89% | 9.3% |
+| Twin Hook I (book) ⭐ | 1 | Legendary | 1.5 | 3.85% | 4.44% | 4.65% |
+| Luck of the Sea VII (book) | 1 | Legendary | 1 | 2.56% | 2.96% | 3.1% |
+| Lure VII (book) | 1 | Legendary | 1 | 2.56% | 2.96% | 3.1% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.5 | 1.28% | 1.73% | 1.88% |
 
 ## Mining treasure finds (`mining_treasure`)
 
@@ -358,47 +397,49 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 79.7% | 72% | 65.6% | 55.7% | 48.4% | 38.3% |
-| Rare | 17.9% | 24.3% | 29.5% | 37.6% | 43.6% | 51.8% |
-| Epic | 1.99% | 3.15% | 4.1% | 5.57% | 6.65% | 8.15% |
-| Legendary | 0.32% | 0.58% | 0.79% | 1.11% | 1.36% | 1.69% |
-| Mythic | 0.0085% | 0.017% | 0.024% | 0.036% | 0.044% | 0.055% |
+| Uncommon | 79.7% | 71.9% | 65.5% | 55.6% | 48.3% | 38.3% |
+| Rare | 17.9% | 24.3% | 29.5% | 37.5% | 43.5% | 51.6% |
+| Epic | 1.99% | 3.15% | 4.09% | 5.56% | 6.64% | 8.13% |
+| Legendary | 0.36% | 0.65% | 0.88% | 1.25% | 1.52% | 1.89% |
+| Mythic | 0.011% | 0.023% | 0.033% | 0.048% | 0.059% | 0.074% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Experience Bottle | 8-16 | Uncommon | 20 | 9.97% | 8.2% | 6.05% |
-| Refined Coal | 2-4 | Uncommon | 20 | 9.97% | 8.2% | 6.05% |
-| Refined Copper Ingot | 2-4 | Uncommon | 20 | 9.97% | 8.2% | 6.05% |
-| Refined Gold Ingot | 2-4 | Uncommon | 20 | 9.97% | 8.2% | 6.05% |
-| Refined Iron Ingot | 2-4 | Uncommon | 20 | 9.97% | 8.2% | 6.05% |
-| Refined Lapis Lazuli | 2-4 | Uncommon | 20 | 9.97% | 8.2% | 6.05% |
-| Refined Quartz | 2-4 | Uncommon | 20 | 9.97% | 8.2% | 6.05% |
-| Refined Redstone | 2-4 | Uncommon | 20 | 9.97% | 8.2% | 6.05% |
-| Compressed Coal | 1 | Rare | 8 | 3.99% | 6.56% | 9.68% |
-| Compressed Cobblestone | 1 | Rare | 8 | 3.99% | 6.56% | 9.68% |
-| Efficiency IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.84% |
-| Excavator IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.84% |
-| Geologist IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.84% |
-| Prospector IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.84% |
-| Swift Pick IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.84% |
+| Enchanted Bottle | 8-16 | Uncommon | 20 | 9.96% | 8.19% | 6.04% |
+| Refined Coal | 2-4 | Uncommon | 20 | 9.96% | 8.19% | 6.04% |
+| Refined Copper Ingot | 2-4 | Uncommon | 20 | 9.96% | 8.19% | 6.04% |
+| Refined Gold Ingot | 2-4 | Uncommon | 20 | 9.96% | 8.19% | 6.04% |
+| Refined Iron Ingot | 2-4 | Uncommon | 20 | 9.96% | 8.19% | 6.04% |
+| Refined Lapis Lazuli | 2-4 | Uncommon | 20 | 9.96% | 8.19% | 6.04% |
+| Refined Quartz | 2-4 | Uncommon | 20 | 9.96% | 8.19% | 6.04% |
+| Refined Redstone | 2-4 | Uncommon | 20 | 9.96% | 8.19% | 6.04% |
+| Compressed Coal | 1 | Rare | 8 | 3.99% | 6.55% | 9.66% |
+| Compressed Cobblestone | 1 | Rare | 8 | 3.99% | 6.55% | 9.66% |
+| Efficiency IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.83% |
+| Excavator IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.83% |
+| Geologist IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.83% |
+| Prospector IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.83% |
+| Swift Pick IV (book) | 1 | Rare | 4 | 1.99% | 3.28% | 4.83% |
 | Efficiency V (book) | 1 | Epic | 0.8 | 0.4% | 0.82% | 1.33% |
 | Excavator V (book) | 1 | Epic | 0.8 | 0.4% | 0.82% | 1.33% |
 | Geologist V (book) | 1 | Epic | 0.8 | 0.4% | 0.82% | 1.33% |
 | Prospector V (book) | 1 | Epic | 0.8 | 0.4% | 0.82% | 1.33% |
 | Swift Pick V (book) | 1 | Epic | 0.8 | 0.4% | 0.82% | 1.33% |
-| Geode Shard | 1 | Legendary | 0.2 | 0.1% (1 in 1,003) | 0.25% | 0.42% |
-| Efficiency VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,508) | 0.098% (1 in 1,017) | 0.17% |
-| Excavator VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,508) | 0.098% (1 in 1,017) | 0.17% |
-| Geologist VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,508) | 0.098% (1 in 1,017) | 0.17% |
-| Prospector VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,508) | 0.098% (1 in 1,017) | 0.17% |
-| Swift Pick VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,508) | 0.098% (1 in 1,017) | 0.17% |
-| Vein Breaker I (book) ⭐ | 1 | Legendary | 0.02 | 0.01% (1 in 10,033) | 0.025% (1 in 4,066) | 0.042% (1 in 2,362) |
-| Wisdom I (book) ⭐ | 1 | Legendary | 0.02 | 0.01% (1 in 10,033) | 0.025% (1 in 4,066) | 0.042% (1 in 2,362) |
-| Prospector VII (book) | 1 | Mythic | 0.006 | 0.003% (1 in 33,443) | 0.0086% (1 in 11,618) | 0.015% (1 in 6,483) |
-| Swift Pick VII (book) | 1 | Mythic | 0.006 | 0.003% (1 in 33,443) | 0.0086% (1 in 11,618) | 0.015% (1 in 6,483) |
-| Resonant Geode | 1 | Mythic | 0.005 | 0.0025% (1 in 40,131) | 0.0072% (1 in 13,942) | 0.013% (1 in 7,779) |
+| Geode Shard | 1 | Legendary | 0.2 | 0.1% (1 in 1,004) | 0.25% | 0.42% |
+| Efficiency VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,509) | 0.098% (1 in 1,018) | 0.17% |
+| Excavator VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,509) | 0.098% (1 in 1,018) | 0.17% |
+| Geologist VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,509) | 0.098% (1 in 1,018) | 0.17% |
+| Grand Enchanted Bottle | 1 | Legendary | 0.08 | 0.04% (1 in 2,509) | 0.098% (1 in 1,018) | 0.17% |
+| Prospector VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,509) | 0.098% (1 in 1,018) | 0.17% |
+| Swift Pick VI (book) | 1 | Legendary | 0.08 | 0.04% (1 in 2,509) | 0.098% (1 in 1,018) | 0.17% |
+| Vein Breaker I (book) ⭐ | 1 | Legendary | 0.02 | 0.01% (1 in 10,037) | 0.025% (1 in 4,071) | 0.042% (1 in 2,366) |
+| Wisdom I (book) ⭐ | 1 | Legendary | 0.02 | 0.01% (1 in 10,037) | 0.025% (1 in 4,071) | 0.042% (1 in 2,366) |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.006 | 0.003% (1 in 33,457) | 0.0086% (1 in 11,630) | 0.015% (1 in 6,495) |
+| Prospector VII (book) | 1 | Mythic | 0.006 | 0.003% (1 in 33,457) | 0.0086% (1 in 11,630) | 0.015% (1 in 6,495) |
+| Swift Pick VII (book) | 1 | Mythic | 0.006 | 0.003% (1 in 33,457) | 0.0086% (1 in 11,630) | 0.015% (1 in 6,495) |
+| Resonant Geode | 1 | Mythic | 0.005 | 0.0025% (1 in 40,149) | 0.0072% (1 in 13,957) | 0.013% (1 in 7,794) |
 
 ## Woodchopping treasure finds (`foraging_treasure`)
 
@@ -406,40 +447,42 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 73.3% | 64.2% | 57.1% | 46.8% | 39.6% | 30.3% |
-| Rare | 23.5% | 30.8% | 36.5% | 44.9% | 50.7% | 58.2% |
-| Epic | 2.93% | 4.49% | 5.71% | 7.48% | 8.71% | 10.3% |
-| Legendary | 0.26% | 0.46% | 0.62% | 0.84% | 1% | 1.2% |
-| Mythic | 0.0088% | 0.017% | 0.024% | 0.034% | 0.04% | 0.049% |
+| Uncommon | 73.3% | 64.1% | 57% | 46.7% | 39.5% | 30.2% |
+| Rare | 23.5% | 30.8% | 36.5% | 44.8% | 50.5% | 58% |
+| Epic | 2.93% | 4.49% | 5.7% | 7.47% | 8.69% | 10.3% |
+| Legendary | 0.32% | 0.56% | 0.75% | 1.03% | 1.22% | 1.46% |
+| Mythic | 0.013% | 0.026% | 0.036% | 0.05% | 0.06% | 0.073% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Experience Bottle | 8-16 | Uncommon | 20 | 14.7% | 11.4% | 7.92% |
-| Refined Birch Log | 2-4 | Uncommon | 20 | 14.7% | 11.4% | 7.92% |
-| Refined Cherry Log | 2-4 | Uncommon | 20 | 14.7% | 11.4% | 7.92% |
-| Refined Oak Log | 2-4 | Uncommon | 20 | 14.7% | 11.4% | 7.92% |
-| Refined Spruce Log | 2-4 | Uncommon | 20 | 14.7% | 11.4% | 7.92% |
-| Compressed Oak Log | 1 | Rare | 8 | 5.87% | 9.14% | 12.7% |
-| Compressed Spruce Log | 1 | Rare | 8 | 5.87% | 9.14% | 12.7% |
-| Efficiency IV (book) | 1 | Rare | 4 | 2.93% | 4.57% | 6.33% |
-| Lumberjack IV (book) | 1 | Rare | 4 | 2.93% | 4.57% | 6.33% |
-| Power Strike IV (book) | 1 | Rare | 4 | 2.93% | 4.57% | 6.33% |
-| Woodland Luck IV (book) | 1 | Rare | 4 | 2.93% | 4.57% | 6.33% |
+| Enchanted Bottle | 8-16 | Uncommon | 20 | 14.7% | 11.4% | 7.9% |
+| Refined Birch Log | 2-4 | Uncommon | 20 | 14.7% | 11.4% | 7.9% |
+| Refined Cherry Log | 2-4 | Uncommon | 20 | 14.7% | 11.4% | 7.9% |
+| Refined Oak Log | 2-4 | Uncommon | 20 | 14.7% | 11.4% | 7.9% |
+| Refined Spruce Log | 2-4 | Uncommon | 20 | 14.7% | 11.4% | 7.9% |
+| Compressed Oak Log | 1 | Rare | 8 | 5.86% | 9.12% | 12.6% |
+| Compressed Spruce Log | 1 | Rare | 8 | 5.86% | 9.12% | 12.6% |
+| Efficiency IV (book) | 1 | Rare | 4 | 2.93% | 4.56% | 6.32% |
+| Lumberjack IV (book) | 1 | Rare | 4 | 2.93% | 4.56% | 6.32% |
+| Power Strike IV (book) | 1 | Rare | 4 | 2.93% | 4.56% | 6.32% |
+| Woodland Luck IV (book) | 1 | Rare | 4 | 2.93% | 4.56% | 6.32% |
 | Efficiency V (book) | 1 | Epic | 0.8 | 0.59% | 1.14% | 1.74% |
 | Heartwood | 1 | Epic | 0.8 | 0.59% | 1.14% | 1.74% |
 | Lumberjack V (book) | 1 | Epic | 0.8 | 0.59% | 1.14% | 1.74% |
 | Power Strike V (book) | 1 | Epic | 0.8 | 0.59% | 1.14% | 1.74% |
 | Woodland Luck V (book) | 1 | Epic | 0.8 | 0.59% | 1.14% | 1.74% |
-| Efficiency VI (book) | 1 | Legendary | 0.08 | 0.059% (1 in 1,705) | 0.14% | 0.22% |
-| Lumberjack VI (book) | 1 | Legendary | 0.08 | 0.059% (1 in 1,705) | 0.14% | 0.22% |
-| Power Strike VI (book) | 1 | Legendary | 0.08 | 0.059% (1 in 1,705) | 0.14% | 0.22% |
-| Woodland Luck VI (book) | 1 | Legendary | 0.08 | 0.059% (1 in 1,705) | 0.14% | 0.22% |
-| Forest Spirit I (book) ⭐ | 1 | Legendary | 0.02 | 0.015% (1 in 6,819) | 0.034% (1 in 2,919) | 0.055% (1 in 1,804) |
-| Wisdom I (book) ⭐ | 1 | Legendary | 0.02 | 0.015% (1 in 6,819) | 0.034% (1 in 2,919) | 0.055% (1 in 1,804) |
-| Lumberjack VII (book) | 1 | Mythic | 0.006 | 0.0044% (1 in 22,729) | 0.012% (1 in 8,339) | 0.02% (1 in 4,953) |
-| Woodland Luck VII (book) | 1 | Mythic | 0.006 | 0.0044% (1 in 22,729) | 0.012% (1 in 8,339) | 0.02% (1 in 4,953) |
+| Efficiency VI (book) | 1 | Legendary | 0.08 | 0.059% (1 in 1,706) | 0.14% | 0.22% |
+| Grand Enchanted Bottle | 1 | Legendary | 0.08 | 0.059% (1 in 1,706) | 0.14% | 0.22% |
+| Lumberjack VI (book) | 1 | Legendary | 0.08 | 0.059% (1 in 1,706) | 0.14% | 0.22% |
+| Power Strike VI (book) | 1 | Legendary | 0.08 | 0.059% (1 in 1,706) | 0.14% | 0.22% |
+| Woodland Luck VI (book) | 1 | Legendary | 0.08 | 0.059% (1 in 1,706) | 0.14% | 0.22% |
+| Forest Spirit I (book) ⭐ | 1 | Legendary | 0.02 | 0.015% (1 in 6,823) | 0.034% (1 in 2,923) | 0.055% (1 in 1,809) |
+| Wisdom I (book) ⭐ | 1 | Legendary | 0.02 | 0.015% (1 in 6,823) | 0.034% (1 in 2,923) | 0.055% (1 in 1,809) |
+| Lumberjack VII (book) | 1 | Mythic | 0.006 | 0.0044% (1 in 22,743) | 0.012% (1 in 8,352) | 0.02% (1 in 4,965) |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.006 | 0.0044% (1 in 22,743) | 0.012% (1 in 8,352) | 0.02% (1 in 4,965) |
+| Woodland Luck VII (book) | 1 | Mythic | 0.006 | 0.0044% (1 in 22,743) | 0.012% (1 in 8,352) | 0.02% (1 in 4,965) |
 
 ## Farming treasure finds (`farming_treasure`)
 
@@ -447,36 +490,38 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 67.8% | 58.1% | 50.8% | 40.6% | 33.8% | 25.4% |
-| Rare | 29.8% | 38.3% | 44.7% | 53.6% | 59.5% | 66.9% |
-| Epic | 2.17% | 3.25% | 4.06% | 5.2% | 5.95% | 6.9% |
-| Legendary | 0.19% | 0.33% | 0.43% | 0.57% | 0.66% | 0.78% |
-| Mythic | 0.0081% | 0.016% | 0.021% | 0.029% | 0.034% | 0.041% |
+| Uncommon | 67.8% | 58% | 50.7% | 40.5% | 33.8% | 25.3% |
+| Rare | 29.8% | 38.3% | 44.6% | 53.5% | 59.4% | 66.8% |
+| Epic | 2.17% | 3.25% | 4.06% | 5.19% | 5.94% | 6.88% |
+| Legendary | 0.24% | 0.42% | 0.55% | 0.73% | 0.85% | 1% |
+| Mythic | 0.012% | 0.023% | 0.032% | 0.044% | 0.052% | 0.061% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Experience Bottle | 8-16 | Uncommon | 20 | 13.6% | 10.2% | 6.76% |
-| Refined Carrot | 2-4 | Uncommon | 20 | 13.6% | 10.2% | 6.76% |
-| Refined Potato | 2-4 | Uncommon | 20 | 13.6% | 10.2% | 6.76% |
-| Refined Sugar Cane | 2-4 | Uncommon | 20 | 13.6% | 10.2% | 6.76% |
-| Refined Wheat | 2-4 | Uncommon | 20 | 13.6% | 10.2% | 6.76% |
-| Compressed Carrot | 1 | Rare | 8 | 5.42% | 8.13% | 10.8% |
-| Compressed Nether Wart | 1 | Rare | 8 | 5.42% | 8.13% | 10.8% |
-| Compressed Sugar Cane | 1 | Rare | 8 | 5.42% | 8.13% | 10.8% |
-| Compressed Wheat | 1 | Rare | 8 | 5.42% | 8.13% | 10.8% |
-| Farming Wisdom IV (book) | 1 | Rare | 4 | 2.71% | 4.06% | 5.41% |
-| Green Thumb IV (book) | 1 | Rare | 4 | 2.71% | 4.06% | 5.41% |
-| Harvesting IV (book) | 1 | Rare | 4 | 2.71% | 4.06% | 5.41% |
-| Farming Wisdom V (book) | 1 | Epic | 0.8 | 0.54% | 1.02% | 1.49% |
-| Green Thumb V (book) | 1 | Epic | 0.8 | 0.54% | 1.02% | 1.49% |
-| Harvesting V (book) | 1 | Epic | 0.8 | 0.54% | 1.02% | 1.49% |
-| Verdant Seed | 1 | Epic | 0.8 | 0.54% | 1.02% | 1.49% |
-| Farming Wisdom VI (book) | 1 | Legendary | 0.08 | 0.054% (1 in 1,844) | 0.12% | 0.19% |
-| Green Thumb VI (book) | 1 | Legendary | 0.08 | 0.054% (1 in 1,844) | 0.12% | 0.19% |
-| Harvesting VI (book) | 1 | Legendary | 0.08 | 0.054% (1 in 1,844) | 0.12% | 0.19% |
-| Bountiful I (book) ⭐ | 1 | Legendary | 0.02 | 0.014% (1 in 7,375) | 0.03% (1 in 3,281) | 0.047% (1 in 2,112) |
-| Wisdom I (book) ⭐ | 1 | Legendary | 0.02 | 0.014% (1 in 7,375) | 0.03% (1 in 3,281) | 0.047% (1 in 2,112) |
-| Green Thumb VII (book) | 1 | Mythic | 0.006 | 0.0041% (1 in 24,582) | 0.011% (1 in 9,375) | 0.017% (1 in 5,797) |
-| Harvesting VII (book) | 1 | Mythic | 0.006 | 0.0041% (1 in 24,582) | 0.011% (1 in 9,375) | 0.017% (1 in 5,797) |
+| Enchanted Bottle | 8-16 | Uncommon | 20 | 13.6% | 10.1% | 6.75% |
+| Refined Carrot | 2-4 | Uncommon | 20 | 13.6% | 10.1% | 6.75% |
+| Refined Potato | 2-4 | Uncommon | 20 | 13.6% | 10.1% | 6.75% |
+| Refined Sugar Cane | 2-4 | Uncommon | 20 | 13.6% | 10.1% | 6.75% |
+| Refined Wheat | 2-4 | Uncommon | 20 | 13.6% | 10.1% | 6.75% |
+| Compressed Carrot | 1 | Rare | 8 | 5.42% | 8.12% | 10.8% |
+| Compressed Nether Wart | 1 | Rare | 8 | 5.42% | 8.12% | 10.8% |
+| Compressed Sugar Cane | 1 | Rare | 8 | 5.42% | 8.12% | 10.8% |
+| Compressed Wheat | 1 | Rare | 8 | 5.42% | 8.12% | 10.8% |
+| Farming Wisdom IV (book) | 1 | Rare | 4 | 2.71% | 4.06% | 5.4% |
+| Green Thumb IV (book) | 1 | Rare | 4 | 2.71% | 4.06% | 5.4% |
+| Harvesting IV (book) | 1 | Rare | 4 | 2.71% | 4.06% | 5.4% |
+| Farming Wisdom V (book) | 1 | Epic | 0.8 | 0.54% | 1.01% | 1.49% |
+| Green Thumb V (book) | 1 | Epic | 0.8 | 0.54% | 1.01% | 1.49% |
+| Harvesting V (book) | 1 | Epic | 0.8 | 0.54% | 1.01% | 1.49% |
+| Verdant Seed | 1 | Epic | 0.8 | 0.54% | 1.01% | 1.49% |
+| Farming Wisdom VI (book) | 1 | Legendary | 0.08 | 0.054% (1 in 1,845) | 0.12% | 0.19% |
+| Grand Enchanted Bottle | 1 | Legendary | 0.08 | 0.054% (1 in 1,845) | 0.12% | 0.19% |
+| Green Thumb VI (book) | 1 | Legendary | 0.08 | 0.054% (1 in 1,845) | 0.12% | 0.19% |
+| Harvesting VI (book) | 1 | Legendary | 0.08 | 0.054% (1 in 1,845) | 0.12% | 0.19% |
+| Bountiful I (book) ⭐ | 1 | Legendary | 0.02 | 0.014% (1 in 7,379) | 0.03% (1 in 3,286) | 0.047% (1 in 2,116) |
+| Wisdom I (book) ⭐ | 1 | Legendary | 0.02 | 0.014% (1 in 7,379) | 0.03% (1 in 3,286) | 0.047% (1 in 2,116) |
+| Green Thumb VII (book) | 1 | Mythic | 0.006 | 0.0041% (1 in 24,596) | 0.011% (1 in 9,388) | 0.017% (1 in 5,809) |
+| Harvesting VII (book) | 1 | Mythic | 0.006 | 0.0041% (1 in 24,596) | 0.011% (1 in 9,388) | 0.017% (1 in 5,809) |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.006 | 0.0041% (1 in 24,596) | 0.011% (1 in 9,388) | 0.017% (1 in 5,809) |

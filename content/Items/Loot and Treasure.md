@@ -13,8 +13,8 @@ In the lobby, opened with keys (see [[Lootboxes and Keys]]). Every open draws se
 
 | Rarity | Typical loot |
 |---|---|
-| Uncommon | refined materials, XP bottles, name tag, saddle, ender pearls |
-| Rare | compressed materials, level IV books, Enchanted Bottle, music discs, trims |
+| Uncommon | refined materials, a few Enchanted Bottles, name tag, saddle, ender pearls |
+| Rare | compressed materials, level IV books, many Enchanted Bottles, music discs, trims |
 | Epic | level V books, Cultivating I, Heartwood, Verdant Seed, Paragon Crest, totem, sniffer egg |
 | Legendary | level VI books, ultimate books level I, Grand Enchanted Bottle, Geode Shard, enchanted golden apple, nether star |
 | Mythic | Mythic Enchanted Bottle, ultimate books level II, level VII books, Resonant Geode |

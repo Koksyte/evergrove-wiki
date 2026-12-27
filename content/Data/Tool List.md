@@ -25,17 +25,17 @@ All tools, weapons and bows. Explanation: [[Tools]], [[Weapons and Bows]].
 | Sunflare Bow | Epic | Bow | +70 Damage, +30 Strength | ABILITY · LEFT CLICK Flare Shot Your next arrow explodes on impact, dealing 2x weapon damage within 4 blocks and setting enemies on fire. Cooldown: 12s |
 | Field Hoe | Common | Hoe | +10 Farming Fortune, +1 Farming Sweep | Replants automatically. |
 | Harvester Hoe | Uncommon | Hoe | +30 Farming Fortune, +3 Farming Sweep | Replants automatically. |
-| Beetroot Specialist Hoe | Rare | Hoe | +100 Beetroot Fortune | +100 Beetroot Fortune, only counts on Beetroot. +2 Beetroot Fortune per further Beetroot Collection tier. Replants automatically. |
-| Cactus Specialist Hoe | Rare | Hoe | +100 Cactus Fortune | +100 Cactus Fortune, only counts on Cactus. +2 Cactus Fortune per further Cactus Collection tier. Replants automatically. Harvests whole columns and replants the lowest block. |
-| Carrot Specialist Hoe | Rare | Hoe | +100 Carrot Fortune | +100 Carrot Fortune, only counts on Carrot. +2 Carrot Fortune per further Carrot Collection tier. Replants automatically. |
-| Cocoa Specialist Hoe | Rare | Hoe | +100 Cocoa Fortune | +100 Cocoa Fortune, only counts on Cocoa. +2 Cocoa Fortune per further Cocoa Collection tier. Replants automatically. |
+| Beetroot Specialist Hoe | Rare | Hoe | +100 Beetroot Fortune | +100 Beetroot Fortune, only counts on Beetroot. +2 Beetroot Fortune per Beetroot Collection tier. Replants automatically. |
+| Cactus Specialist Hoe | Rare | Hoe | +100 Cactus Fortune | +100 Cactus Fortune, only counts on Cactus. +2 Cactus Fortune per Cactus Collection tier. Replants automatically. Harvests whole columns and replants the lowest block. |
+| Carrot Specialist Hoe | Rare | Hoe | +100 Carrot Fortune | +100 Carrot Fortune, only counts on Carrot. +2 Carrot Fortune per Carrot Collection tier. Replants automatically. |
+| Cocoa Specialist Hoe | Rare | Hoe | +100 Cocoa Fortune | +100 Cocoa Fortune, only counts on Cocoa. +2 Cocoa Fortune per Cocoa Collection tier. Replants automatically. |
 | Cultivator Hoe | Rare | Hoe | +60 Farming Fortune, +3 Farming Sweep | Replants automatically. 50% chance to apply a one-time bone meal effect to harvested crops. |
-| Melon Specialist Hoe | Rare | Hoe | +100 Melon Fortune | +100 Melon Fortune, only counts on Melon. +2 Melon Fortune per further Melon Collection tier. Replants automatically. |
-| Nether Wart Specialist Hoe | Rare | Hoe | +100 Nether Wart Fortune | +100 Nether Wart Fortune, only counts on Nether Wart. +2 Nether Wart Fortune per further Nether Wart Collection tier. Replants automatically. |
-| Potato Specialist Hoe | Rare | Hoe | +100 Potato Fortune | +100 Potato Fortune, only counts on Potato. +2 Potato Fortune per further Potato Collection tier. Replants automatically. |
-| Pumpkin Specialist Hoe | Rare | Hoe | +100 Pumpkin Fortune | +100 Pumpkin Fortune, only counts on Pumpkin. +2 Pumpkin Fortune per further Pumpkin Collection tier. Replants automatically. |
-| Sugar Cane Specialist Hoe | Rare | Hoe | +100 Sugar Cane Fortune | +100 Sugar Cane Fortune, only counts on Sugar Cane. +2 Sugar Cane Fortune per further Sugar Cane Collection tier. Replants automatically. |
-| Wheat Specialist Hoe | Rare | Hoe | +100 Wheat Fortune | +100 Wheat Fortune, only counts on Wheat. +2 Wheat Fortune per further Wheat Collection tier. Replants automatically. |
+| Melon Specialist Hoe | Rare | Hoe | +100 Melon Fortune | +100 Melon Fortune, only counts on Melon. +2 Melon Fortune per Melon Collection tier. Replants automatically. |
+| Nether Wart Specialist Hoe | Rare | Hoe | +100 Nether Wart Fortune | +100 Nether Wart Fortune, only counts on Nether Wart. +2 Nether Wart Fortune per Nether Wart Collection tier. Replants automatically. |
+| Potato Specialist Hoe | Rare | Hoe | +100 Potato Fortune | +100 Potato Fortune, only counts on Potato. +2 Potato Fortune per Potato Collection tier. Replants automatically. |
+| Pumpkin Specialist Hoe | Rare | Hoe | +100 Pumpkin Fortune | +100 Pumpkin Fortune, only counts on Pumpkin. +2 Pumpkin Fortune per Pumpkin Collection tier. Replants automatically. |
+| Sugar Cane Specialist Hoe | Rare | Hoe | +100 Sugar Cane Fortune | +100 Sugar Cane Fortune, only counts on Sugar Cane. +2 Sugar Cane Fortune per Sugar Cane Collection tier. Replants automatically. |
+| Wheat Specialist Hoe | Rare | Hoe | +100 Wheat Fortune | +100 Wheat Fortune, only counts on Wheat. +2 Wheat Fortune per Wheat Collection tier. Replants automatically. |
 | Dowsing Rod | Uncommon | Misc |  | ABILITY · RIGHT CLICK Ore Sense Ores within 12 blocks glow for 8s. Cooldown: 45s |
 | Sower's Pouch | Uncommon | Misc |  | ABILITY · RIGHT CLICK Sow Plants a 5x5 area from your inventory or sacks. Left-click in inventory to choose the seed. Cooldown: 2s |
 | Copper Pickaxe | Common | Pickaxe | +30 Mining Speed |  |
