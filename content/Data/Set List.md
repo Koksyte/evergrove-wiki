@@ -31,6 +31,13 @@ Set bonuses by number of worn pieces. Drop chances rise with [[Magic Find]]. Exp
 | Verdant | 4 | No-trample; Conditional-stats |
 | Rancher | 4 | Sneak-speed |
 | Druid | 4 | Wand-healing; Heal-aura |
+| Angler | 4 | Bait-saver |
+| Tidehunter | 2 | 0.2% chance for Abyssal Pearl from  |
+| Tidehunter | 3 | 0.35% chance for Abyssal Pearl from  |
+| Tidehunter | 4 | 0.6% chance for Abyssal Pearl from  |
+| Leviathan | 4 | 0.6% chance for Abyssal Pearl from ; Deep-luck |
+| Harpooner | 4 | Creature-damage |
+| Treasure Diver | 4 | Treasure-upgrade |
 | Vanguard | 4 | Xp-bonus |
 | Bastion | 2 | 25% chance for Paragon Crest from Wither, Ender Dragon |
 | Bastion | 3 | 50% chance for Paragon Crest from Wither, Ender Dragon |

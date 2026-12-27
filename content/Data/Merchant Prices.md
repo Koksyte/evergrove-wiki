@@ -6,7 +6,7 @@ tags: [data]
 > [!info] Generated automatically
 > This page is generated from the server configs. The values are the defaults; single values may be adjusted on the live server.
 
-Sell price = buy price × 0.5, rounded up. Explanation: [[Merchants]].
+Usually sell price = buy price × 0.5, rounded up. Baits and fish have their own sell price. Explanation: [[Merchants]].
 
 ## Miscellaneous
 
@@ -66,6 +66,55 @@ All farming resources. Up to 3 stacks per item and day. Daily limit: 192 per ite
 | Refined Beetroot Seeds | sell only | 160 |
 | Refined Melon Seeds | sell only | 320 |
 | Refined Pumpkin Seeds | sell only | 320 |
+
+## Fisher
+
+A first rod, baits and a little fish every day. Buys sea goods.
+
+| Item | Buy (coins) | Sell (coins) |
+|---|---|---|
+| Cod (64 a day) | 40 | 6 |
+| Salmon (64 a day) | 45 | 7 |
+| Pufferfish (64 a day) | 90 | 15 |
+| Tropical Fish (64 a day) | 90 | 15 |
+| Grain Bait | 8 | 1 |
+| Fish Bait | 10 | 1 |
+| Grub Bait | 10 | 1 |
+| Magnet Bait | 18 | 1 |
+| Honey Bait | 20 | 1 |
+| Glow Bait | 20 | 1 |
+| Driftwood Rod | 100 | 1 |
+| Mossback Carp | sell only | 8 |
+| Emberfin | sell only | 20 |
+| Moonlit Eel | sell only | 60 |
+| Stormscale | sell only | 60 |
+| Hollow Lanternfish | sell only | 250 |
+| Evergrove Sturgeon | sell only | 1,500 |
+| Prismarine Shard | sell only | 3 |
+| Prismarine Crystals | sell only | 4 |
+| Sea Lantern | sell only | 25 |
+| Ink Sac | sell only | 3 |
+| Glow Ink Sac | sell only | 5 |
+| Kelp | sell only | 1 |
+| Lily Pad | sell only | 2 |
+| Clay Ball | sell only | 1 |
+| Nautilus Shell | sell only | 30 |
+| Refined Cod | sell only | 480 |
+| Compressed Cod | sell only | 9,600 |
+| Refined Salmon | sell only | 560 |
+| Compressed Salmon | sell only | 11,200 |
+| Refined Pufferfish | sell only | 1,200 |
+| Compressed Pufferfish | sell only | 24,000 |
+| Refined Tropical Fish | sell only | 1,200 |
+| Compressed Tropical Fish | sell only | 24,000 |
+| Refined Prismarine Shard | sell only | 240 |
+| Compressed Prismarine Shard | sell only | 4,800 |
+| Refined Prismarine Crystals | sell only | 320 |
+| Compressed Prismarine Crystals | sell only | 6,400 |
+| Refined Ink Sac | sell only | 240 |
+| Compressed Ink Sac | sell only | 4,800 |
+| Refined Kelp | sell only | 80 |
+| Compressed Kelp | sell only | 1,600 |
 
 ## Builder
 

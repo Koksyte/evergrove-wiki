@@ -9,7 +9,7 @@ Some items have an **ability** that you trigger with right-click. It is listed i
 
 Tools and weapons have abilities too, for example:
 - **Timberfall** (Feller's Axe): the next trees fall completely.
-- Tools that break an area, like the Gourd Dicer for pumpkins and melons in a 5x5 area.
+- Tools that break an area, like the Fruit Dicer for pumpkins and melons in a 5x5 area and cocoa in a 5x5x5 area. It also cuts cactus columns in a 5x5 area and leaves the lowest block. The Cactus Specialist Hoe harvests a whole column and replants it.
 - Swords with their own abilities.
 
 Enchants can shorten cooldowns or boost healing, see [[Enchant List]].

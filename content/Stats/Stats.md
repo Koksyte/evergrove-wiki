@@ -19,6 +19,6 @@ Stats are your character's values. They come from base values, [[Server Level]],
 | ☯ **Wisdom** | More skill XP, see [[Wisdom]] |
 | ✯ **Magic Find** | Better drops and loot, see [[Magic Find]] |
 | ❣ **Health Regen** | Hit points per second |
-| ∮ **Sweep**, ❋ **Farming Sweep**, **Gourd Sweep** | Several blocks at once, see [[Tool Mechanics]] |
+| ∮ **Sweep**, ❋ **Farming Sweep**, **Fruit Sweep** | Several blocks at once, see [[Tool Mechanics]] |
 
 Vanilla armor points don't count, only Defense. All stats with base values: [[Stat List]].

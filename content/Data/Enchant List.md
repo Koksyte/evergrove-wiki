@@ -10,8 +10,10 @@ Up to level 5 in the enchanter, higher levels through books and the anvil. ⭐ =
 
 | Enchant | Max level | For | Not together with | Effect |
 |---|---|---|---|---|
+| Angler | 5 | Fishing Rod |  | +1% Sea Creature Chance per level |
 | Aqua Affinity | 1 | Helmet |  | Mine faster under water |
 | Archaeologist | 7 | Shovel |  | + Magic Find for mining treasure |
+| Bait Saver | 5 | Fishing Rod |  | % chance not to use up your bait |
 | Bane | 7 | Sword |  | +% damage against spiders and silverfish |
 | Bloodlust ⭐ | 5 | Sword |  | Every kill gives + Strength for 5s, stacks up to 10 times |
 | Bountiful ⭐ | 5 | Hoe |  | % chance to double your harvest |
@@ -25,6 +27,7 @@ Up to level 5 in the enchanter, higher levels through books and the anvil. ⭐ =
 | Farming Wisdom | 5 | Hoe |  | +3 Farming Wisdom per level |
 | Feather Falling | 4 | Boots |  | Less fall damage |
 | First Strike | 5 | Sword |  | +% damage on the first hit |
+| Fishing Wisdom | 5 | Fishing Rod |  | +3 Fishing Wisdom per level |
 | Flame | 1 | Bow |  | Arrows set targets on fire |
 | Forest Spirit ⭐ | 5 | Axe |  | % chance to fell the whole tree |
 | Geologist | 7 | Pickaxe |  | + Magic Find for mining treasure |
@@ -39,9 +42,9 @@ Up to level 5 in the enchanter, higher levels through books and the anvil. ⭐ =
 | Life Steal | 5 | Sword |  | Heals % of your max Health per hit |
 | Looting | 7 | Sword |  | +10 Combat Fortune per level |
 | Luck | 7 | Sword, Bow, Wand |  | +2 Magic Find per level |
-| Luck of the Sea | 3 | Fishing Rod |  | Better fishing loot |
+| Luck of the Sea | 7 | Fishing Rod |  | +4 Magic Find per level |
 | Lumberjack | 7 | Axe |  | +8 Woodchopping Fortune per level |
-| Lure | 3 | Fishing Rod |  | Fish bite faster |
+| Lure | 7 | Fishing Rod |  | +10 Fishing Speed per level |
 | Mending Touch | 5 | Wand |  | +% healing from abilities |
 | Mining Wisdom | 5 | Pickaxe, Shovel |  | +3 Mining Wisdom per level |
 | Power | 7 | Bow |  | +4 Damage per level |
@@ -63,6 +66,7 @@ Up to level 5 in the enchanter, higher levels through books and the anvil. ⭐ =
 | Swift Pick | 7 | Pickaxe |  | +10 Mining Speed per level |
 | Thorns | 3 | Chestplate |  | Damages attackers |
 | Treasure Hunter | 7 | Helmet |  | +2 Magic Find per level |
+| Twin Hook ⭐ | 5 | Fishing Rod |  | % chance to double your catch |
 | Vein Breaker ⭐ | 5 | Pickaxe |  | % chance to mine the whole ore vein |
 | Volley ⭐ | 5 | Bow |  | % chance to shoot two extra arrows |
 | Wide Swing | 5 | Axe |  | +1 Sweep per level |

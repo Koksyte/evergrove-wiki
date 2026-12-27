@@ -10,11 +10,14 @@ All player commands. Many menus can also be opened through NPCs in the lobby.
 |---|---|
 | `/guide`, `/tutorial` | "Server Progression" introduction |
 | `/wiki` | link to this wiki |
+| `/credits` | who made Evergrove |
 | `/ranks` (`/store`) | link to the store |
 | `/profile` | [[Profiles]] |
 | `/stats` | your [[Stats]] |
 | `/skills` | [[Skills]] and [[Server Level]] |
 | `/collections` | [[Collections]] |
+| `/fishing` (`/fishbook`) | your fish book, see [[Fishing]] |
+| `/bait` | choose your bait |
 | `/quests`, `/quests top` | [[Daily Quests]] and leaderboard |
 | `/playtime` | [[Playtime Rewards]] |
 | `/keys` | [[Lootboxes and Keys]] |

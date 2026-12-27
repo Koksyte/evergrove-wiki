@@ -3,7 +3,7 @@ title: Skills
 tags: [progression, formula]
 ---
 
-There are five skills (proficiencies). Each goes up to **level 50**. Overview in game: `/skills`.
+There are six skills (proficiencies). Each goes up to **level 50**. Overview in game: `/skills`.
 
 | Skill | XP from | Per level |
 |---|---|---|
@@ -11,6 +11,7 @@ There are five skills (proficiencies). Each goes up to **level 50**. Overview in
 | **Farming** | harvesting crops, melons, pumpkins, sugar cane, cactus | +5 Farming Fortune |
 | **Woodchopping** | chopping wood | +5 Woodchopping Fortune |
 | **Combat** | killing mobs, see [[Mob Strength]] | |
+| **Fishing** | catching fish, sea creatures and treasures, see [[Fishing]] | +0.5 Magic Find |
 | **Building** | placing blocks on plots where you can build | |
 
 The exact XP per block is in the [[Skill Tables]].

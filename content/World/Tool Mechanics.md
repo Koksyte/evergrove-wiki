@@ -10,7 +10,7 @@ With Sweep you chop several logs at once: at most as many as your Sweep value al
 - **Farming Sweep** harvests ripe crops (wheat, carrots, potatoes, beetroot, nether wart) around you, up to 4 blocks.
 - **Replanting:** harvested crops are planted again automatically, using a seed from the harvest.
 - Young, unripe plants are protected and are not broken.
-- **Gourd Sweep** breaks pumpkins and melons around you.
+- **Fruit Sweep** breaks pumpkins, melons and ripe cocoa around you, cocoa also above and below. Young cocoa stays.
 
 ## Trees
 - Leaves decay quickly after you chop a tree.

@@ -25,6 +25,8 @@ Pets start as Common and can be upgraded at the [[Anvil]]: pet on the left, favo
 | Legendary | ×1.75 | 16 compressed | 300,000 | 45 min |
 | Mythic | ×2 | 32 compressed | 1,000,000 | 120 min |
 
+Dolphin, Axolotl and Glow Squid need only a **tenth** of the food, because fish are harder to come by.
+
 The multiplier applies to all stats and perks, but also to the XP curve: higher rarities need more XP accordingly. Your XP stays, the level is recalculated.
 
 All pets with stats, perks and favorite food: [[Pet List]]. Pets also come as recipes, see [[Crafting and Recipe Book]].

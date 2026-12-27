@@ -15,6 +15,6 @@ There are **5 quests** every day, the same for all players, one per rarity from 
 
 If you finish all 5 in one day, you get **5 lootbox keys** on top, see [[Lootboxes and Keys]].
 
-Tasks are things like gathering wheat, killing zombies, mining stone or earning mining XP. All possible quests: [[Quest List]].
+Tasks are things like gathering wheat, killing zombies, mining stone, fishing or earning mining XP. All possible quests: [[Quest List]].
 
 `/quests top` shows the leaderboard for today, this week, this month and all time.

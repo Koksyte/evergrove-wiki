@@ -16,6 +16,7 @@ Example: server level 60, combat 5 → P = 30 + 7.5 = **37**.
 **Mob level = P of nearby players + zone bonus ± spread**
 
 - The nearest player within 128 blocks counts. If more players are within 32 blocks of them, the group's average counts.
+- In such a group, the weakest player sets a limit: mobs are at most **15 levels** above them. If the zone bonus is higher than 15, the limit is their P plus the zone bonus.
 - Spread: ±2 alone, ±1 in a group.
 - Without any players nearby, only the zone bonus counts.
 - The level is fixed once the mob has spawned.

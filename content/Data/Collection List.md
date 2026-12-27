@@ -60,6 +60,7 @@ Explanation: [[Collections]].
 | String | Combat | String |
 | Beetroot | Farming | Beetroot |
 | Brown Mushroom | Farming | Brown Mushroom |
+| Cactus | Farming | Cactus |
 | Carrot | Farming | Carrot |
 | Cocoa Beans | Farming | Cocoa Beans |
 | Feather | Farming | Feather |
@@ -73,6 +74,12 @@ Explanation: [[Collections]].
 | Sugar Cane | Farming | Sugar Cane |
 | Wheat | Farming | Wheat |
 | Wool | Farming | White Wool |
+| Cod | Fishing | Cod |
+| Ink Sac | Fishing | Ink Sac |
+| Prismarine | Fishing | Prismarine Shard, Prismarine Crystals |
+| Pufferfish | Fishing | Pufferfish |
+| Salmon | Fishing | Salmon |
+| Tropical Fish | Fishing | Tropical Fish |
 | Coal | Mining | Coal |
 | Cobblestone | Mining | Cobblestone |
 | Copper | Mining | Raw Copper, Copper Ingot |

@@ -22,7 +22,9 @@ All accessories. Explanation: [[Accessories]].
 | Combat Compactor | Uncommon | Accessory |  | Automatically compacts combat drops into refined items. Left-click in inventory to configure! Right-click while holding it to configure! |
 | Ember Ward | Uncommon | Accessory |  | Fire and lava damage -30%. |
 | Farming Compactor | Uncommon | Accessory |  | Automatically compacts farming materials into refined items. Left-click in inventory to configure! Right-click while holding it to configure! |
+| Fishing Compactor | Uncommon | Accessory |  | Automatically compacts fishing materials into refined items. Left-click in inventory to configure! Right-click while holding it to configure! |
 | Heart Locket | Uncommon | Accessory | +2 Health Regen |  |
+| Lucky Lure | Uncommon | Accessory | +2 Magic Find | Found in Great Catches while fishing. |
 | Mining Compactor | Uncommon | Accessory |  | Automatically compacts mining materials into refined items. Left-click in inventory to configure! Right-click while holding it to configure! |
 | Night Owl Charm | Uncommon | Accessory |  | Grants Night Vision in darkness. |
 | Scarecrow Charm | Uncommon | Accessory |  | Farmland is never trampled. +5 Speed on farmland. |
@@ -34,3 +36,5 @@ All accessories. Explanation: [[Accessories]].
 | Clover Ring | Rare | Accessory | +6 Magic Find |  |
 | Geode Ring | Rare | Accessory |  | +10 Fortune on Diamond, Emerald, Lapis, Redstone and Quartz. |
 | Scholar's Talisman | Rare | Accessory |  | +5% XP for all Proficiencies. |
+| Captain's Compass | Epic | Accessory | +5 Magic Find | Dropped by the Drowned Captain. |
+| Warden's Eye | Legendary | Accessory | +10 Magic Find | Dropped by the Abyssal Warden. |

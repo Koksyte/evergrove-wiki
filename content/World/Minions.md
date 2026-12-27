@@ -10,6 +10,9 @@ Craft it: 8 items of the mob around an Iron Sword, no unlock needed. The recipes
 
 There are minions for cow, sheep, chicken, pig, mooshroom, rabbit, wolf, llama and panda.
 
+## Fishing Minion
+Stands on **water** instead of the ground: a 5×5 area of still water on your plot, chest next to it as usual. Aim at the water in the middle and right-click. It catches cod, salmon, tropical fish and pufferfish, six times slower than other minions (180 s down to 84 s per fish). At most **3 per player**, the recipe needs Fishing 10.
+
 ## Placing
 1. Right-click the ground of your plot with the minion.
 2. It needs a **5×5 area** fully inside the plot, with two free blocks above. The floor turns into coarse dirt.

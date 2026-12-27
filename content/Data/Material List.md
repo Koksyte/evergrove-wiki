@@ -10,6 +10,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 
 | Material | Rarity | Skill | Description |
 |---|---|---|---|
+| Abyssal Pearl | Epic | Fishing | Pulled from where no light reaches. |
 | Bastion Armor Plate | Rare | Combat | Layered plates of bone and flesh. |
 | Compressed Acacia Log | Rare | Woodchopping | Compressed from 1,600 Acacia Log. |
 | Compressed Armadillo Scute | Rare | Mining | Compressed from 800 Armadillo Scutes. |
@@ -21,12 +22,14 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Compressed Blaze Rod | Rare | Combat | Compressed from 1,600 Blaze Rods. |
 | Compressed Bone | Rare | Combat | Compressed from 20 Refined Bone. |
 | Compressed Brown Mushroom | Rare | Farming | Compressed from 3,200 Brown Mushroom. |
+| Compressed Cactus | Rare | Farming | Compressed from 3,200 Cactus. |
 | Compressed Carrot | Rare | Farming | Compressed from 6,400 Carrot. |
 | Compressed Cherry Log | Rare | Woodchopping | Compressed from 1,600 Cherry Log. |
 | Compressed Chicken | Rare | Farming | Compressed from 3,200 Raw Chicken. |
 | Compressed Coal | Rare | Mining | Compressed from 1,600 Coal. |
 | Compressed Cobblestone | Rare | Mining | Compressed from 3,200 Cobblestone. |
 | Compressed Cocoa Beans | Rare | Farming | Compressed from 3,200 Cocoa Beans. |
+| Compressed Cod | Rare | Fishing | Compressed from 1,600 Cod. |
 | Compressed Copper Ingot | Rare | Mining | Compressed from 3,200 Copper Ingot. |
 | Compressed Crimson Stem | Rare | Woodchopping | Compressed from 1,600 Crimson Stem. |
 | Compressed Dark Oak Log | Rare | Woodchopping | Compressed from 1,600 Dark Oak Log. |
@@ -38,8 +41,10 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Compressed Glass | Rare | Mining | Compressed from 3,200 Glass. |
 | Compressed Gold Ingot | Rare | Mining | Compressed from 500 Gold Ingot. |
 | Compressed Gravel | Rare | Mining | Compressed from 3,200 Gravel. |
+| Compressed Ink Sac | Rare | Fishing | Compressed from 1,600 Ink Sac. |
 | Compressed Iron Ingot | Rare | Mining | Compressed from 800 Iron Ingot. |
 | Compressed Jungle Log | Rare | Woodchopping | Compressed from 1,600 Jungle Log. |
+| Compressed Kelp | Rare | Fishing | Compressed from 1,600 Kelp. |
 | Compressed Lapis Lazuli | Rare | Mining | Compressed from 1,600 Lapis Lazuli. |
 | Compressed Leather | Rare | Combat | Compressed from 20 Refined Leather. |
 | Compressed Mangrove Log | Rare | Woodchopping | Compressed from 1,600 Mangrove Log. |
@@ -51,6 +56,9 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Compressed Pale Oak Log | Rare | Woodchopping | Compressed from 1,600 Pale Oak Log. |
 | Compressed Porkchop | Rare | Farming | Compressed from 20 Refined Porkchop. |
 | Compressed Potato | Rare | Farming | Compressed from 6,400 Potato. |
+| Compressed Prismarine Crystals | Rare | Fishing | Compressed from 1,600 Prismarine Crystals. |
+| Compressed Prismarine Shard | Rare | Fishing | Compressed from 1,600 Prismarine Shard. |
+| Compressed Pufferfish | Rare | Fishing | Compressed from 1,600 Pufferfish. |
 | Compressed Pumpkin | Rare | Farming | Compressed from 1,600 Pumpkin. |
 | Compressed Pumpkin Seeds | Rare | Farming | Compressed from 3,200 Pumpkin Seeds. |
 | Compressed Quartz | Rare | Mining | Compressed from 800 Quartz. |
@@ -60,6 +68,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Compressed Red Mushroom | Rare | Farming | Compressed from 3,200 Red Mushroom. |
 | Compressed Redstone | Rare | Mining | Compressed from 1,600 Redstone. |
 | Compressed Rotten Flesh | Rare | Combat | Compressed from 100 Rotten Flesh. |
+| Compressed Salmon | Rare | Fishing | Compressed from 1,600 Salmon. |
 | Compressed Sand | Rare | Mining | Compressed from 3,200 Sand. |
 | Compressed Sculk | Rare | Mining | Compressed from 3,200 Sculk. |
 | Compressed Seeds | Rare | Farming | Compressed from 3,200 Wheat Seeds. |
@@ -68,6 +77,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Compressed String | Rare | Combat | Compressed from 100 String. |
 | Compressed Sugar Cane | Rare | Farming | Compressed from 3,200 Sugar Cane. |
 | Compressed Torchflower Seeds | Rare | Farming | Compressed from 1,600 Torchflower Seeds. |
+| Compressed Tropical Fish | Rare | Fishing | Compressed from 1,600 Tropical Fish. |
 | Compressed Warped Stem | Rare | Woodchopping | Compressed from 1,600 Warped Stem. |
 | Compressed Wheat | Rare | Farming | Compressed from 3,200 Wheat. |
 | Compressed Wool | Rare | Farming | Compressed from 20 Refined Wool. |
@@ -84,12 +94,14 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Refined Blaze Rod | Uncommon | Combat | Compressed from 80 Blaze Rods. |
 | Refined Bone | Uncommon | Combat | Compressed from 5 Bone. |
 | Refined Brown Mushroom | Uncommon | Farming | Compressed from 160 Brown Mushroom. |
+| Refined Cactus | Uncommon | Farming | Compressed from 160 Cactus. |
 | Refined Carrot | Uncommon | Farming | Compressed from 320 Carrot. |
 | Refined Cherry Log | Uncommon | Woodchopping | Compressed from 80 Cherry Log. |
 | Refined Chicken | Uncommon | Farming | Compressed from 160 Raw Chicken. |
 | Refined Coal | Uncommon | Mining | Compressed from 80 Coal. |
 | Refined Cobblestone | Uncommon | Mining | Compressed from 160 Cobblestone. |
 | Refined Cocoa Beans | Uncommon | Farming | Compressed from 160 Cocoa Beans. |
+| Refined Cod | Uncommon | Fishing | Compressed from 80 Cod. |
 | Refined Copper Ingot | Uncommon | Mining | Compressed from 160 Copper Ingot. |
 | Refined Crimson Stem | Uncommon | Woodchopping | Compressed from 80 Crimson Stem. |
 | Refined Dark Oak Log | Uncommon | Woodchopping | Compressed from 80 Dark Oak Log. |
@@ -101,8 +113,10 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Refined Glass | Uncommon | Mining | Compressed from 160 Glass. |
 | Refined Gold Ingot | Uncommon | Mining | Compressed from 25 Gold Ingot. |
 | Refined Gravel | Uncommon | Mining | Compressed from 160 Gravel. |
+| Refined Ink Sac | Uncommon | Fishing | Compressed from 80 Ink Sac. |
 | Refined Iron Ingot | Uncommon | Mining | Compressed from 40 Iron Ingot. |
 | Refined Jungle Log | Uncommon | Woodchopping | Compressed from 80 Jungle Log. |
+| Refined Kelp | Uncommon | Fishing | Compressed from 80 Kelp. |
 | Refined Lapis Lazuli | Uncommon | Mining | Compressed from 80 Lapis Lazuli. |
 | Refined Leather | Uncommon | Combat | Compressed from 5 Leather. |
 | Refined Mangrove Log | Uncommon | Woodchopping | Compressed from 80 Mangrove Log. |
@@ -114,6 +128,9 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Refined Pale Oak Log | Uncommon | Woodchopping | Compressed from 80 Pale Oak Log. |
 | Refined Porkchop | Uncommon | Farming | Compressed from 160 Porkchop. |
 | Refined Potato | Uncommon | Farming | Compressed from 320 Potato. |
+| Refined Prismarine Crystals | Uncommon | Fishing | Compressed from 80 Prismarine Crystals. |
+| Refined Prismarine Shard | Uncommon | Fishing | Compressed from 80 Prismarine Shard. |
+| Refined Pufferfish | Uncommon | Fishing | Compressed from 80 Pufferfish. |
 | Refined Pumpkin | Uncommon | Farming | Compressed from 80 Pumpkin. |
 | Refined Pumpkin Seeds | Uncommon | Farming | Compressed from 160 Pumpkin Seeds. Saves space and sells well to the Farmer. |
 | Refined Quartz | Uncommon | Mining | Compressed from 40 Quartz. |
@@ -123,6 +140,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Refined Red Mushroom | Uncommon | Farming | Compressed from 160 Red Mushroom. |
 | Refined Redstone | Uncommon | Mining | Compressed from 80 Redstone. |
 | Refined Rotten Flesh | Uncommon | Combat | Compressed from 5 Rotten Flesh. |
+| Refined Salmon | Uncommon | Fishing | Compressed from 80 Salmon. |
 | Refined Sand | Uncommon | Mining | Compressed from 160 Sand. |
 | Refined Sculk | Uncommon | Mining | Compressed from 160 Sculk. |
 | Refined Seeds | Uncommon | Farming | Compressed from 160 Wheat Seeds. Saves space and sells well to the Farmer. |
@@ -131,6 +149,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Refined String | Uncommon | Combat | Compressed from 5 String. |
 | Refined Sugar Cane | Uncommon | Farming | Compressed from 160 Sugar Cane. |
 | Refined Torchflower Seeds | Uncommon | Farming | Compressed from 80 Torchflower Seeds. |
+| Refined Tropical Fish | Uncommon | Fishing | Compressed from 80 Tropical Fish. |
 | Refined Warped Stem | Uncommon | Woodchopping | Compressed from 80 Warped Stem. |
 | Refined Wheat | Uncommon | Farming | Compressed from 160 Wheat. |
 | Refined Wool | Uncommon | Farming | Compressed from 160 Wool. |

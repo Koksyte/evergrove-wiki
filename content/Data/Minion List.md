@@ -21,6 +21,7 @@ Explanation: [[Minions]].
 | Wolf | 2x Bone | Refined Bone | Compressed Bone |
 | Llama | 2x Leather | Refined Leather | Compressed Leather |
 | Panda | 3x Bamboo | Refined Bamboo | Compressed Bamboo |
+| Fishing (6x slower) | 1x Cod (60%), 1x Salmon (25%), 1x Tropical Fish (10%), 1x Pufferfish (5%) | Refined Cod | Compressed Cod |
 
 ## Tiers
 

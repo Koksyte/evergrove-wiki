@@ -13,7 +13,7 @@ All tools, weapons and bows. Explanation: [[Tools]], [[Weapons and Bows]].
 | Golden Axe | Common | Axe | +2 Sweep, +10 Woodchopping Fortune |  |
 | Lumberjack's Axe | Common | Axe | +10 Woodchopping Fortune |  |
 | Feller's Axe | Uncommon | Axe | +4 Sweep, +20 Woodchopping Fortune | ABILITY · RIGHT CLICK Timberfall Your next 3 trees fall completely. Cooldown: 60s |
-| Gourd Dicer | Uncommon | Axe | +60 Pumpkin Fortune, +60 Melon Fortune, +2 Gourd Sweep | +60 Farming Fortune on Pumpkin and Melon. Breaks Pumpkins and Melons in a 5x5 area. 1% chance to drop a Refined piece instead of the normal drop. |
+| Fruit Dicer | Uncommon | Axe | +60 Pumpkin Fortune, +60 Melon Fortune, +60 Cocoa Fortune, +60 Cactus Fortune, +2 Fruit Sweep | +60 Farming Fortune on Pumpkin, Melon, Cocoa and Cactus. Breaks Pumpkins and Melons in a 5x5 area, ripe Cocoa in a 5x5x5 area. Cactus columns in 5x5 are cut, their lowest block stays. 1% chance to drop a Refined piece in |
 | Woodsman's Axe | Uncommon | Axe | +5 Sweep, +30 Woodchopping Fortune |  |
 | Grovewarden Axe | Rare | Axe | +9 Sweep, +50 Woodchopping Fortune | +1 Woodchopping Fortune per Collection tier of the felled wood (max +35). |
 | Raider's Axe | Rare | Axe | +60 Damage, +20 Strength | +1 Strength per 1,000 logs in all wood Collections (max +80). |
@@ -26,6 +26,7 @@ All tools, weapons and bows. Explanation: [[Tools]], [[Weapons and Bows]].
 | Field Hoe | Common | Hoe | +10 Farming Fortune, +1 Farming Sweep | Replants automatically. |
 | Harvester Hoe | Uncommon | Hoe | +30 Farming Fortune, +3 Farming Sweep | Replants automatically. |
 | Beetroot Specialist Hoe | Rare | Hoe | +100 Beetroot Fortune | +100 Beetroot Fortune, only counts on Beetroot. +2 Beetroot Fortune per further Beetroot Collection tier. Replants automatically. |
+| Cactus Specialist Hoe | Rare | Hoe | +100 Cactus Fortune | +100 Cactus Fortune, only counts on Cactus. +2 Cactus Fortune per further Cactus Collection tier. Replants automatically. Harvests whole columns and replants the lowest block. |
 | Carrot Specialist Hoe | Rare | Hoe | +100 Carrot Fortune | +100 Carrot Fortune, only counts on Carrot. +2 Carrot Fortune per further Carrot Collection tier. Replants automatically. |
 | Cocoa Specialist Hoe | Rare | Hoe | +100 Cocoa Fortune | +100 Cocoa Fortune, only counts on Cocoa. +2 Cocoa Fortune per further Cocoa Collection tier. Replants automatically. |
 | Cultivator Hoe | Rare | Hoe | +60 Farming Fortune, +3 Farming Sweep | Replants automatically. 50% chance to apply a one-time bone meal effect to harvested crops. |

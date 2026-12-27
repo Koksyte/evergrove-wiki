@@ -64,6 +64,10 @@ All 5 in one day: +5 lootbox keys.
 | Common | Nether Miner I | Break 512 Netherrack |
 | Common | Fungi Apprentice | Collect 64 Red Mushrooms |
 | Common | Hot Jelly I | Kill 20 Magma Cubes |
+| Common | Gone Fishing I | Reel in 25 catches |
+| Common | Fishing Grind I | Earn 1,000 Fishing XP |
+| Common | Cod Apprentice | Collect 24 Cod |
+| Common | Salmon Apprentice | Collect 16 Salmon |
 | Uncommon | Bread Journeyman | Collect 640 Wheat |
 | Uncommon | Undead Patrol II | Kill 75 Zombies |
 | Uncommon | Pickaxe Practice II | Break 1,280 Stone |
@@ -104,6 +108,10 @@ All 5 in one day: +5 lootbox keys.
 | Uncommon | Iron Journeyman | Collect 240 Iron |
 | Uncommon | Gold Journeyman | Collect 128 Gold |
 | Uncommon | Lapis Journeyman | Collect 480 Lapis Lazuli |
+| Uncommon | Gone Fishing II | Reel in 60 catches |
+| Uncommon | Fishing Grind II | Earn 2,500 Fishing XP |
+| Uncommon | Salmon Journeyman | Collect 40 Salmon |
+| Uncommon | Sea Monsters II | Fish up 3 sea creatures |
 | Rare | Bread Expert | Collect 1,280 Wheat |
 | Rare | Undead Patrol III | Kill 150 Zombies |
 | Rare | Pickaxe Practice III | Break 2,560 Stone |
@@ -144,6 +152,10 @@ All 5 in one day: +5 lootbox keys.
 | Rare | Gold Diggers III | Kill 125 Piglins |
 | Rare | Quarry Expert | Collect 2,560 Cobblestone |
 | Rare | Boar Hunt III | Kill 50 Hoglins |
+| Rare | Gone Fishing III | Reel in 125 catches |
+| Rare | Fishing Grind III | Earn 5,000 Fishing XP |
+| Rare | Sea Monsters III | Fish up 6 sea creatures |
+| Rare | Sunken Riches III | Fish up 2 treasures |
 | Epic | Bread Master | Collect 2,304 Wheat |
 | Epic | Defuser IV | Kill 135 Creepers |
 | Epic | Deep Digger IV | Break 3,456 Deepslate |
@@ -184,6 +196,10 @@ All 5 in one day: +5 lootbox keys.
 | Epic | Box Opener IV | Kill 45 Shulkers |
 | Epic | Quartz Master | Collect 1,728 Nether Quartz |
 | Epic | Monster Slayer IV | Kill 540 mobs of any kind |
+| Epic | Gone Fishing IV | Reel in 225 catches |
+| Epic | Fishing Grind IV | Earn 9,000 Fishing XP |
+| Epic | Sea Monsters IV | Fish up 11 sea creatures |
+| Epic | Sunken Riches IV | Fish up 4 treasures |
 | Legendary | Bread Legend | Collect 3,840 Wheat |
 | Legendary | Witch Hunt V | Kill 75 Witches |
 | Legendary | Void Miner V | Break 5,760 End Stone |
@@ -224,3 +240,7 @@ All 5 in one day: +5 lootbox keys.
 | Legendary | Bamboo Legend | Collect 3,840 Bamboo |
 | Legendary | Fire Fighter V | Kill 225 Blazes |
 | Legendary | Ice Breaker V | Break 1,408 Ice |
+| Legendary | Gone Fishing V | Reel in 375 catches |
+| Legendary | Fishing Grind V | Earn 15,000 Fishing XP |
+| Legendary | Sea Monsters V | Fish up 18 sea creatures |
+| Legendary | Sunken Riches V | Fish up 7 treasures |

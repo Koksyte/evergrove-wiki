@@ -3,7 +3,7 @@ title: Loot and Treasure
 tags: [items, formula]
 ---
 
-There are three ways to rare loot. [[Magic Find]] helps with all of them.
+There are four ways to rare loot. [[Magic Find]] helps with all of them.
 
 ## 1. Lootboxes
 In the lobby, opened with keys (see [[Lootboxes and Keys]]). Every open draws several times:
@@ -42,7 +42,11 @@ Some armor [[Sets]] give a chance for a component while mining or killing, which
 | Grovewarden | Heartwood | logs | 0.05 / 0.1 / 0.2% |
 | Cultivator | Verdant Seed | crops | 0.02 / 0.04 / 0.08% |
 | Bastion | Paragon Crest | Wither, Ender Dragon | 25 / 50 / 100% |
+| Tidehunter | Abyssal Pearl | every catch while fishing | 0.2 / 0.35 / 0.6% |
 
 Magic Find multiplies these chances: **chance × (1 + MF / 100)**.
+
+## 4. Fishing
+Treasures and sea creatures from the water, with their own tables. See [[Fishing]] and [[Fish and Creatures]].
 
 All tables with every entry and the chances at different Magic Find values: [[Loot Tables]].

@@ -24,6 +24,10 @@ All pets with stats and perks. Explanation: [[Pets]].
 | Bee | Common | Farming | Sugar Cane | Farming Fortune +0.25/Level |
 | Mooshroom | Common | Farming | Red Mushroom | Farming Fortune +0.25/Level, Health +0.3/Level |
 | Sniffer | Common | Farming | Beetroot | Farming Fortune +0.5/Level |
+| Turtle | Common | Fishing | Kelp | Defense +0.2/Level, Fishing Speed +0.1/Level |
+| Dolphin | Common | Fishing | Cod | Fishing Speed +0.3/Level, Speed +0.1/Level |
+| Axolotl | Common | Fishing | Salmon | Health +0.4/Level, Sea Creature Chance +0.025/Level |
+| Glow Squid | Common | Fishing | Prismarine Shard | Magic Find +0.075/Level, Treasure Chance +0.015/Level |
 | Wolf | Common | Combat | Potato | Crit Damage +0.15/Level, Strength +0.1/Level |
 | Iron Golem | Common | Combat | Pumpkin | Health +0.75/Level, Defense +0.4/Level |
 | Blaze | Common | Combat | Nether Wart | Strength +0.25/Level |
@@ -58,6 +62,14 @@ All pets with stats and perks. Explanation: [[Pets]].
 | Sniffer | 1 | Keen Nose | 0.1% chance to find a Compressed piece while harvesting. |
 | Sniffer | 40 | Seasoned | +1 Fortune per Collection tier of the crop (max +35). |
 | Sniffer | 80 | Ancient Seeds | +15% Farming XP. |
+| Turtle | 1 | Slow and Steady | 5% chance not to use up your bait. |
+| Dolphin | 1 | Playful | +10% Fishing XP. |
+| Dolphin | 40 | Rain Dance | +15 Fishing Speed while it rains. |
+| Axolotl | 1 | Predator | +10% Damage to sea creatures. |
+| Axolotl | 40 | Regeneration | Heals 2% of your Health per kill. |
+| Glow Squid | 1 | Night Glow | +5 Magic Find at night. |
+| Glow Squid | 40 | Deep Riches | Fished up treasures have a 5% chance to be one tier better. |
+| Glow Squid | 80 | Luminous | +15% Fishing XP. |
 | Wolf | 1 | Pack | +10% Combat XP. |
 | Iron Golem | 1 | Toss | 10% chance to launch enemies. |
 | Iron Golem | 40 | Guardian | -10% damage from bosses. |
