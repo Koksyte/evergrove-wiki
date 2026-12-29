@@ -21,7 +21,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Compressed Beetroot | Rare | Farming | Compressed from 3,200 Beetroot. |
 | Compressed Beetroot Seeds | Rare | Farming | Compressed from 3,200 Beetroot Seeds. |
 | Compressed Birch Log | Rare | Woodchopping | Compressed from 1,600 Birch Log. |
-| Compressed Blaze Rod | Rare | Combat | Compressed from 1,600 Blaze Rods. |
+| Compressed Blaze Rod | Rare | Combat | Compressed from 200 Blaze Rods. |
 | Compressed Bone | Rare | Combat | Compressed from 20 Refined Bone. |
 | Compressed Brown Mushroom | Rare | Farming | Compressed from 3,200 Brown Mushroom. |
 | Compressed Cactus | Rare | Farming | Compressed from 3,200 Cactus. |
@@ -94,7 +94,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Refined Beetroot | Uncommon | Farming | Compressed from 160 Beetroot. |
 | Refined Beetroot Seeds | Uncommon | Farming | Compressed from 160 Beetroot Seeds. Saves space and sells well to the Farmer. |
 | Refined Birch Log | Uncommon | Woodchopping | Compressed from 80 Birch Log. |
-| Refined Blaze Rod | Uncommon | Combat | Compressed from 80 Blaze Rods. |
+| Refined Blaze Rod | Uncommon | Combat | Compressed from 10 Blaze Rods. |
 | Refined Bone | Uncommon | Combat | Compressed from 5 Bone. |
 | Refined Brown Mushroom | Uncommon | Farming | Compressed from 160 Brown Mushroom. |
 | Refined Cactus | Uncommon | Farming | Compressed from 160 Cactus. |

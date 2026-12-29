@@ -59,24 +59,25 @@ Chests hold basic materials, enemies drop the good things. Everyone has their ow
 Combat materials (bones, string, leather, rotten flesh, spider eyes, ender pearls) count towards your [[Collections]] once you make it out.
 
 ## Bosses
-Each run has one of three bosses. Every attack is announced by a circle or a line. Below half health they get a third attack.
+There are three bosses, which one you get is random. Every attack is announced by a circle or a line. Below half health they get a third attack.
 
 | Boss | Attacks | Below half health |
 |---|---|---|
 | **Hollow Warden** | ground slam, line of roots | rage, then exhausted: takes 50% more damage |
-| **Broodmother** | acid that leaves puddles, eggs that hatch | jumps behind you |
+| **Broodmother** | claw swipe up close, acid that leaves puddles, eggs that hatch | jumps behind you, before that only if you keep your distance |
 | **Moss Colossus** | laser (hide behind something), fist from the ground | orbiting stones |
 
 - Everyone with at least 10% of the damage gets loot, coins and Combat XP.
 - On stage I the boss drops a **lootbox key** for each of them, up to 2 per day.
 - Each boss has its own **fragment** for legendary armor and swords, see below. Below 100% the chance rises with Magic Find.
 - After the fight no enemies come for 25 seconds.
+- **5 minutes after every win** a new boss ring appears, as often as you like. Only the first boss comes by itself.
 
 ### Elite bosses
 60% more health, 25% more damage, all attacks from the start and shorter breaks. In return you get **twice** the loot, coins and XP, and twice the fragment chance (50% on stage I, 100% on II, two fragments on III).
 
-- **With a Cursed Sigil:** elite enemies have a 20% chance to drop one, at most one per run for the whole team. Pick it up with a right-click and **hold it in your hand** while you stand in the first boss ring. If the boss appears by itself at 15:00, it is a normal one and the sigil is gone.
-- **From 25:00:** once the first boss is defeated, a second ring appears. It always calls an elite boss.
+- **With a Cursed Sigil:** before 25:00, elite enemies have a 20% chance to drop one, only one at a time for the whole team. Pick it up with a right-click and **hold it in your hand** while you stand in a boss ring. If you don't use it, you can keep it for the next ring.
+- **From 25:00** every ring calls an elite boss, no sigil needed.
 
 ## Legendary gear
 | Fragment | Boss | Used for |
@@ -88,6 +89,7 @@ Each run has one of three bosses. Every attack is announced by a circle or a lin
 Each armor piece needs one fragment, the matching Paragon piece and refined materials, from Combat level 30. Fragments can be traded. More: [[Sets]], [[Weapons and Bows]].
 
 ## Good to know
+- Running away without fighting draws more and more enemies, until you defeat one again.
 - Totems do not work. Golden apples and healing potions share a cooldown of 30 seconds.
 - Experience bottles, building and teleporting out are blocked. There is no PvP.
 - You are healed when you enter and when you make it out.

@@ -17,6 +17,8 @@ Open with `/enchanter` (`/et`) or at any enchanting table.
 ## Higher levels and books
 Beyond level 5 you need books and the [[Anvil]]: two identical books make one level higher. High-level books also come from [[Loot and Treasure|lootboxes and treasure finds]].
 
+**Vanilla books** from chests, villagers and piglins work in the anvil too, if we have the same enchant: Feather Falling, Depth Strider, Soul Speed, Swift Sneak, Respiration, Aqua Affinity, Thorns, Efficiency, Silk Touch, Punch, Flame and Infinity. **Soul Speed** and **Swift Sneak** are only available as books. Other vanilla books, such as Sharpness or Protection, have no effect, use the enchanter instead.
+
 ## Ultimate enchants
 At most one per item. They are not in the enchanter, only available as books.
 

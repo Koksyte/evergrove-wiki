@@ -39,7 +39,7 @@ Up to level 5 in the enchanter, higher levels through books and the anvil. ⭐ =
 | Keen Edge | 7 | Sword |  | +3 Damage per level, or 4% of the weapon's Damage if that is more |
 | Last Stand ⭐ | 5 | Chestplate |  | +8% Defense while below 40% Health (per level) |
 | Leaf Cutter | 1 | Axe |  | Leaves drop as blocks, like with Silk Touch |
-| Life Steal | 5 | Sword |  | Heals 1% of your max Health per hit (per level) |
+| Life Steal | 5 | Sword |  | Heals 0.5% of your max Health per hit (per level) |
 | Looting | 7 | Sword |  | +10 Combat Fortune per level |
 | Luck | 7 | Sword, Bow, Wand |  | +2 Magic Find per level |
 | Luck of the Sea | 7 | Fishing Rod |  | +4 Magic Find per level |
@@ -61,9 +61,11 @@ Up to level 5 in the enchanter, higher levels through books and the anvil. ⭐ =
 | Silk Touch | 1 | Pickaxe, Shovel |  | Blocks drop themselves |
 | Smite | 7 | Sword |  | +8% damage against undead (per level) |
 | Snipe | 5 | Bow |  | +3% damage per 10 blocks the arrow flies (per level) |
+| Soul Speed | 3 | Boots |  | Faster on soul sand and soul soil |
 | Sugar Rush | 5 | Boots |  | +2 Speed per level |
 | Swift Casting | 5 | Wand |  | -8% ability cooldown (per level) |
 | Swift Pick | 7 | Pickaxe |  | +10 Mining Speed per level |
+| Swift Sneak | 3 | Leggings |  | Faster while sneaking |
 | Thorns | 3 | Chestplate |  | Damages attackers |
 | Treasure Hunter | 7 | Helmet |  | +2 Magic Find per level |
 | Twin Hook ⭐ | 5 | Fishing Rod |  | 3% chance to double your catch (per level) |
