@@ -39,7 +39,10 @@ All armor pieces. Set bonuses: [[Sets]].
 | Leviathan Boots | Epic | Boots | +34 Health, +22 Defense, +14 Fishing Speed, +4 Magic Find | FULL SET BONUS Deep Luck Every catch below Rare grants +2 Magic Find, up to 50. Resets on a Rare catch. Abyssal Pearls can still appear. |
 | Paragon Boots | Epic | Boots | +90 Health, +45 Defense, +15 Strength, +6% Crit Damage | FULL SET BONUS Last Stand Below 30% Health gain +100 Defense and receive 20% more healing. |
 | Verdant Boots | Epic | Boots | +33 Health, +18 Defense, +4 Speed, +21 Farming Fortune | FULL SET BONUS Harvest Moon Includes the Light Step bonus. +30 Farming Fortune at night. |
+| Broodmother Boots | Legendary | Boots | +84 Health, +39 Defense, +33 Strength, +19% Crit Damage, +2 Speed | FULL SET BONUS Swarm Hunter Each kill gives +6 Crit Damage for 10 seconds, up to 10 times, and heals 2% of your Health. |
 | Geode Boots | Legendary | Boots | +36 Health, +30 Defense, +30 Mining Speed, +21 Mining Fortune | FULL SET BONUS Vein Sense 3% chance to also mine an adjacent ore of the same type. |
+| Hollow Warden Boots | Legendary | Boots | +135 Health, +72 Defense, +12 Strength, +3% Crit Damage | FULL SET BONUS Hollow Core Take 10% less damage. Below 40% Health gain +150 Defense. |
+| Moss Colossus Boots | Legendary | Boots | +108 Health, +54 Defense, +21 Strength, +9% Crit Damage, +3 Magic Find | FULL SET BONUS Living Stone Take 20% less damage from arrows. Each kill gives +0.2 Magic Find, up to +30 while you wear the set. |
 | Copper Chestplate | Common | Chestplate | +18 Health, +21 Defense, +7 Mining Speed |  |
 | Golden Chestplate | Common | Chestplate | +14 Health, +11 Defense, +2 Speed, +4 Woodchopping Fortune |  |
 | Iron Chestplate | Common | Chestplate | +28 Health, +21 Defense |  |
@@ -69,7 +72,10 @@ All armor pieces. Set bonuses: [[Sets]].
 | Leviathan Chestplate | Epic | Chestplate | +86 Health, +58 Defense, +36 Fishing Speed, +8 Magic Find | FULL SET BONUS Deep Luck Every catch below Rare grants +2 Magic Find, up to 50. Resets on a Rare catch. Abyssal Pearls can still appear. |
 | Paragon Chestplate | Epic | Chestplate | +210 Health, +105 Defense, +35 Strength, +14% Crit Damage | FULL SET BONUS Last Stand Below 30% Health gain +100 Defense and receive 20% more healing. |
 | Verdant Chestplate | Epic | Chestplate | +77 Health, +42 Defense, +8 Speed, +49 Farming Fortune | FULL SET BONUS Harvest Moon Includes the Light Step bonus. +30 Farming Fortune at night. |
+| Broodmother Chestplate | Legendary | Chestplate | +196 Health, +91 Defense, +77 Strength, +46% Crit Damage, +4 Speed | FULL SET BONUS Swarm Hunter Each kill gives +6 Crit Damage for 10 seconds, up to 10 times, and heals 2% of your Health. |
 | Geode Chestplate | Legendary | Chestplate | +84 Health, +70 Defense, +70 Mining Speed, +49 Mining Fortune | FULL SET BONUS Vein Sense 3% chance to also mine an adjacent ore of the same type. |
+| Hollow Warden Chestplate | Legendary | Chestplate | +315 Health, +168 Defense, +28 Strength, +7% Crit Damage | FULL SET BONUS Hollow Core Take 10% less damage. Below 40% Health gain +150 Defense. |
+| Moss Colossus Chestplate | Legendary | Chestplate | +252 Health, +126 Defense, +49 Strength, +21% Crit Damage, +7 Magic Find | FULL SET BONUS Living Stone Take 20% less damage from arrows. Each kill gives +0.2 Magic Find, up to +30 while you wear the set. |
 | Copper Helmet | Common | Helmet | +10 Health, +12 Defense, +4 Mining Speed |  |
 | Golden Helmet | Common | Helmet | +8 Health, +6 Defense, +1 Speed, +2 Woodchopping Fortune |  |
 | Iron Helmet | Common | Helmet | +16 Health, +12 Defense |  |
@@ -99,7 +105,10 @@ All armor pieces. Set bonuses: [[Sets]].
 | Leviathan Helmet | Epic | Helmet | +48 Health, +32 Defense, +20 Fishing Speed, +5 Magic Find | FULL SET BONUS Deep Luck Every catch below Rare grants +2 Magic Find, up to 50. Resets on a Rare catch. Abyssal Pearls can still appear. |
 | Paragon Helmet | Epic | Helmet | +120 Health, +60 Defense, +20 Strength, +8% Crit Damage | FULL SET BONUS Last Stand Below 30% Health gain +100 Defense and receive 20% more healing. |
 | Verdant Helmet | Epic | Helmet | +44 Health, +24 Defense, +5 Speed, +28 Farming Fortune | FULL SET BONUS Harvest Moon Includes the Light Step bonus. +30 Farming Fortune at night. |
+| Broodmother Helmet | Legendary | Helmet | +112 Health, +52 Defense, +44 Strength, +26% Crit Damage, +2 Speed | FULL SET BONUS Swarm Hunter Each kill gives +6 Crit Damage for 10 seconds, up to 10 times, and heals 2% of your Health. |
 | Geode Helmet | Legendary | Helmet | +48 Health, +40 Defense, +40 Mining Speed, +28 Mining Fortune | FULL SET BONUS Vein Sense 3% chance to also mine an adjacent ore of the same type. |
+| Hollow Warden Helmet | Legendary | Helmet | +180 Health, +96 Defense, +16 Strength, +4% Crit Damage | FULL SET BONUS Hollow Core Take 10% less damage. Below 40% Health gain +150 Defense. |
+| Moss Colossus Helmet | Legendary | Helmet | +144 Health, +72 Defense, +28 Strength, +12% Crit Damage, +4 Magic Find | FULL SET BONUS Living Stone Take 20% less damage from arrows. Each kill gives +0.2 Magic Find, up to +30 while you wear the set. |
 | Copper Leggings | Common | Leggings | +15 Health, +18 Defense, +6 Mining Speed |  |
 | Golden Leggings | Common | Leggings | +12 Health, +9 Defense, +1 Speed, +3 Woodchopping Fortune |  |
 | Iron Leggings | Common | Leggings | +24 Health, +18 Defense |  |
@@ -129,4 +138,7 @@ All armor pieces. Set bonuses: [[Sets]].
 | Leviathan Leggings | Epic | Leggings | +72 Health, +48 Defense, +30 Fishing Speed, +8 Magic Find | FULL SET BONUS Deep Luck Every catch below Rare grants +2 Magic Find, up to 50. Resets on a Rare catch. Abyssal Pearls can still appear. |
 | Paragon Leggings | Epic | Leggings | +180 Health, +90 Defense, +30 Strength, +12% Crit Damage | FULL SET BONUS Last Stand Below 30% Health gain +100 Defense and receive 20% more healing. |
 | Verdant Leggings | Epic | Leggings | +66 Health, +36 Defense, +7 Speed, +42 Farming Fortune | FULL SET BONUS Harvest Moon Includes the Light Step bonus. +30 Farming Fortune at night. |
+| Broodmother Leggings | Legendary | Leggings | +168 Health, +78 Defense, +66 Strength, +39% Crit Damage, +4 Speed | FULL SET BONUS Swarm Hunter Each kill gives +6 Crit Damage for 10 seconds, up to 10 times, and heals 2% of your Health. |
 | Geode Leggings | Legendary | Leggings | +72 Health, +60 Defense, +60 Mining Speed, +42 Mining Fortune | FULL SET BONUS Vein Sense 3% chance to also mine an adjacent ore of the same type. |
+| Hollow Warden Leggings | Legendary | Leggings | +270 Health, +144 Defense, +24 Strength, +6% Crit Damage | FULL SET BONUS Hollow Core Take 10% less damage. Below 40% Health gain +150 Defense. |
+| Moss Colossus Leggings | Legendary | Leggings | +216 Health, +108 Defense, +42 Strength, +18% Crit Damage, +6 Magic Find | FULL SET BONUS Living Stone Take 20% less damage from arrows. Each kill gives +0.2 Magic Find, up to +30 while you wear the set. |

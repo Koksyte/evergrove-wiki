@@ -12,6 +12,8 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 |---|---|---|---|
 | Abyssal Pearl | Epic | Fishing | Pulled from where no light reaches. |
 | Bastion Armor Plate | Rare | Combat | Layered plates of bone and flesh. |
+| Brood Fang | Legendary | Combat | Dripping with old venom. Dropped by the Broodmother in dungeons. |
+| Colossus Core | Legendary | Combat | Heavier than it looks. Dropped by the Moss Colossus in dungeons. |
 | Compressed Acacia Log | Rare | Woodchopping | Compressed from 1,600 Acacia Log. |
 | Compressed Armadillo Scute | Rare | Mining | Compressed from 800 Armadillo Scutes. |
 | Compressed Bamboo | Rare | Woodchopping | Compressed from 6,400 Bamboo. |
@@ -83,6 +85,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Compressed Wool | Rare | Farming | Compressed from 20 Refined Wool. |
 | Geode Shard | Legendary | Mining | Found deep inside ore veins. |
 | Heartwood | Epic | Woodchopping | The living core of an old tree. |
+| Hollow Heart | Legendary | Combat | It still beats, slowly. Dropped by the Hollow Warden in dungeons. |
 | Paragon Crest | Epic | Combat | Taken from a fallen boss. |
 | Refined Acacia Log | Uncommon | Woodchopping | Compressed from 80 Acacia Log. |
 | Refined Armadillo Scute | Uncommon | Mining | Compressed from 40 Armadillo Scutes. |

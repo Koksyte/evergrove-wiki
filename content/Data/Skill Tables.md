@@ -179,6 +179,10 @@ Per level: **+5 Farming Fortune**
 | Pumpkin | Breaking | 4 |
 | Sugar Cane | Breaking | 2 |
 | Cactus | Breaking | 2 |
+| Red Mushroom | Breaking | 2 |
+| Brown Mushroom | Breaking | 2 |
+| Red Mushroom Block | Breaking | 1 |
+| Brown Mushroom Block | Breaking | 1 |
 
 ## Woodchopping
 
@@ -252,6 +256,7 @@ Per level: **+5 Woodchopping Fortune**
 | Pale Oak Log | Breaking | 7 |
 | Crimson Stem | Breaking | 7 |
 | Warped Stem | Breaking | 7 |
+| Bamboo | Breaking | 1 |
 
 ## Combat
 

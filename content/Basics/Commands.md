@@ -21,6 +21,7 @@ All player commands. Many menus can also be opened through NPCs in the lobby.
 | `/quests`, `/quests top` | [[Daily Quests]] and leaderboard |
 | `/playtime` | [[Playtime Rewards]] |
 | `/keys` | [[Lootboxes and Keys]] |
+| `/dungeon` | [[Dungeons]] (VIP, everyone else at the NPC) |
 
 ## Items and storage
 | Command | What for |
