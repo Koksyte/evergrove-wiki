@@ -25,6 +25,8 @@ Fight your way through a map, collect loot and get out in time. The longer you s
 | 7:00 | The **boss ring** appears. Stand in it for 7 seconds to call the boss |
 | 15:00 | The boss appears by itself |
 
+The scoreboard on the right shows your time, backpack, team and what happens next.
+
 After a large group of enemies you get a short break. If you stay in one spot, fewer and fewer enemies come, so keep moving.
 
 **Getting out:** stand in the exit circle for 3 seconds to activate it. It grows, a wave of enemies comes, and after 30 seconds everyone inside is out.

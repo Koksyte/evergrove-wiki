@@ -8,7 +8,10 @@ Minions replace large animal farms. A minion produces the drops of a mob and put
 ## Getting one
 Craft it: 8 items of the mob around an Iron Sword, no unlock needed. The recipes are in the [[Crafting and Recipe Book|recipe book]].
 
-There are minions for cow, sheep, chicken, pig, mooshroom, rabbit, wolf, llama and panda.
+There are minions for cow, sheep, chicken, pig, mooshroom, rabbit, wolf, llama, panda and zombie.
+
+## Zombie Minion
+Collects Rotten Flesh. It works slower than the others, and you can place up to 3.
 
 ## Fishing Minion
 Stands on **water** instead of the ground: a 5×5 area of still water on your plot, chest next to it as usual. Aim at the water in the middle and right-click. It catches cod, salmon, tropical fish and pufferfish, six times slower than other minions (180 s down to 84 s per fish). At most **3 per player**, the recipe needs Fishing 10.
