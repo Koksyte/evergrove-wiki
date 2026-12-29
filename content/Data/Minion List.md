@@ -20,6 +20,7 @@ Explanation: [[Minions]].
 | Rabbit | 1x Rabbit Hide, 1x Rabbit, 1x Rabbit Foot (5%) | Refined Rabbit Hide | Compressed Rabbit Hide |
 | Wolf | 2x Bone | Refined Bone | Compressed Bone |
 | Zombie (3x slower) | 1x Rotten Flesh | Refined Rotten Flesh | Compressed Rotten Flesh |
+| Sniffer (3x slower) | 1x Torchflower Seeds (25%), 1x Pitcher Pod (75%) | Refined Torchflower Seeds | Compressed Torchflower Seeds |
 | Llama | 2x Leather | Refined Leather | Compressed Leather |
 | Panda | 3x Bamboo | Refined Bamboo | Compressed Bamboo |
 | Fishing (6x slower) | 1x Cod (60%), 1x Salmon (25%), 1x Tropical Fish (10%), 1x Pufferfish (5%) | Refined Cod | Compressed Cod |

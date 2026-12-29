@@ -308,31 +308,32 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 85.5% | 79.2% | 73.8% | 64.9% | 57.9% | 47.7% |
-| Rare | 12.2% | 17% | 21.1% | 27.8% | 33.1% | 40.9% |
-| Epic | 1.83% | 2.97% | 3.95% | 5.57% | 6.83% | 8.69% |
-| Legendary | 0.41% | 0.75% | 1.05% | 1.55% | 1.93% | 2.5% |
-| Mythic | 0.031% | 0.064% | 0.092% | 0.14% | 0.18% | 0.23% |
+| Uncommon | 86.9% | 81% | 75.9% | 67.4% | 60.7% | 50.5% |
+| Rare | 11.1% | 15.5% | 19.4% | 25.8% | 31% | 38.7% |
+| Epic | 1.66% | 2.72% | 3.63% | 5.17% | 6.39% | 8.22% |
+| Legendary | 0.37% | 0.69% | 0.97% | 1.43% | 1.81% | 2.36% |
+| Mythic | 0.028% | 0.058% | 0.085% | 0.13% | 0.16% | 0.22% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Enchanted Bottle | 4-12 | Uncommon | 30 | 30.5% | 26.4% | 20.7% |
-| Chiseled Stone Bricks | 16-64 | Uncommon | 12 | 12.2% | 10.5% | 8.28% |
-| Diamond | 2-6 | Uncommon | 12 | 12.2% | 10.5% | 8.28% |
-| Chiseled Tuff Bricks | 16-64 | Uncommon | 10 | 10.2% | 8.79% | 6.9% |
-| Flowering Azalea | 4-12 | Uncommon | 10 | 10.2% | 8.79% | 6.9% |
-| Pale Moss Block | 16-48 | Uncommon | 10 | 10.2% | 8.79% | 6.9% |
-| Growth IV (book) | 1 | Rare | 3 | 3.05% | 5.27% | 8.28% |
-| Keen Edge IV (book) | 1 | Rare | 3 | 3.05% | 5.27% | 8.28% |
-| Power IV (book) | 1 | Rare | 3 | 3.05% | 5.27% | 8.28% |
-| Protection IV (book) | 1 | Rare | 3 | 3.05% | 5.27% | 8.28% |
-| Critical V (book) | 1 | Epic | 0.6 | 0.61% | 1.32% | 2.28% |
-| Growth V (book) | 1 | Epic | 0.6 | 0.61% | 1.32% | 2.28% |
-| Protection V (book) | 1 | Epic | 0.6 | 0.61% | 1.32% | 2.28% |
-| Grand Enchanted Bottle | 1 | Legendary | 0.4 | 0.41% | 1.05% | 1.93% |
-| Mythic Enchanted Bottle | 1 | Mythic | 0.03 | 0.031% (1 in 3,274) | 0.092% (1 in 1,084) | 0.18% |
+| Enchanted Bottle | 4-12 | Uncommon | 30 | 27.7% | 24.2% | 19.4% |
+| Chiseled Stone Bricks | 16-64 | Uncommon | 12 | 11.1% | 9.69% | 7.74% |
+| Diamond | 2-6 | Uncommon | 12 | 11.1% | 9.69% | 7.74% |
+| Chiseled Tuff Bricks | 16-64 | Uncommon | 10 | 9.24% | 8.08% | 6.45% |
+| Flowering Azalea | 4-12 | Uncommon | 10 | 9.24% | 8.08% | 6.45% |
+| Pale Moss Block | 16-48 | Uncommon | 10 | 9.24% | 8.08% | 6.45% |
+| Torchflower Seeds | 2-6 | Uncommon | 10 | 9.24% | 8.08% | 6.45% |
+| Growth IV (book) | 1 | Rare | 3 | 2.77% | 4.85% | 7.74% |
+| Keen Edge IV (book) | 1 | Rare | 3 | 2.77% | 4.85% | 7.74% |
+| Power IV (book) | 1 | Rare | 3 | 2.77% | 4.85% | 7.74% |
+| Protection IV (book) | 1 | Rare | 3 | 2.77% | 4.85% | 7.74% |
+| Critical V (book) | 1 | Epic | 0.6 | 0.55% | 1.21% | 2.13% |
+| Growth V (book) | 1 | Epic | 0.6 | 0.55% | 1.21% | 2.13% |
+| Protection V (book) | 1 | Epic | 0.6 | 0.55% | 1.21% | 2.13% |
+| Grand Enchanted Bottle | 1 | Legendary | 0.4 | 0.37% | 0.97% | 1.81% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.03 | 0.028% (1 in 3,608) | 0.085% (1 in 1,179) | 0.16% |
 
 ## Dungeon bosses (`dungeon_boss`)
 
@@ -369,33 +370,34 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 78.5% | 69.3% | 62% | 51.2% | 43.6% | 33.6% |
-| Rare | 12.4% | 16.4% | 19.6% | 24.2% | 27.5% | 31.9% |
-| Epic | 7.75% | 12% | 15.3% | 20.2% | 23.7% | 28.2% |
-| Legendary | 1.24% | 2.19% | 2.94% | 4.04% | 4.82% | 5.84% |
-| Mythic | 0.083% | 0.16% | 0.23% | 0.32% | 0.39% | 0.48% |
+| Uncommon | 80.5% | 71.8% | 64.8% | 54.3% | 46.7% | 36.4% |
+| Rare | 11.2% | 15% | 18.1% | 22.7% | 26% | 30.5% |
+| Epic | 7.02% | 11% | 14.1% | 18.9% | 22.4% | 27% |
+| Legendary | 1.12% | 2% | 2.71% | 3.79% | 4.56% | 5.59% |
+| Mythic | 0.075% | 0.15% | 0.21% | 0.3% | 0.37% | 0.46% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Enchanted Bottle | 8-20 | Uncommon | 30 | 31% | 24.5% | 17.2% |
-| Diamond | 4-10 | Uncommon | 12 | 12.4% | 9.79% | 6.88% |
-| Chiseled Stone Bricks | 32-64 | Uncommon | 10 | 10.3% | 8.15% | 5.74% |
-| Flowering Azalea | 8-16 | Uncommon | 8 | 8.27% | 6.52% | 4.59% |
-| Pale Moss Block | 32-64 | Uncommon | 8 | 8.27% | 6.52% | 4.59% |
-| Verdant Froglight | 4-12 | Uncommon | 8 | 8.27% | 6.52% | 4.59% |
-| Growth IV (book) | 1 | Rare | 3 | 3.1% | 4.89% | 6.88% |
-| Keen Edge IV (book) | 1 | Rare | 3 | 3.1% | 4.89% | 6.88% |
-| Power IV (book) | 1 | Rare | 3 | 3.1% | 4.89% | 6.88% |
-| Protection IV (book) | 1 | Rare | 3 | 3.1% | 4.89% | 6.88% |
-| Critical V (book) | 1 | Epic | 1.5 | 1.55% | 3.06% | 4.73% |
-| Growth V (book) | 1 | Epic | 1.5 | 1.55% | 3.06% | 4.73% |
-| Keen Edge V (book) | 1 | Epic | 1.5 | 1.55% | 3.06% | 4.73% |
-| Power V (book) | 1 | Epic | 1.5 | 1.55% | 3.06% | 4.73% |
-| Protection V (book) | 1 | Epic | 1.5 | 1.55% | 3.06% | 4.73% |
-| Grand Enchanted Bottle | 1 | Legendary | 1.2 | 1.24% | 2.94% | 4.82% |
-| Mythic Enchanted Bottle | 1 | Mythic | 0.08 | 0.083% (1 in 1,210) | 0.23% | 0.39% |
+| Enchanted Bottle | 8-20 | Uncommon | 30 | 28.1% | 22.6% | 16.3% |
+| Diamond | 4-10 | Uncommon | 12 | 11.2% | 9.05% | 6.51% |
+| Chiseled Stone Bricks | 32-64 | Uncommon | 10 | 9.37% | 7.54% | 5.43% |
+| Torchflower Seeds | 4-10 | Uncommon | 10 | 9.37% | 7.54% | 5.43% |
+| Flowering Azalea | 8-16 | Uncommon | 8 | 7.49% | 6.03% | 4.34% |
+| Pale Moss Block | 32-64 | Uncommon | 8 | 7.49% | 6.03% | 4.34% |
+| Verdant Froglight | 4-12 | Uncommon | 8 | 7.49% | 6.03% | 4.34% |
+| Growth IV (book) | 1 | Rare | 3 | 2.81% | 4.52% | 6.51% |
+| Keen Edge IV (book) | 1 | Rare | 3 | 2.81% | 4.52% | 6.51% |
+| Power IV (book) | 1 | Rare | 3 | 2.81% | 4.52% | 6.51% |
+| Protection IV (book) | 1 | Rare | 3 | 2.81% | 4.52% | 6.51% |
+| Critical V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Growth V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Keen Edge V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Power V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Protection V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Grand Enchanted Bottle | 1 | Legendary | 1.2 | 1.12% | 2.71% | 4.56% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.08 | 0.075% (1 in 1,335) | 0.21% | 0.37% |
 
 ## Dungeon enemies, stage III (`dungeon_mob_3`)
 
@@ -403,32 +405,33 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 81.1% | 70.2% | 61.8% | 49.9% | 41.9% | 31.7% |
-| Epic | 13.2% | 19.9% | 25.1% | 32.4% | 37.4% | 43.6% |
-| Legendary | 5.48% | 9.48% | 12.5% | 16.9% | 19.8% | 23.5% |
-| Mythic | 0.22% | 0.43% | 0.58% | 0.81% | 0.96% | 1.16% |
+| Uncommon | 83% | 72.8% | 64.8% | 53.1% | 45% | 34.5% |
+| Epic | 11.9% | 18.2% | 23.1% | 30.3% | 35.4% | 41.9% |
+| Legendary | 4.94% | 8.66% | 11.6% | 15.8% | 18.7% | 22.6% |
+| Mythic | 0.2% | 0.39% | 0.54% | 0.76% | 0.91% | 1.11% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Enchanted Bottle | 16-32 | Uncommon | 28 | 30.7% | 23.4% | 15.8% |
-| Diamond | 6-14 | Uncommon | 12 | 13.2% | 10% | 6.79% |
-| Chiseled Stone Bricks | 32-64 | Uncommon | 10 | 11% | 8.35% | 5.66% |
-| Flowering Azalea | 8-16 | Uncommon | 8 | 8.77% | 6.68% | 4.53% |
-| Pale Moss Block | 32-64 | Uncommon | 8 | 8.77% | 6.68% | 4.53% |
-| Verdant Froglight | 4-12 | Uncommon | 8 | 8.77% | 6.68% | 4.53% |
-| Growth V (book) | 1 | Epic | 3 | 3.29% | 6.27% | 9.34% |
-| Keen Edge V (book) | 1 | Epic | 3 | 3.29% | 6.27% | 9.34% |
-| Power V (book) | 1 | Epic | 3 | 3.29% | 6.27% | 9.34% |
-| Protection V (book) | 1 | Epic | 3 | 3.29% | 6.27% | 9.34% |
-| Grand Enchanted Bottle | 1 | Legendary | 2.5 | 2.74% | 6.27% | 9.9% |
-| Critical VI (book) | 1 | Legendary | 0.5 | 0.55% | 1.25% | 1.98% |
-| Growth VI (book) | 1 | Legendary | 0.5 | 0.55% | 1.25% | 1.98% |
-| Keen Edge VI (book) | 1 | Legendary | 0.5 | 0.55% | 1.25% | 1.98% |
-| Power VI (book) | 1 | Legendary | 0.5 | 0.55% | 1.25% | 1.98% |
-| Protection VI (book) | 1 | Legendary | 0.5 | 0.55% | 1.25% | 1.98% |
-| Mythic Enchanted Bottle | 1 | Mythic | 0.2 | 0.22% | 0.58% | 0.96% |
+| Enchanted Bottle | 16-32 | Uncommon | 28 | 27.7% | 21.6% | 15% |
+| Diamond | 6-14 | Uncommon | 12 | 11.9% | 9.25% | 6.43% |
+| Chiseled Stone Bricks | 32-64 | Uncommon | 10 | 9.88% | 7.71% | 5.36% |
+| Torchflower Seeds | 6-14 | Uncommon | 10 | 9.88% | 7.71% | 5.36% |
+| Flowering Azalea | 8-16 | Uncommon | 8 | 7.91% | 6.17% | 4.28% |
+| Pale Moss Block | 32-64 | Uncommon | 8 | 7.91% | 6.17% | 4.28% |
+| Verdant Froglight | 4-12 | Uncommon | 8 | 7.91% | 6.17% | 4.28% |
+| Growth V (book) | 1 | Epic | 3 | 2.96% | 5.78% | 8.84% |
+| Keen Edge V (book) | 1 | Epic | 3 | 2.96% | 5.78% | 8.84% |
+| Power V (book) | 1 | Epic | 3 | 2.96% | 5.78% | 8.84% |
+| Protection V (book) | 1 | Epic | 3 | 2.96% | 5.78% | 8.84% |
+| Grand Enchanted Bottle | 1 | Legendary | 2.5 | 2.47% | 5.78% | 9.37% |
+| Critical VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Growth VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Keen Edge VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Power VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Protection VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.2 | 0.2% | 0.54% | 0.91% |
 
 ## Dungeon bosses, stage II (`dungeon_boss_2`)
 

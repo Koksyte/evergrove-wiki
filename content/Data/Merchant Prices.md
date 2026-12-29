@@ -60,8 +60,8 @@ All farming resources. Up to 3 stacks per item and day. Daily limit: 192 per ite
 | Kelp | 2 | 1 |
 | Brown Mushroom | 6 | 3 |
 | Red Mushroom | 6 | 3 |
-| Torchflower Seeds | 40 | 20 |
-| Pitcher Pod | 40 | 20 |
+| Torchflower Seeds | 40 | 4 |
+| Pitcher Pod | 40 | 4 |
 | Refined Seeds | sell only | 160 |
 | Refined Beetroot Seeds | sell only | 160 |
 | Refined Melon Seeds | sell only | 320 |
