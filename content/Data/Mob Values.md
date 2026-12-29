@@ -79,7 +79,7 @@ Base values, curve and zones. Explanation: [[Mob Strength]].
 | Depth | below Y 50: +1 per 10 blocks, below Y 0 ×2 |
 | Biome Deep Dark | +10 |
 | Nether | +15 |
-| The End | +25 |
+| The End | +15 |
 | Night | +2 |
 | Below Y 0 | at least level 15 |
 | Below Y -30 | at least level 30 |

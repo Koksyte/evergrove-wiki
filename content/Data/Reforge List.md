@@ -6,7 +6,7 @@ tags: [data]
 > [!info] Generated automatically
 > This page is generated from the server configs. The values are the defaults; single values may be adjusted on the live server.
 
-Cost: 500 coins, every further reforge on the same item +100. Explanation: [[Reforges]].
+Cost: 500 coins, every further reforge on the same item +100. Explanation: [[Reforges]]. \* Damage grows with the weapon, see there.
 
 | Reforge | For | Chance | Common | Rare | Legendary |
 |---|---|---|---|---|---|
@@ -14,11 +14,11 @@ Cost: 500 coins, every further reforge on the same item +100. Explanation: [[Ref
 | Heavy | Sword, Bow | Common | +5 Strength, -1 Speed | +10 Strength, -2 Speed | +15 Strength, -3 Speed |
 | Light | Sword, Bow | Common | +2 Speed | +4 Speed | +6 Speed |
 | Fierce | Sword, Bow | Uncommon | +3 Strength, +5% Crit Damage | +6 Strength, +10% Crit Damage | +9 Strength, +15% Crit Damage |
-| Brutal | Sword, Bow | Uncommon | +5 Damage | +10 Damage | +15 Damage |
+| Brutal * | Sword, Bow | Uncommon | +5 Damage | +10 Damage | +15 Damage |
 | Lucky | Sword, Bow | Uncommon | +4 Combat Fortune | +8 Combat Fortune | +12 Combat Fortune |
 | Studious | Sword, Bow | Uncommon | +2 Combat Wisdom | +4 Combat Wisdom | +6 Combat Wisdom |
 | Charmed | Sword, Bow | Rare | +2 Magic Find | +4 Magic Find | +6 Magic Find |
-| Prismatic | Sword, Bow | Rare | +4 Damage, +4 Strength, +2% Crit Chance, +8% Crit Damage | +8 Damage, +8 Strength, +4% Crit Chance, +16% Crit Damage | +12 Damage, +12 Strength, +6% Crit Chance, +24% Crit Damage |
+| Prismatic * | Sword, Bow | Rare | +4 Damage, +4 Strength, +2% Crit Chance, +8% Crit Damage | +8 Damage, +8 Strength, +4% Crit Chance, +16% Crit Damage | +12 Damage, +12 Strength, +6% Crit Chance, +24% Crit Damage |
 | Heavy | Axe, Fishing Rod with Damage | Uncommon | +5 Strength, -1 Speed | +10 Strength, -2 Speed | +15 Strength, -3 Speed |
 | Sharp | Axe, Fishing Rod with Damage | Uncommon | +2% Crit Chance, +5% Crit Damage | +4% Crit Chance, +10% Crit Damage | +6% Crit Chance, +15% Crit Damage |
 | Swift | Pickaxe, Shovel | Common | +10 Mining Speed | +20 Mining Speed | +30 Mining Speed |

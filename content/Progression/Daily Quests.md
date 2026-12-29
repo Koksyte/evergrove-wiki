@@ -13,7 +13,7 @@ There are **5 quests** every day, the same for all players, one per rarity from 
 | Epic | 7,500 | 120 |
 | Legendary | 10,000 | 200 |
 
-If you finish all 5 in one day, you get **5 lootbox keys** on top, see [[Lootboxes and Keys]].
+Every quest also gives **1 lootbox key**. If you finish all 5 in one day, you get **5 more** on top, see [[Lootboxes and Keys]].
 
 Tasks are things like gathering wheat, killing zombies, mining stone, fishing or earning mining XP. All possible quests: [[Quest List]].
 

@@ -11,8 +11,8 @@ Stats are your character's values. They come from base values, [[Server Level]],
 | ⛨ **Defense** | Less damage taken, see [[Damage and Defense]] |
 | ❂ **Damage** | Base damage of your weapon |
 | ⚔ **Strength** | Raises your damage by a percentage |
-| ☣ **Crit Chance** | Chance for a critical hit, base 5% |
-| ☠ **Crit Damage** | Extra damage on a crit, base 50% |
+| ☣ **Crit Chance** | Chance for a critical hit, base 5%. Comes from swords, the Precision enchant, reforges and the Phantom and Ender Dragon pets |
+| ☠ **Crit Damage** | Extra damage on a crit, base 50%, +1% per Combat level |
 | ⚡ **Speed** | +1% walking speed per point |
 | ⸕ **Mining Speed** | +1% mining speed per point |
 | ☘ **Fortune** | More drops, see [[Fortune]] |

@@ -7,7 +7,7 @@ Lootboxes stand in the lobby. You need **keys** to open them, check how many wit
 
 ## Getting keys
 - **Daily** on your first login (the day starts at 6 am).
-- **[[Daily Quests]]:** 5 keys if you finish all 5 in one day.
+- **[[Daily Quests]]:** 1 key per quest, and 5 more if you finish all 5 in one day.
 - **[[Playtime Rewards]]**.
 - **[[Dungeons]]:** 1 key from the boss on stage I, up to 2 per day. Stages II and III cost keys as a stake.
 

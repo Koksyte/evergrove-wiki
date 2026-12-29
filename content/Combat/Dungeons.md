@@ -13,7 +13,7 @@ Fight your way through a map, collect loot and get out in time. The longer you s
 | **III** | level 80 | 2 keys | no | 100% |
 
 - Only the player who **starts** the run pays the stake ([[Lootboxes and Keys|lootbox keys]]). Joining is free.
-- You get the stake back when you make it out. It is lost if you die.
+- You get the stake back when you make it out. It is lost if you die and nobody revives you.
 - Enemies gain 2 levels per minute, and 4 per minute after minute 15. Higher stages have better loot.
 
 ## How a run works
@@ -38,10 +38,25 @@ After a large group of enemies you get a short break. If you stay in one spot, f
 - Once you are out, your loot goes into your [[Sacks]] and inventory. What does not fit waits in the **stash** in the dungeon menu.
 
 ## If you die
-You lose the backpack and your stake. Your gear, your items and your coins are safe, and there is no grave.
+Your gear, your items and your coins are always safe, and there is no grave. The backpack and your stake are only lost if nobody revives you.
+
+**Reviving a teammate**
+1. Right-click their head on the ground within **20 seconds**.
+2. Hold the head and right-click within **60 seconds**. If your inventory is full, click it in your dungeon backpack.
+3. Stay close for **7 seconds**. Hits don't stop it.
+
+- They come back next to you with half health, full hunger and 3 seconds of protection.
+- Everyone can be revived up to 3 times per run.
+- During a boss fight both timers are paused. You can pick up heads, but only revive after the fight. A boss reward waits until then.
+- If the carrier dies or leaves, the head drops again.
+- Playing alone, or nobody left alive? Then the run is over.
+
+**While you are dead** you can watch until the run ends. Fly around, or press F to see through a teammate's eyes: A and D switch players, sneak goes back to flying. The door in your hotbar takes you out early.
 
 ## Chests and loot
 Chests hold basic materials, enemies drop the good things. Everyone has their own loot, also from the same chest. Chances: [[Loot Tables]]. [[Magic Find]] helps.
+
+Combat materials (bones, string, leather, rotten flesh, spider eyes, ender pearls) count towards your [[Collections]] once you make it out.
 
 ## Bosses
 Each run has one of three bosses. Every attack is announced by a circle or a line. Below half health they get a third attack.
@@ -56,6 +71,12 @@ Each run has one of three bosses. Every attack is announced by a circle or a lin
 - On stage I the boss drops a **lootbox key** for each of them, up to 2 per day.
 - Each boss has its own **fragment** for legendary armor and swords, see below. Below 100% the chance rises with Magic Find.
 - After the fight no enemies come for 25 seconds.
+
+### Elite bosses
+60% more health, 25% more damage, all attacks from the start and shorter breaks. In return you get **twice** the loot, coins and XP, and twice the fragment chance (50% on stage I, 100% on II, two fragments on III).
+
+- **With a Cursed Sigil:** elite enemies have a 20% chance to drop one, at most one per run for the whole team. Pick it up with a right-click and **hold it in your hand** while you stand in the first boss ring. If the boss appears by itself at 15:00, it is a normal one and the sigil is gone.
+- **From 25:00:** once the first boss is defeated, a second ring appears. It always calls an elite boss.
 
 ## Legendary gear
 | Fragment | Boss | Used for |

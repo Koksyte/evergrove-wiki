@@ -10,13 +10,13 @@ Explanation: [[Daily Quests]].
 
 ## Rewards
 
-| Rarity | Coins | Server XP |
-|---|---|---|
-| Common | 1,000 | 20 |
-| Uncommon | 2,500 | 40 |
-| Rare | 5,000 | 75 |
-| Epic | 7,500 | 120 |
-| Legendary | 10,000 | 200 |
+| Rarity | Coins | Server XP | Lootbox keys |
+|---|---|---|---|
+| Common | 1,000 | 20 | 1 |
+| Uncommon | 2,500 | 40 | 1 |
+| Rare | 5,000 | 75 | 1 |
+| Epic | 7,500 | 120 | 1 |
+| Legendary | 10,000 | 200 | 1 |
 
 All 5 in one day: +5 lootbox keys.
 

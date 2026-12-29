@@ -28,7 +28,7 @@ Example: server level 60, combat 5 → P = 30 + 7.5 = **37**.
 | Depth | below Y 50: +1 per 10 blocks, below Y 0 every block counts double |
 | Deep Dark | +10 |
 | Nether | +15 |
-| End | +25 |
+| End | +15 |
 | Night | +2 |
 
 **Minimums:** below Y 0, mobs are at least level 15, below Y −30 at least level 30, no matter who shows up. The [[Farm World]] has no distance rings, only depth counts there.

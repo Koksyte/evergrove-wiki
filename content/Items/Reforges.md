@@ -26,4 +26,6 @@ A reforge gives your item extra stats and puts a word in front of its name (for 
 
 Armor gets some reforges only for its own skill, for example Swift with Mining Speed on mining armor.
 
+**Brutal and Prismatic grow with your weapon:** their Damage is at least a share of the weapon's own Damage. Brutal gives 7.5% on Uncommon, 10% on Rare, 12.5% on Epic and 15% on Legendary, Prismatic a bit less.
+
 All reforges: [[Reforge List]].

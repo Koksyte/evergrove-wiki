@@ -31,8 +31,8 @@ All pets with stats and perks. Explanation: [[Pets]].
 | Wolf | Common | Combat | Potato | Crit Damage +0.15/Level, Strength +0.1/Level |
 | Iron Golem | Common | Combat | Pumpkin | Health +0.75/Level, Defense +0.4/Level |
 | Blaze | Common | Combat | Nether Wart | Strength +0.25/Level |
-| Phantom | Common | Combat | Sugar Cane | Magic Find +0.075/Level, Crit Chance +0.075/Level |
-| Ender Dragon | Common | Combat | Melon Slice | Strength +0.3/Level, Crit Damage +0.25/Level, Crit Chance +0.05/Level |
+| Phantom | Common | Combat | Sugar Cane | Magic Find +0.075/Level, Crit Chance +0.113/Level |
+| Ender Dragon | Common | Combat | Melon Slice | Strength +0.3/Level, Crit Damage +0.25/Level, Crit Chance +0.075/Level |
 
 ## Perks
 

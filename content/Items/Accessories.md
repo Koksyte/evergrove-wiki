@@ -12,4 +12,6 @@ Accessories give you stats as long as they are **anywhere in your inventory** or
 
 The accessory bag (`/accessories`) is a separate [[Sacks|sack]] for accessories.
 
+The **Magnet Charm** can be turned off: left-click it in the accessory bag, or right-click with it in your hand. It never pulls in items you threw away yourself.
+
 All accessories: [[Accessory List]].

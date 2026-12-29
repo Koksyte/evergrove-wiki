@@ -11,7 +11,8 @@ Open with `/enchanter` (`/et`) or at any enchanting table.
 - In the enchanter, enchants go up to **level 5**.
 - **Cost in XP levels:** 10 + (level − 1) × 5, so 10, 15, 20, 25, 30.
 - **Shift right-click** on an existing enchant removes it.
-- Enchants that exclude each other (for example Smite and Bane) replace one another.
+- **All enchants fit on one item at the same time.** Keen Edge, Smite, Bane and Voidbane work together on a sword.
+- **Keen Edge** gives +3 Damage per level, or 4% of the weapon's own Damage if that is more. **Voidbane** deals more damage to Endermen, Endermites, Shulkers and the Ender Dragon.
 
 ## Higher levels and books
 Beyond level 5 you need books and the [[Anvil]]: two identical books make one level higher. High-level books also come from [[Loot and Treasure|lootboxes and treasure finds]].

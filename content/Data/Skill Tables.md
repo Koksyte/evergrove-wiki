@@ -260,6 +260,8 @@ Per level: **+5 Woodchopping Fortune**
 
 ## Combat
 
+Per level: **+1% Crit Damage**
+
 | Level | XP for this level | Total XP | Coins on level-up |
 |---|---|---|---|
 | 1 | 50 | 50 | 1,000 |

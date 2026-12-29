@@ -281,26 +281,29 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Common | 66.1% | 66.1% | 66.1% | 66.1% | 66.1% | 66.1% |
-| Uncommon | 33.9% | 33.9% | 33.9% | 33.9% | 33.9% | 33.9% |
+| Common | 68.2% | 68.2% | 68.2% | 68.2% | 68.2% | 68.2% |
+| Uncommon | 31.8% | 31.8% | 31.8% | 31.8% | 31.8% | 31.8% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Iron Ingot | 8-24 | Common | 14 | 12.5% | 12.5% | 12.5% |
-| Coal | 16-48 | Common | 10 | 8.93% | 8.93% | 8.93% |
-| Copper Ingot | 12-32 | Common | 10 | 8.93% | 8.93% | 8.93% |
-| Bone | 8-24 | Common | 8 | 7.14% | 7.14% | 7.14% |
-| Leather | 6-16 | Common | 8 | 7.14% | 7.14% | 7.14% |
-| Mossy Cobblestone | 16-64 | Common | 8 | 7.14% | 7.14% | 7.14% |
-| Mossy Stone Bricks | 16-64 | Common | 8 | 7.14% | 7.14% | 7.14% |
-| String | 8-24 | Common | 8 | 7.14% | 7.14% | 7.14% |
-| Gold Ingot | 6-16 | Uncommon | 10 | 8.93% | 8.93% | 8.93% |
-| Enchanted Bottle | 2-6 | Uncommon | 8 | 7.14% | 7.14% | 7.14% |
-| Lapis Lazuli | 12-32 | Uncommon | 8 | 7.14% | 7.14% | 7.14% |
-| Redstone | 16-48 | Uncommon | 8 | 7.14% | 7.14% | 7.14% |
-| Diamond | 1-4 | Uncommon | 4 | 3.57% | 3.57% | 3.57% |
+| Iron Ingot | 8-24 | Common | 14 | 10.6% | 10.6% | 10.6% |
+| Coal | 16-48 | Common | 10 | 7.58% | 7.58% | 7.58% |
+| Copper Ingot | 12-32 | Common | 10 | 7.58% | 7.58% | 7.58% |
+| Bone | 8-24 | Common | 8 | 6.06% | 6.06% | 6.06% |
+| Leather | 6-16 | Common | 8 | 6.06% | 6.06% | 6.06% |
+| Mossy Cobblestone | 16-64 | Common | 8 | 6.06% | 6.06% | 6.06% |
+| Mossy Stone Bricks | 16-64 | Common | 8 | 6.06% | 6.06% | 6.06% |
+| Rotten Flesh | 8-24 | Common | 8 | 6.06% | 6.06% | 6.06% |
+| Spider Eye | 6-16 | Common | 8 | 6.06% | 6.06% | 6.06% |
+| String | 8-24 | Common | 8 | 6.06% | 6.06% | 6.06% |
+| Gold Ingot | 6-16 | Uncommon | 10 | 7.58% | 7.58% | 7.58% |
+| Enchanted Bottle | 2-6 | Uncommon | 8 | 6.06% | 6.06% | 6.06% |
+| Lapis Lazuli | 12-32 | Uncommon | 8 | 6.06% | 6.06% | 6.06% |
+| Redstone | 16-48 | Uncommon | 8 | 6.06% | 6.06% | 6.06% |
+| Diamond | 1-4 | Uncommon | 4 | 3.03% | 3.03% | 3.03% |
+| Ender Pearl | 2-6 | Uncommon | 4 | 3.03% | 3.03% | 3.03% |
 
 ## Dungeon enemies (`dungeon_mob`)
 
