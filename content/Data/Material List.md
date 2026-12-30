@@ -83,6 +83,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Compressed Warped Stem | Rare | Woodchopping | Compressed from 1,600 Warped Stem. |
 | Compressed Wheat | Rare | Farming | Compressed from 3,200 Wheat. |
 | Compressed Wool | Rare | Farming | Compressed from 20 Refined Wool. |
+| Echo Heart | Legendary | Combat | Hold it to your ear. Dropped by the Deepcaller in dungeons. |
 | Geode Shard | Legendary | Mining | Found deep inside ore veins. |
 | Heartwood | Epic | Woodchopping | The living core of an old tree. |
 | Hollow Heart | Legendary | Combat | It still beats, slowly. Dropped by the Hollow Warden in dungeons. |
@@ -157,4 +158,6 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Refined Wheat | Uncommon | Farming | Compressed from 160 Wheat. |
 | Refined Wool | Uncommon | Farming | Compressed from 160 Wool. |
 | Resonant Geode | Mythic | Mining | Eight shards, bound into one. |
+| Sunveil Prism | Legendary | Combat | Every side shows another sun. Dropped by the Sunveil Oracle in dungeons. |
+| Threefold Crown | Legendary | Combat | Made for three heads. Dropped by the Threefold King in dungeons. |
 | Verdant Seed | Epic | Farming | A seed that never stops growing. |

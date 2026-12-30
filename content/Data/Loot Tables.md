@@ -166,7 +166,7 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 | Treasure Hunter V (book) | 1 | Epic | 0.6 | 0.089% (1 in 1,120) | 0.18% | 0.29% |
 | Ward Armor Trim Smithing Template | 1 | Epic | 0.6 | 0.089% (1 in 1,120) | 0.18% | 0.29% |
 | Silence Armor Trim Smithing Template | 1 | Epic | 0.5 | 0.074% (1 in 1,344) | 0.15% | 0.24% |
-| Enchanted Golden Apple | 1 | Legendary | 0.3 | 0.045% (1 in 2,241) | 0.11% | 0.18% |
+| Enchanted Golden Apple | 5 | Legendary | 0.3 | 0.045% (1 in 2,241) | 0.11% | 0.18% |
 | Geode Shard | 1 | Legendary | 0.3 | 0.045% (1 in 2,241) | 0.11% | 0.18% |
 | Grand Enchanted Bottle | 1 | Legendary | 0.3 | 0.045% (1 in 2,241) | 0.11% | 0.18% |
 | Nether Star | 1 | Legendary | 0.2 | 0.03% (1 in 3,361) | 0.072% (1 in 1,380) | 0.12% |
@@ -344,28 +344,28 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 70.5% | 56.7% | 47.5% | 35.8% | 28.7% | 20.6% |
-| Epic | 21.4% | 30.1% | 36% | 43.4% | 47.8% | 53% |
-| Legendary | 7.9% | 12.7% | 16% | 20.1% | 22.5% | 25.4% |
-| Mythic | 0.27% | 0.48% | 0.63% | 0.81% | 0.92% | 1.05% |
+| Uncommon | 67.3% | 52.7% | 43.3% | 31.9% | 25.3% | 17.9% |
+| Epic | 20.4% | 28% | 32.8% | 38.7% | 42.2% | 46% |
+| Legendary | 11.6% | 18.2% | 22.5% | 27.6% | 30.6% | 33.9% |
+| Mythic | 0.61% | 1.08% | 1.38% | 1.74% | 1.95% | 2.19% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Enchanted Bottle | 16-48 | Uncommon | 30 | 32% | 21.6% | 13% |
-| Diamond | 6-14 | Uncommon | 16 | 17.1% | 11.5% | 6.96% |
-| Flowering Azalea Leaves | 32-64 | Uncommon | 10 | 10.7% | 7.19% | 4.35% |
-| Verdant Froglight | 8-24 | Uncommon | 10 | 10.7% | 7.19% | 4.35% |
-| Growth V (book) | 1 | Epic | 5 | 5.34% | 8.99% | 12% |
-| Keen Edge V (book) | 1 | Epic | 5 | 5.34% | 8.99% | 12% |
-| Power V (book) | 1 | Epic | 5 | 5.34% | 8.99% | 12% |
-| Protection V (book) | 1 | Epic | 5 | 5.34% | 8.99% | 12% |
-| Grand Enchanted Bottle | 1 | Legendary | 5 | 5.34% | 10.8% | 15.2% |
-| Critical VI (book) | 1 | Legendary | 0.8 | 0.85% | 1.73% | 2.44% |
-| Growth VI (book) | 1 | Legendary | 0.8 | 0.85% | 1.73% | 2.44% |
-| Protection VI (book) | 1 | Legendary | 0.8 | 0.85% | 1.73% | 2.44% |
-| Mythic Enchanted Bottle | 1 | Mythic | 0.25 | 0.27% | 0.63% | 0.92% |
+| Enchanted Bottle | 16-48 | Uncommon | 30 | 30.6% | 19.7% | 11.5% |
+| Diamond | 6-14 | Uncommon | 16 | 16.3% | 10.5% | 6.13% |
+| Flowering Azalea Leaves | 32-64 | Uncommon | 10 | 10.2% | 6.57% | 3.83% |
+| Verdant Froglight | 8-24 | Uncommon | 10 | 10.2% | 6.57% | 3.83% |
+| Growth V (book) | 1 | Epic | 5 | 5.1% | 8.21% | 10.5% |
+| Keen Edge V (book) | 1 | Epic | 5 | 5.1% | 8.21% | 10.5% |
+| Power V (book) | 1 | Epic | 5 | 5.1% | 8.21% | 10.5% |
+| Protection V (book) | 1 | Epic | 5 | 5.1% | 8.21% | 10.5% |
+| Grand Enchanted Bottle | 1 | Legendary | 9 | 9.18% | 17.7% | 24.1% |
+| Critical VI (book) | 1 | Legendary | 0.8 | 0.82% | 1.58% | 2.15% |
+| Growth VI (book) | 1 | Legendary | 0.8 | 0.82% | 1.58% | 2.15% |
+| Protection VI (book) | 1 | Legendary | 0.8 | 0.82% | 1.58% | 2.15% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.6 | 0.61% | 1.38% | 1.95% |
 
 ## Dungeon enemies, stage II (`dungeon_mob_2`)
 
@@ -442,29 +442,29 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 54.9% | 39.6% | 30.9% | 21.5% | 16.5% | 11.3% |
-| Epic | 26.3% | 33.2% | 37.1% | 41.4% | 43.6% | 46% |
-| Legendary | 18.1% | 26.1% | 30.6% | 35.5% | 38.2% | 40.9% |
-| Mythic | 0.66% | 1.07% | 1.3% | 1.55% | 1.69% | 1.83% |
+| Uncommon | 51.1% | 35.7% | 27.5% | 18.8% | 14.3% | 9.63% |
+| Epic | 24.5% | 30% | 33% | 36% | 37.7% | 39.3% |
+| Legendary | 23% | 32.2% | 37.1% | 42.2% | 44.9% | 47.7% |
+| Mythic | 1.33% | 2.09% | 2.5% | 2.93% | 3.15% | 3.38% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Enchanted Bottle | 32-64 | Uncommon | 26 | 28.5% | 16.1% | 8.59% |
-| Diamond | 10-20 | Uncommon | 14 | 15.4% | 8.66% | 4.63% |
-| Verdant Froglight | 16-32 | Uncommon | 10 | 11% | 6.19% | 3.3% |
-| Growth V (book) | 1 | Epic | 6 | 6.59% | 9.28% | 10.9% |
-| Keen Edge V (book) | 1 | Epic | 6 | 6.59% | 9.28% | 10.9% |
-| Power V (book) | 1 | Epic | 6 | 6.59% | 9.28% | 10.9% |
-| Protection V (book) | 1 | Epic | 6 | 6.59% | 9.28% | 10.9% |
-| Grand Enchanted Bottle | 1 | Legendary | 9 | 9.88% | 16.7% | 20.8% |
-| Critical VI (book) | 1 | Legendary | 1.5 | 1.65% | 2.78% | 3.47% |
-| Growth VI (book) | 1 | Legendary | 1.5 | 1.65% | 2.78% | 3.47% |
-| Keen Edge VI (book) | 1 | Legendary | 1.5 | 1.65% | 2.78% | 3.47% |
-| Power VI (book) | 1 | Legendary | 1.5 | 1.65% | 2.78% | 3.47% |
-| Protection VI (book) | 1 | Legendary | 1.5 | 1.65% | 2.78% | 3.47% |
-| Mythic Enchanted Bottle | 1 | Mythic | 0.6 | 0.66% | 1.3% | 1.69% |
+| Enchanted Bottle | 32-64 | Uncommon | 26 | 26.6% | 14.3% | 7.42% |
+| Diamond | 10-20 | Uncommon | 14 | 14.3% | 7.69% | 3.99% |
+| Verdant Froglight | 16-32 | Uncommon | 10 | 10.2% | 5.49% | 2.85% |
+| Growth V (book) | 1 | Epic | 6 | 6.13% | 8.24% | 9.41% |
+| Keen Edge V (book) | 1 | Epic | 6 | 6.13% | 8.24% | 9.41% |
+| Power V (book) | 1 | Epic | 6 | 6.13% | 8.24% | 9.41% |
+| Protection V (book) | 1 | Epic | 6 | 6.13% | 8.24% | 9.41% |
+| Grand Enchanted Bottle | 1 | Legendary | 15 | 15.3% | 24.7% | 30% |
+| Critical VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Growth VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Keen Edge VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Power VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Protection VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Mythic Enchanted Bottle | 1 | Mythic | 1.3 | 1.33% | 2.5% | 3.15% |
 
 ## Dungeon bosses, stage III (`dungeon_boss_3`)
 
@@ -472,32 +472,540 @@ Quartz Block (16-64), Smooth Quartz (16-64), Quartz Bricks (16-64), Quartz Pilla
 
 | Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
 |---|---|---|---|---|---|---|
-| Uncommon | 30.2% | 18.4% | 13.2% | 8.45% | 6.21% | 4.06% |
-| Epic | 25.1% | 26.8% | 27.5% | 28.2% | 28.5% | 28.8% |
-| Legendary | 42.1% | 51.3% | 55.3% | 59% | 60.7% | 62.4% |
-| Mythic | 2.64% | 3.61% | 4.04% | 4.44% | 4.62% | 4.8% |
+| Uncommon | 26.9% | 16% | 11.4% | 7.21% | 5.27% | 3.43% |
+| Epic | 22.4% | 23.3% | 23.7% | 24% | 24.2% | 24.3% |
+| Legendary | 46.6% | 55.3% | 59% | 62.3% | 63.8% | 65.3% |
+| Mythic | 4.04% | 5.4% | 5.97% | 6.48% | 6.72% | 6.95% |
 
 **All entries**
 
 | Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
 |---|---|---|---|---|---|---|
-| Diamond | 16-32 | Uncommon | 14 | 17.6% | 7.7% | 3.62% |
-| Verdant Froglight | 32-64 | Uncommon | 10 | 12.6% | 5.5% | 2.59% |
-| Growth V (book) | 1 | Epic | 5 | 6.28% | 6.87% | 7.12% |
-| Keen Edge V (book) | 1 | Epic | 5 | 6.28% | 6.87% | 7.12% |
-| Power V (book) | 1 | Epic | 5 | 6.28% | 6.87% | 7.12% |
-| Protection V (book) | 1 | Epic | 5 | 6.28% | 6.87% | 7.12% |
-| Grand Enchanted Bottle | 1-2 | Legendary | 16 | 20.1% | 26.4% | 29% |
-| Critical VI (book) | 1 | Legendary | 3.5 | 4.4% | 5.77% | 6.34% |
-| Growth VI (book) | 1 | Legendary | 3.5 | 4.4% | 5.77% | 6.34% |
-| Keen Edge VI (book) | 1 | Legendary | 3.5 | 4.4% | 5.77% | 6.34% |
-| Power VI (book) | 1 | Legendary | 3.5 | 4.4% | 5.77% | 6.34% |
-| Protection VI (book) | 1 | Legendary | 3.5 | 4.4% | 5.77% | 6.34% |
-| Mythic Enchanted Bottle | 1 | Mythic | 1.5 | 1.88% | 2.89% | 3.3% |
-| Growth VII (book) | 1 | Mythic | 0.15 | 0.19% | 0.29% | 0.33% |
-| Keen Edge VII (book) | 1 | Mythic | 0.15 | 0.19% | 0.29% | 0.33% |
-| Power VII (book) | 1 | Mythic | 0.15 | 0.19% | 0.29% | 0.33% |
-| Protection VII (book) | 1 | Mythic | 0.15 | 0.19% | 0.29% | 0.33% |
+| Diamond | 16-32 | Uncommon | 14 | 15.7% | 6.63% | 3.08% |
+| Verdant Froglight | 32-64 | Uncommon | 10 | 11.2% | 4.74% | 2.2% |
+| Growth V (book) | 1 | Epic | 5 | 5.61% | 5.92% | 6.04% |
+| Keen Edge V (book) | 1 | Epic | 5 | 5.61% | 5.92% | 6.04% |
+| Power V (book) | 1 | Epic | 5 | 5.61% | 5.92% | 6.04% |
+| Protection V (book) | 1 | Epic | 5 | 5.61% | 5.92% | 6.04% |
+| Grand Enchanted Bottle | 1-2 | Legendary | 24 | 26.9% | 34.1% | 36.9% |
+| Critical VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Growth VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Keen Edge VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Power VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Protection VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Mythic Enchanted Bottle | 1 | Mythic | 3 | 3.37% | 4.97% | 5.6% |
+| Growth VII (book) | 1 | Mythic | 0.15 | 0.17% | 0.25% | 0.28% |
+| Keen Edge VII (book) | 1 | Mythic | 0.15 | 0.17% | 0.25% | 0.28% |
+| Power VII (book) | 1 | Mythic | 0.15 | 0.17% | 0.25% | 0.28% |
+| Protection VII (book) | 1 | Mythic | 0.15 | 0.17% | 0.25% | 0.28% |
+
+## Temple chests (`temple_chest`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Common | 66.2% | 66.2% | 66.2% | 66.2% | 66.2% | 66.2% |
+| Uncommon | 33.8% | 33.8% | 33.8% | 33.8% | 33.8% | 33.8% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Iron Ingot | 8-24 | Common | 14 | 10.3% | 10.3% | 10.3% |
+| Coal | 16-48 | Common | 10 | 7.35% | 7.35% | 7.35% |
+| Copper Ingot | 12-32 | Common | 10 | 7.35% | 7.35% | 7.35% |
+| Bone | 8-24 | Common | 8 | 5.88% | 5.88% | 5.88% |
+| Leather | 6-16 | Common | 8 | 5.88% | 5.88% | 5.88% |
+| Rotten Flesh | 8-24 | Common | 8 | 5.88% | 5.88% | 5.88% |
+| Sandstone | 16-64 | Common | 8 | 5.88% | 5.88% | 5.88% |
+| Spider Eye | 6-16 | Common | 8 | 5.88% | 5.88% | 5.88% |
+| String | 8-24 | Common | 8 | 5.88% | 5.88% | 5.88% |
+| Terracotta | 16-64 | Common | 8 | 5.88% | 5.88% | 5.88% |
+| Gold Ingot | 8-20 | Uncommon | 14 | 10.3% | 10.3% | 10.3% |
+| Enchanted Bottle | 2-6 | Uncommon | 8 | 5.88% | 5.88% | 5.88% |
+| Lapis Lazuli | 12-32 | Uncommon | 8 | 5.88% | 5.88% | 5.88% |
+| Redstone | 16-48 | Uncommon | 8 | 5.88% | 5.88% | 5.88% |
+| Diamond | 1-4 | Uncommon | 4 | 2.94% | 2.94% | 2.94% |
+| Ender Pearl | 2-6 | Uncommon | 4 | 2.94% | 2.94% | 2.94% |
+
+## Temple enemies (`temple_mob`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 86.9% | 81% | 75.9% | 67.4% | 60.7% | 50.5% |
+| Rare | 11.1% | 15.5% | 19.4% | 25.8% | 31% | 38.7% |
+| Epic | 1.66% | 2.72% | 3.63% | 5.17% | 6.39% | 8.22% |
+| Legendary | 0.37% | 0.69% | 0.97% | 1.43% | 1.81% | 2.36% |
+| Mythic | 0.028% | 0.058% | 0.085% | 0.13% | 0.16% | 0.22% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Enchanted Bottle | 4-12 | Uncommon | 30 | 27.7% | 24.2% | 19.4% |
+| Chiseled Sandstone | 16-64 | Uncommon | 12 | 11.1% | 9.69% | 7.74% |
+| Diamond | 2-6 | Uncommon | 12 | 11.1% | 9.69% | 7.74% |
+| Chiseled Red Sandstone | 16-64 | Uncommon | 10 | 9.24% | 8.08% | 6.45% |
+| Orange Glazed Terracotta | 4-12 | Uncommon | 10 | 9.24% | 8.08% | 6.45% |
+| Smooth Sandstone | 16-48 | Uncommon | 10 | 9.24% | 8.08% | 6.45% |
+| Torchflower Seeds | 2-6 | Uncommon | 10 | 9.24% | 8.08% | 6.45% |
+| Growth IV (book) | 1 | Rare | 3 | 2.77% | 4.85% | 7.74% |
+| Keen Edge IV (book) | 1 | Rare | 3 | 2.77% | 4.85% | 7.74% |
+| Power IV (book) | 1 | Rare | 3 | 2.77% | 4.85% | 7.74% |
+| Protection IV (book) | 1 | Rare | 3 | 2.77% | 4.85% | 7.74% |
+| Critical V (book) | 1 | Epic | 0.6 | 0.55% | 1.21% | 2.13% |
+| Growth V (book) | 1 | Epic | 0.6 | 0.55% | 1.21% | 2.13% |
+| Protection V (book) | 1 | Epic | 0.6 | 0.55% | 1.21% | 2.13% |
+| Grand Enchanted Bottle | 1 | Legendary | 0.4 | 0.37% | 0.97% | 1.81% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.03 | 0.028% (1 in 3,608) | 0.085% (1 in 1,179) | 0.16% |
+
+## Temple enemies, stage II (`temple_mob_2`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 80.5% | 71.8% | 64.8% | 54.3% | 46.7% | 36.4% |
+| Rare | 11.2% | 15% | 18.1% | 22.7% | 26% | 30.5% |
+| Epic | 7.02% | 11% | 14.1% | 18.9% | 22.4% | 27% |
+| Legendary | 1.12% | 2% | 2.71% | 3.79% | 4.56% | 5.59% |
+| Mythic | 0.075% | 0.15% | 0.21% | 0.3% | 0.37% | 0.46% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Enchanted Bottle | 8-20 | Uncommon | 30 | 28.1% | 22.6% | 16.3% |
+| Diamond | 4-10 | Uncommon | 12 | 11.2% | 9.05% | 6.51% |
+| Chiseled Sandstone | 32-64 | Uncommon | 10 | 9.37% | 7.54% | 5.43% |
+| Torchflower Seeds | 4-10 | Uncommon | 10 | 9.37% | 7.54% | 5.43% |
+| Ochre Froglight | 4-12 | Uncommon | 8 | 7.49% | 6.03% | 4.34% |
+| Orange Glazed Terracotta | 8-16 | Uncommon | 8 | 7.49% | 6.03% | 4.34% |
+| Smooth Sandstone | 32-64 | Uncommon | 8 | 7.49% | 6.03% | 4.34% |
+| Growth IV (book) | 1 | Rare | 3 | 2.81% | 4.52% | 6.51% |
+| Keen Edge IV (book) | 1 | Rare | 3 | 2.81% | 4.52% | 6.51% |
+| Power IV (book) | 1 | Rare | 3 | 2.81% | 4.52% | 6.51% |
+| Protection IV (book) | 1 | Rare | 3 | 2.81% | 4.52% | 6.51% |
+| Critical V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Growth V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Keen Edge V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Power V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Protection V (book) | 1 | Epic | 1.5 | 1.4% | 2.83% | 4.48% |
+| Grand Enchanted Bottle | 1 | Legendary | 1.2 | 1.12% | 2.71% | 4.56% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.08 | 0.075% (1 in 1,335) | 0.21% | 0.37% |
+
+## Temple enemies, stage III (`temple_mob_3`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 83% | 72.8% | 64.8% | 53.1% | 45% | 34.5% |
+| Epic | 11.9% | 18.2% | 23.1% | 30.3% | 35.4% | 41.9% |
+| Legendary | 4.94% | 8.66% | 11.6% | 15.8% | 18.7% | 22.6% |
+| Mythic | 0.2% | 0.39% | 0.54% | 0.76% | 0.91% | 1.11% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Enchanted Bottle | 16-32 | Uncommon | 28 | 27.7% | 21.6% | 15% |
+| Diamond | 6-14 | Uncommon | 12 | 11.9% | 9.25% | 6.43% |
+| Chiseled Sandstone | 32-64 | Uncommon | 10 | 9.88% | 7.71% | 5.36% |
+| Torchflower Seeds | 6-14 | Uncommon | 10 | 9.88% | 7.71% | 5.36% |
+| Ochre Froglight | 4-12 | Uncommon | 8 | 7.91% | 6.17% | 4.28% |
+| Orange Glazed Terracotta | 8-16 | Uncommon | 8 | 7.91% | 6.17% | 4.28% |
+| Smooth Sandstone | 32-64 | Uncommon | 8 | 7.91% | 6.17% | 4.28% |
+| Growth V (book) | 1 | Epic | 3 | 2.96% | 5.78% | 8.84% |
+| Keen Edge V (book) | 1 | Epic | 3 | 2.96% | 5.78% | 8.84% |
+| Power V (book) | 1 | Epic | 3 | 2.96% | 5.78% | 8.84% |
+| Protection V (book) | 1 | Epic | 3 | 2.96% | 5.78% | 8.84% |
+| Grand Enchanted Bottle | 1 | Legendary | 2.5 | 2.47% | 5.78% | 9.37% |
+| Critical VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Growth VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Keen Edge VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Power VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Protection VI (book) | 1 | Legendary | 0.5 | 0.49% | 1.16% | 1.87% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.2 | 0.2% | 0.54% | 0.91% |
+
+## Temple bosses (`temple_boss`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 67.3% | 52.7% | 43.3% | 31.9% | 25.3% | 17.9% |
+| Epic | 20.4% | 28% | 32.8% | 38.7% | 42.2% | 46% |
+| Legendary | 11.6% | 18.2% | 22.5% | 27.6% | 30.6% | 33.9% |
+| Mythic | 0.61% | 1.08% | 1.38% | 1.74% | 1.95% | 2.19% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Enchanted Bottle | 16-48 | Uncommon | 30 | 30.6% | 19.7% | 11.5% |
+| Diamond | 6-14 | Uncommon | 16 | 16.3% | 10.5% | 6.13% |
+| Cut Red Sandstone | 32-64 | Uncommon | 10 | 10.2% | 6.57% | 3.83% |
+| Ochre Froglight | 8-24 | Uncommon | 10 | 10.2% | 6.57% | 3.83% |
+| Growth V (book) | 1 | Epic | 5 | 5.1% | 8.21% | 10.5% |
+| Keen Edge V (book) | 1 | Epic | 5 | 5.1% | 8.21% | 10.5% |
+| Power V (book) | 1 | Epic | 5 | 5.1% | 8.21% | 10.5% |
+| Protection V (book) | 1 | Epic | 5 | 5.1% | 8.21% | 10.5% |
+| Grand Enchanted Bottle | 1 | Legendary | 9 | 9.18% | 17.7% | 24.1% |
+| Critical VI (book) | 1 | Legendary | 0.8 | 0.82% | 1.58% | 2.15% |
+| Growth VI (book) | 1 | Legendary | 0.8 | 0.82% | 1.58% | 2.15% |
+| Protection VI (book) | 1 | Legendary | 0.8 | 0.82% | 1.58% | 2.15% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.6 | 0.61% | 1.38% | 1.95% |
+
+## Temple bosses, stage II (`temple_boss_2`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 51.1% | 35.7% | 27.5% | 18.8% | 14.3% | 9.63% |
+| Epic | 24.5% | 30% | 33% | 36% | 37.7% | 39.3% |
+| Legendary | 23% | 32.2% | 37.1% | 42.2% | 44.9% | 47.7% |
+| Mythic | 1.33% | 2.09% | 2.5% | 2.93% | 3.15% | 3.38% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Enchanted Bottle | 32-64 | Uncommon | 26 | 26.6% | 14.3% | 7.42% |
+| Diamond | 10-20 | Uncommon | 14 | 14.3% | 7.69% | 3.99% |
+| Ochre Froglight | 16-32 | Uncommon | 10 | 10.2% | 5.49% | 2.85% |
+| Growth V (book) | 1 | Epic | 6 | 6.13% | 8.24% | 9.41% |
+| Keen Edge V (book) | 1 | Epic | 6 | 6.13% | 8.24% | 9.41% |
+| Power V (book) | 1 | Epic | 6 | 6.13% | 8.24% | 9.41% |
+| Protection V (book) | 1 | Epic | 6 | 6.13% | 8.24% | 9.41% |
+| Grand Enchanted Bottle | 1 | Legendary | 15 | 15.3% | 24.7% | 30% |
+| Critical VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Growth VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Keen Edge VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Power VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Protection VI (book) | 1 | Legendary | 1.5 | 1.53% | 2.47% | 3% |
+| Mythic Enchanted Bottle | 1 | Mythic | 1.3 | 1.33% | 2.5% | 3.15% |
+
+## Temple bosses, stage III (`temple_boss_3`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 26.9% | 16% | 11.4% | 7.21% | 5.27% | 3.43% |
+| Epic | 22.4% | 23.3% | 23.7% | 24% | 24.2% | 24.3% |
+| Legendary | 46.6% | 55.3% | 59% | 62.3% | 63.8% | 65.3% |
+| Mythic | 4.04% | 5.4% | 5.97% | 6.48% | 6.72% | 6.95% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Diamond | 16-32 | Uncommon | 14 | 15.7% | 6.63% | 3.08% |
+| Ochre Froglight | 32-64 | Uncommon | 10 | 11.2% | 4.74% | 2.2% |
+| Growth V (book) | 1 | Epic | 5 | 5.61% | 5.92% | 6.04% |
+| Keen Edge V (book) | 1 | Epic | 5 | 5.61% | 5.92% | 6.04% |
+| Power V (book) | 1 | Epic | 5 | 5.61% | 5.92% | 6.04% |
+| Protection V (book) | 1 | Epic | 5 | 5.61% | 5.92% | 6.04% |
+| Grand Enchanted Bottle | 1-2 | Legendary | 24 | 26.9% | 34.1% | 36.9% |
+| Critical VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Growth VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Keen Edge VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Power VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Protection VI (book) | 1 | Legendary | 3.5 | 3.93% | 4.97% | 5.38% |
+| Mythic Enchanted Bottle | 1 | Mythic | 3 | 3.37% | 4.97% | 5.6% |
+| Growth VII (book) | 1 | Mythic | 0.15 | 0.17% | 0.25% | 0.28% |
+| Keen Edge VII (book) | 1 | Mythic | 0.15 | 0.17% | 0.25% | 0.28% |
+| Power VII (book) | 1 | Mythic | 0.15 | 0.17% | 0.25% | 0.28% |
+| Protection VII (book) | 1 | Mythic | 0.15 | 0.17% | 0.25% | 0.28% |
+
+## Dungeon enemies, stage IV (`dungeon_mob_4`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 78.8% | 66.6% | 57.6% | 45.4% | 37.5% | 27.8% |
+| Epic | 11.8% | 17.5% | 21.6% | 27.3% | 30.9% | 35.4% |
+| Legendary | 8.87% | 15% | 19.4% | 25.6% | 29.5% | 34.4% |
+| Mythic | 0.51% | 0.97% | 1.31% | 1.77% | 2.07% | 2.44% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Enchanted Bottle | 24-48 | Uncommon | 24 | 23.6% | 17.3% | 11.2% |
+| Diamond | 8-18 | Uncommon | 12 | 11.8% | 8.64% | 5.62% |
+| Chiseled Stone Bricks | 32-64 | Uncommon | 10 | 9.85% | 7.2% | 4.69% |
+| Torchflower Seeds | 6-14 | Uncommon | 10 | 9.85% | 7.2% | 4.69% |
+| Flowering Azalea | 8-16 | Uncommon | 8 | 7.88% | 5.76% | 3.75% |
+| Pale Moss Block | 32-64 | Uncommon | 8 | 7.88% | 5.76% | 3.75% |
+| Verdant Froglight | 4-12 | Uncommon | 8 | 7.88% | 5.76% | 3.75% |
+| Growth V (book) | 1 | Epic | 3 | 2.96% | 5.4% | 7.73% |
+| Keen Edge V (book) | 1 | Epic | 3 | 2.96% | 5.4% | 7.73% |
+| Power V (book) | 1 | Epic | 3 | 2.96% | 5.4% | 7.73% |
+| Protection V (book) | 1 | Epic | 3 | 2.96% | 5.4% | 7.73% |
+| Grand Enchanted Bottle | 1 | Legendary | 4 | 3.94% | 8.64% | 13.1% |
+| Critical VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Growth VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Keen Edge VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Power VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Protection VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.4 | 0.39% | 1.01% | 1.59% |
+| Growth VII (book) | 1 | Mythic | 0.03 | 0.03% (1 in 3,384) | 0.076% (1 in 1,322) | 0.12% |
+| Keen Edge VII (book) | 1 | Mythic | 0.03 | 0.03% (1 in 3,384) | 0.076% (1 in 1,322) | 0.12% |
+| Power VII (book) | 1 | Mythic | 0.03 | 0.03% (1 in 3,384) | 0.076% (1 in 1,322) | 0.12% |
+| Protection VII (book) | 1 | Mythic | 0.03 | 0.03% (1 in 3,384) | 0.076% (1 in 1,322) | 0.12% |
+
+## Dungeon enemies, stage V (`dungeon_mob_5`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 75.2% | 61.3% | 51.7% | 39.4% | 31.9% | 23% |
+| Epic | 9.89% | 14.1% | 17% | 20.8% | 23.1% | 25.7% |
+| Legendary | 13.8% | 22.6% | 28.6% | 36.3% | 41.1% | 46.6% |
+| Mythic | 1.11% | 2.03% | 2.67% | 3.49% | 3.99% | 4.58% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Enchanted Bottle | 32-64 | Uncommon | 20 | 19.8% | 13.6% | 8.39% |
+| Diamond | 12-24 | Uncommon | 12 | 11.9% | 8.17% | 5.03% |
+| Chiseled Stone Bricks | 32-64 | Uncommon | 10 | 9.89% | 6.81% | 4.19% |
+| Torchflower Seeds | 6-14 | Uncommon | 10 | 9.89% | 6.81% | 4.19% |
+| Flowering Azalea | 8-16 | Uncommon | 8 | 7.91% | 5.45% | 3.35% |
+| Pale Moss Block | 32-64 | Uncommon | 8 | 7.91% | 5.45% | 3.35% |
+| Verdant Froglight | 4-12 | Uncommon | 8 | 7.91% | 5.45% | 3.35% |
+| Growth V (book) | 1 | Epic | 2.5 | 2.47% | 4.25% | 5.76% |
+| Keen Edge V (book) | 1 | Epic | 2.5 | 2.47% | 4.25% | 5.76% |
+| Power V (book) | 1 | Epic | 2.5 | 2.47% | 4.25% | 5.76% |
+| Protection V (book) | 1 | Epic | 2.5 | 2.47% | 4.25% | 5.76% |
+| Grand Enchanted Bottle | 1-2 | Legendary | 5 | 4.94% | 10.2% | 14.7% |
+| Critical VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Growth VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Keen Edge VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Power VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Protection VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.8 | 0.79% | 1.91% | 2.85% |
+| Growth VII (book) | 1 | Mythic | 0.08 | 0.079% (1 in 1,264) | 0.19% | 0.29% |
+| Keen Edge VII (book) | 1 | Mythic | 0.08 | 0.079% (1 in 1,264) | 0.19% | 0.29% |
+| Power VII (book) | 1 | Mythic | 0.08 | 0.079% (1 in 1,264) | 0.19% | 0.29% |
+| Protection VII (book) | 1 | Mythic | 0.08 | 0.079% (1 in 1,264) | 0.19% | 0.29% |
+
+## Dungeon bosses, stage IV (`dungeon_boss_4`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 24.1% | 13.9% | 9.75% | 6.11% | 4.45% | 2.88% |
+| Epic | 16.1% | 16.2% | 16.3% | 16.3% | 16.3% | 16.3% |
+| Legendary | 53.2% | 61.3% | 64.6% | 67.5% | 68.8% | 70.1% |
+| Mythic | 6.63% | 8.59% | 9.39% | 10.1% | 10.4% | 10.7% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Diamond | 24-48 | Uncommon | 14 | 14.1% | 5.69% | 2.6% |
+| Verdant Froglight | 32-64 | Uncommon | 10 | 10% | 4.06% | 1.85% |
+| Growth V (book) | 1 | Epic | 4 | 4.02% | 4.06% | 4.08% |
+| Keen Edge V (book) | 1 | Epic | 4 | 4.02% | 4.06% | 4.08% |
+| Power V (book) | 1 | Epic | 4 | 4.02% | 4.06% | 4.08% |
+| Protection V (book) | 1 | Epic | 4 | 4.02% | 4.06% | 4.08% |
+| Grand Enchanted Bottle | 1-3 | Legendary | 28 | 28.1% | 34.1% | 36.4% |
+| Critical VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Growth VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Keen Edge VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Power VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Protection VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Mythic Enchanted Bottle | 1 | Mythic | 5 | 5.02% | 7.11% | 7.88% |
+| Growth VII (book) | 1 | Mythic | 0.4 | 0.4% | 0.57% | 0.63% |
+| Keen Edge VII (book) | 1 | Mythic | 0.4 | 0.4% | 0.57% | 0.63% |
+| Power VII (book) | 1 | Mythic | 0.4 | 0.4% | 0.57% | 0.63% |
+| Protection VII (book) | 1 | Mythic | 0.4 | 0.4% | 0.57% | 0.63% |
+
+## Dungeon bosses, stage V (`dungeon_boss_5`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 23.1% | 13% | 9.02% | 5.61% | 4.07% | 2.63% |
+| Epic | 7.69% | 7.57% | 7.52% | 7.48% | 7.46% | 7.44% |
+| Legendary | 57.7% | 64.9% | 67.7% | 70.1% | 71.2% | 72.2% |
+| Mythic | 11.5% | 14.6% | 15.8% | 16.8% | 17.3% | 17.7% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Diamond | 32-64 | Uncommon | 14 | 13.5% | 5.26% | 2.37% |
+| Verdant Froglight | 32-64 | Uncommon | 10 | 9.62% | 3.76% | 1.69% |
+| Growth V (book) | 1 | Epic | 2 | 1.92% | 1.88% | 1.86% |
+| Keen Edge V (book) | 1 | Epic | 2 | 1.92% | 1.88% | 1.86% |
+| Power V (book) | 1 | Epic | 2 | 1.92% | 1.88% | 1.86% |
+| Protection V (book) | 1 | Epic | 2 | 1.92% | 1.88% | 1.86% |
+| Grand Enchanted Bottle | 2-4 | Legendary | 30 | 28.8% | 33.8% | 35.6% |
+| Critical VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Growth VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Keen Edge VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Power VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Protection VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Mythic Enchanted Bottle | 1 | Mythic | 8 | 7.69% | 10.5% | 11.5% |
+| Growth VII (book) | 1 | Mythic | 1 | 0.96% | 1.32% | 1.44% |
+| Keen Edge VII (book) | 1 | Mythic | 1 | 0.96% | 1.32% | 1.44% |
+| Power VII (book) | 1 | Mythic | 1 | 0.96% | 1.32% | 1.44% |
+| Protection VII (book) | 1 | Mythic | 1 | 0.96% | 1.32% | 1.44% |
+
+## Temple enemies, stage IV (`temple_mob_4`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 78.8% | 66.6% | 57.6% | 45.4% | 37.5% | 27.8% |
+| Epic | 11.8% | 17.5% | 21.6% | 27.3% | 30.9% | 35.4% |
+| Legendary | 8.87% | 15% | 19.4% | 25.6% | 29.5% | 34.4% |
+| Mythic | 0.51% | 0.97% | 1.31% | 1.77% | 2.07% | 2.44% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Enchanted Bottle | 24-48 | Uncommon | 24 | 23.6% | 17.3% | 11.2% |
+| Diamond | 8-18 | Uncommon | 12 | 11.8% | 8.64% | 5.62% |
+| Chiseled Sandstone | 32-64 | Uncommon | 10 | 9.85% | 7.2% | 4.69% |
+| Torchflower Seeds | 6-14 | Uncommon | 10 | 9.85% | 7.2% | 4.69% |
+| Ochre Froglight | 4-12 | Uncommon | 8 | 7.88% | 5.76% | 3.75% |
+| Orange Glazed Terracotta | 8-16 | Uncommon | 8 | 7.88% | 5.76% | 3.75% |
+| Smooth Sandstone | 32-64 | Uncommon | 8 | 7.88% | 5.76% | 3.75% |
+| Growth V (book) | 1 | Epic | 3 | 2.96% | 5.4% | 7.73% |
+| Keen Edge V (book) | 1 | Epic | 3 | 2.96% | 5.4% | 7.73% |
+| Power V (book) | 1 | Epic | 3 | 2.96% | 5.4% | 7.73% |
+| Protection V (book) | 1 | Epic | 3 | 2.96% | 5.4% | 7.73% |
+| Grand Enchanted Bottle | 1 | Legendary | 4 | 3.94% | 8.64% | 13.1% |
+| Critical VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Growth VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Keen Edge VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Power VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Protection VI (book) | 1 | Legendary | 1 | 0.99% | 2.16% | 3.28% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.4 | 0.39% | 1.01% | 1.59% |
+| Growth VII (book) | 1 | Mythic | 0.03 | 0.03% (1 in 3,384) | 0.076% (1 in 1,322) | 0.12% |
+| Keen Edge VII (book) | 1 | Mythic | 0.03 | 0.03% (1 in 3,384) | 0.076% (1 in 1,322) | 0.12% |
+| Power VII (book) | 1 | Mythic | 0.03 | 0.03% (1 in 3,384) | 0.076% (1 in 1,322) | 0.12% |
+| Protection VII (book) | 1 | Mythic | 0.03 | 0.03% (1 in 3,384) | 0.076% (1 in 1,322) | 0.12% |
+
+## Temple enemies, stage V (`temple_mob_5`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 75.2% | 61.3% | 51.7% | 39.4% | 31.9% | 23% |
+| Epic | 9.89% | 14.1% | 17% | 20.8% | 23.1% | 25.7% |
+| Legendary | 13.8% | 22.6% | 28.6% | 36.3% | 41.1% | 46.6% |
+| Mythic | 1.11% | 2.03% | 2.67% | 3.49% | 3.99% | 4.58% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Enchanted Bottle | 32-64 | Uncommon | 20 | 19.8% | 13.6% | 8.39% |
+| Diamond | 12-24 | Uncommon | 12 | 11.9% | 8.17% | 5.03% |
+| Chiseled Sandstone | 32-64 | Uncommon | 10 | 9.89% | 6.81% | 4.19% |
+| Torchflower Seeds | 6-14 | Uncommon | 10 | 9.89% | 6.81% | 4.19% |
+| Ochre Froglight | 4-12 | Uncommon | 8 | 7.91% | 5.45% | 3.35% |
+| Orange Glazed Terracotta | 8-16 | Uncommon | 8 | 7.91% | 5.45% | 3.35% |
+| Smooth Sandstone | 32-64 | Uncommon | 8 | 7.91% | 5.45% | 3.35% |
+| Growth V (book) | 1 | Epic | 2.5 | 2.47% | 4.25% | 5.76% |
+| Keen Edge V (book) | 1 | Epic | 2.5 | 2.47% | 4.25% | 5.76% |
+| Power V (book) | 1 | Epic | 2.5 | 2.47% | 4.25% | 5.76% |
+| Protection V (book) | 1 | Epic | 2.5 | 2.47% | 4.25% | 5.76% |
+| Grand Enchanted Bottle | 1-2 | Legendary | 5 | 4.94% | 10.2% | 14.7% |
+| Critical VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Growth VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Keen Edge VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Power VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Protection VI (book) | 1 | Legendary | 1.8 | 1.78% | 3.68% | 5.28% |
+| Mythic Enchanted Bottle | 1 | Mythic | 0.8 | 0.79% | 1.91% | 2.85% |
+| Growth VII (book) | 1 | Mythic | 0.08 | 0.079% (1 in 1,264) | 0.19% | 0.29% |
+| Keen Edge VII (book) | 1 | Mythic | 0.08 | 0.079% (1 in 1,264) | 0.19% | 0.29% |
+| Power VII (book) | 1 | Mythic | 0.08 | 0.079% (1 in 1,264) | 0.19% | 0.29% |
+| Protection VII (book) | 1 | Mythic | 0.08 | 0.079% (1 in 1,264) | 0.19% | 0.29% |
+
+## Temple bosses, stage IV (`temple_boss_4`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 24.1% | 13.9% | 9.75% | 6.11% | 4.45% | 2.88% |
+| Epic | 16.1% | 16.2% | 16.3% | 16.3% | 16.3% | 16.3% |
+| Legendary | 53.2% | 61.3% | 64.6% | 67.5% | 68.8% | 70.1% |
+| Mythic | 6.63% | 8.59% | 9.39% | 10.1% | 10.4% | 10.7% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Diamond | 24-48 | Uncommon | 14 | 14.1% | 5.69% | 2.6% |
+| Ochre Froglight | 32-64 | Uncommon | 10 | 10% | 4.06% | 1.85% |
+| Growth V (book) | 1 | Epic | 4 | 4.02% | 4.06% | 4.08% |
+| Keen Edge V (book) | 1 | Epic | 4 | 4.02% | 4.06% | 4.08% |
+| Power V (book) | 1 | Epic | 4 | 4.02% | 4.06% | 4.08% |
+| Protection V (book) | 1 | Epic | 4 | 4.02% | 4.06% | 4.08% |
+| Grand Enchanted Bottle | 1-3 | Legendary | 28 | 28.1% | 34.1% | 36.4% |
+| Critical VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Growth VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Keen Edge VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Power VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Protection VI (book) | 1 | Legendary | 5 | 5.02% | 6.1% | 6.49% |
+| Mythic Enchanted Bottle | 1 | Mythic | 5 | 5.02% | 7.11% | 7.88% |
+| Growth VII (book) | 1 | Mythic | 0.4 | 0.4% | 0.57% | 0.63% |
+| Keen Edge VII (book) | 1 | Mythic | 0.4 | 0.4% | 0.57% | 0.63% |
+| Power VII (book) | 1 | Mythic | 0.4 | 0.4% | 0.57% | 0.63% |
+| Protection VII (book) | 1 | Mythic | 0.4 | 0.4% | 0.57% | 0.63% |
+
+## Temple bosses, stage V (`temple_boss_5`)
+
+**Chance per rarity**
+
+| Rarity | MF 0 | MF 50 | MF 100 | MF 200 | MF 300 | MF 500 |
+|---|---|---|---|---|---|---|
+| Uncommon | 23.1% | 13% | 9.02% | 5.61% | 4.07% | 2.63% |
+| Epic | 7.69% | 7.57% | 7.52% | 7.48% | 7.46% | 7.44% |
+| Legendary | 57.7% | 64.9% | 67.7% | 70.1% | 71.2% | 72.2% |
+| Mythic | 11.5% | 14.6% | 15.8% | 16.8% | 17.3% | 17.7% |
+
+**All entries**
+
+| Item | Amount | Rarity | Weight | MF 0 | MF 100 | MF 300 |
+|---|---|---|---|---|---|---|
+| Diamond | 32-64 | Uncommon | 14 | 13.5% | 5.26% | 2.37% |
+| Ochre Froglight | 32-64 | Uncommon | 10 | 9.62% | 3.76% | 1.69% |
+| Growth V (book) | 1 | Epic | 2 | 1.92% | 1.88% | 1.86% |
+| Keen Edge V (book) | 1 | Epic | 2 | 1.92% | 1.88% | 1.86% |
+| Power V (book) | 1 | Epic | 2 | 1.92% | 1.88% | 1.86% |
+| Protection V (book) | 1 | Epic | 2 | 1.92% | 1.88% | 1.86% |
+| Grand Enchanted Bottle | 2-4 | Legendary | 30 | 28.8% | 33.8% | 35.6% |
+| Critical VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Growth VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Keen Edge VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Power VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Protection VI (book) | 1 | Legendary | 6 | 5.77% | 6.77% | 7.12% |
+| Mythic Enchanted Bottle | 1 | Mythic | 8 | 7.69% | 10.5% | 11.5% |
+| Growth VII (book) | 1 | Mythic | 1 | 0.96% | 1.32% | 1.44% |
+| Keen Edge VII (book) | 1 | Mythic | 1 | 0.96% | 1.32% | 1.44% |
+| Power VII (book) | 1 | Mythic | 1 | 0.96% | 1.32% | 1.44% |
+| Protection VII (book) | 1 | Mythic | 1 | 0.96% | 1.32% | 1.44% |
 
 ## Dredge (Salvage Rod) (`fishing_blocks`)
 

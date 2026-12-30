@@ -58,8 +58,8 @@ All tools, weapons and bows. Explanation: [[Tools]], [[Weapons and Bows]].
 | Bastion Blade | Rare | Sword | +85 Damage, +35 Strength, +12% Crit Chance, +20% Crit Damage, +10 Combat Fortune | +1 Damage per 500 kills (max +40). +1 Combat Fortune per further Collection tier of the mob drop. |
 | Skybreaker | Rare | Sword | +80 Damage, +30 Strength, +10% Crit Chance | ABILITY · RIGHT CLICK Ground Slam Leap 10 blocks forward. Landing deals 2x weapon damage within 4 blocks. No fall damage. Cooldown: 15s |
 | Cinder Cleaver | Epic | Sword | +130 Damage, +40 Strength, +12% Crit Chance | ABILITY · RIGHT CLICK Cinder Ring Hits all enemies within 5 blocks for 2x weapon damage and sets them on fire. Cooldown: 10s |
-| Paragon Blade | Epic | Sword | +120 Damage, +45 Strength, +30% Crit Damage, +15% Crit Chance, +15 Combat Fortune | +1 Damage per 500 kills (max +40). |
+| Paragon Blade | Epic | Sword | +120 Damage, +45 Strength, +30% Crit Damage, +15% Crit Chance, +15 Combat Fortune | +1 Damage per 500 kills (max +40). +1 Combat Fortune per further Collection tier of the mob drop. |
 | Riftfang | Epic | Sword | +65 Damage, +25 Strength | ABILITY · SNEAK RIGHT CLICK Riftstep Teleport to the targeted block up to 40 blocks away. Cooldown: 12s |
 | Hollow Reaver | Legendary | Sword | +175 Damage, +60 Strength, +20% Crit Damage, +15% Crit Chance | ABILITY · RIGHT CLICK Root Quake Hits all enemies within 6 blocks for 2.5x weapon damage, slows them and heals 2% Health per enemy (max 5). Cooldown: 10s |
-| Venomfang | Legendary | Sword | +150 Damage, +50 Strength, +40% Crit Damage, +20% Crit Chance | ABILITY · PASSIVE Venom Rush Each hit on the same enemy deals 5% more damage, up to 25%. Resets after 4s or on another target |
+| Venomfang | Legendary | Sword | +160 Damage, +50 Strength, +40% Crit Damage, +20% Crit Chance, +20 Combat Fortune | ABILITY · PASSIVE Venom Rush Each hit on the same enemy deals 5% more damage, up to 25%. Resets after 4s or on another target |
 | Growth Staff | Rare | Wand |  | ABILITY · RIGHT CLICK Bloom Crops in a 7x7 area grow one stage. Cooldown: 90s |
