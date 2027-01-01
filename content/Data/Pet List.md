@@ -72,12 +72,12 @@ All pets with stats and perks. Explanation: [[Pets]].
 | Glow Squid | 80 | Luminous | +15% Fishing XP. |
 | Wolf | 1 | Pack | +10% Combat XP. |
 | Iron Golem | 1 | Toss | 10% chance to launch enemies. |
-| Iron Golem | 40 | Guardian | -10% damage from bosses. |
+| Iron Golem | 40 | Guardian | -10% damage from all bosses. |
 | Blaze | 1 | Fireborn | Immune to fire. |
 | Blaze | 40 | Nether Fury | +20% Damage in the Nether. |
 | Phantom | 1 | Night Hunter | +20 Strength at night. |
 | Phantom | 40 | Dusk | +5 Magic Find at night. |
-| Ender Dragon | 1 | Slayer | +10% Damage against bosses. |
+| Ender Dragon | 1 | Slayer | +10% Damage against all bosses. |
 | Ender Dragon | 40 | Dragon Blood | +5% to all combat stats. |
 
 ## Rarity upgrades

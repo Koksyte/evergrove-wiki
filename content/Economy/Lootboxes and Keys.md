@@ -9,7 +9,7 @@ Lootboxes stand in the lobby. You need **keys** to open them, check how many wit
 - **Daily** on your first login (the day starts at 6 am).
 - **[[Daily Quests]]:** 1 key per quest, and 5 more if you finish all 5 in one day.
 - **[[Playtime Rewards]]**.
-- **[[Dungeons]]:** 1 key from the boss on stage I, up to 2 per day. Stages II and III cost keys as a stake.
+- **[[Dungeons]]:** 1 key from each boss, up to 2 per day, and 4 once a day for completing stage V. With keys you can start a run on a higher stage.
 
 ## Boxes
 | Box | Keys | Building rolls | Treasure rolls | Box Magic Find |
@@ -20,6 +20,6 @@ Lootboxes stand in the lobby. You need **keys** to open them, check how many wit
 | Epic | 4 | 5 | 2 | 200 |
 | Legendary | 5 | 6 | 3 | 300 |
 
-Building rolls come from special building blocks, treasure rolls from the treasure table. Your own [[Magic Find]] is added on treasure rolls. Winnings go into a storage you take them out of (shift-click on "Open" skips the animation). Finds from Legendary upward are announced in chat.
+Building rolls come from special building blocks, treasure rolls from the treasure table. Your own [[Magic Find]] is added on treasure rolls. Winnings go into a storage you take them out of (shift-click on "Open" skips the animation). Keys and storage belong to the profile you are playing on. Finds from Legendary upward are announced in chat.
 
 What's inside and how likely: [[Loot and Treasure]] · [[Loot Tables]]

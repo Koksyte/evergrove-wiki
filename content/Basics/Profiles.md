@@ -9,6 +9,6 @@ With `/profile` you get up to **5 save slots**. Each has its own inventory, coin
 - **Switch:** click the dye below the profile.
 - **Rename and delete:** in the same menu (delete with right-click, with confirmation).
 
-Friends, guilds and lootbox keys belong to your account, not to a profile.
+Friends and guilds belong to your account, not to a profile. [[Lootboxes and Keys|Lootbox keys]] and the lootbox storage belong to the profile that earned them.
 
 See also: [[Loadouts]]

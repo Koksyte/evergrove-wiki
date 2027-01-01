@@ -26,7 +26,7 @@ All armor pieces. Set bonuses: [[Sets]].
 | Scavenger Boots | Uncommon | Boots | +24 Health, +15 Defense, +3 Magic Find | FULL SET BONUS Scavenger Magic Find grows with your kills while wearing this set. +10% Coins from mobs. |
 | Vanguard Boots | Uncommon | Boots | +30 Health, +18 Defense, +3 Strength | FULL SET BONUS Vanguard Grants +10% Combat XP. |
 | Woodsman Boots | Uncommon | Boots | +14 Health, +10 Defense, +1 Speed, +6 Woodchopping Fortune, +1 Sweep | FULL SET BONUS Canopy Clear Every log you fell makes nearby leaves decay within a set radius. Player-placed leaves stay. |
-| Bastion Boots | Rare | Boots | +54 Health, +30 Defense, +7 Strength, +3% Crit Damage | TIERED BONUS (2/3/4) Bastion Bosses always drop a Paragon Crest. |
+| Bastion Boots | Rare | Boots | +54 Health, +30 Defense, +7 Strength, +3% Crit Damage | TIERED BONUS (2/3/4) Bastion The Wither and the Ender Dragon always drop a Paragon Crest. |
 | Cultivator Boots | Rare | Boots | +22 Health, +12 Defense, +3 Speed, +12 Farming Fortune | TIERED BONUS (2/3/4) Seedkeeper Harvesting mature crops has a small chance to drop a Verdant Seed. |
 | Deepdelver Boots | Rare | Boots | +24 Health, +22 Defense, +18 Mining Speed, +12 Mining Fortune | TIERED BONUS (2/3/4) Deep Echoes Mining ores has a small chance to drop a Geode Shard. |
 | Druid Boots | Rare | Boots | +30 Health, +12 Defense, +4 Farming Fortune, +1 Health Regen | FULL SET BONUS Grove Blessing Healing wands heal you 50% more. Heals nearby players for 1% of their max Health every 5s. |
@@ -59,7 +59,7 @@ All armor pieces. Set bonuses: [[Sets]].
 | Scavenger Chestplate | Uncommon | Chestplate | +56 Health, +35 Defense, +7 Magic Find | FULL SET BONUS Scavenger Magic Find grows with your kills while wearing this set. +10% Coins from mobs. |
 | Vanguard Chestplate | Uncommon | Chestplate | +70 Health, +42 Defense, +7 Strength | FULL SET BONUS Vanguard Grants +10% Combat XP. |
 | Woodsman Chestplate | Uncommon | Chestplate | +31 Health, +25 Defense, +2 Speed, +14 Woodchopping Fortune, +1 Sweep | FULL SET BONUS Canopy Clear Every log you fell makes nearby leaves decay within a set radius. Player-placed leaves stay. |
-| Bastion Chestplate | Rare | Chestplate | +126 Health, +70 Defense, +18 Strength, +7% Crit Damage | TIERED BONUS (2/3/4) Bastion Bosses always drop a Paragon Crest. |
+| Bastion Chestplate | Rare | Chestplate | +126 Health, +70 Defense, +18 Strength, +7% Crit Damage | TIERED BONUS (2/3/4) Bastion The Wither and the Ender Dragon always drop a Paragon Crest. |
 | Cultivator Chestplate | Rare | Chestplate | +53 Health, +28 Defense, +6 Speed, +28 Farming Fortune | TIERED BONUS (2/3/4) Seedkeeper Harvesting mature crops has a small chance to drop a Verdant Seed. |
 | Deepdelver Chestplate | Rare | Chestplate | +56 Health, +53 Defense, +42 Mining Speed, +28 Mining Fortune | TIERED BONUS (2/3/4) Deep Echoes Mining ores has a small chance to drop a Geode Shard. |
 | Druid Chestplate | Rare | Chestplate | +70 Health, +28 Defense, +11 Farming Fortune, +2 Health Regen | FULL SET BONUS Grove Blessing Healing wands heal you 50% more. Heals nearby players for 1% of their max Health every 5s. |
@@ -92,7 +92,7 @@ All armor pieces. Set bonuses: [[Sets]].
 | Scavenger Helmet | Uncommon | Helmet | +32 Health, +20 Defense, +4 Magic Find | FULL SET BONUS Scavenger Magic Find grows with your kills while wearing this set. +10% Coins from mobs. |
 | Vanguard Helmet | Uncommon | Helmet | +40 Health, +24 Defense, +4 Strength | FULL SET BONUS Vanguard Grants +10% Combat XP. |
 | Woodsman Helmet | Uncommon | Helmet | +18 Health, +14 Defense, +1 Speed, +8 Woodchopping Fortune, +1 Sweep | FULL SET BONUS Canopy Clear Every log you fell makes nearby leaves decay within a set radius. Player-placed leaves stay. |
-| Bastion Helmet | Rare | Helmet | +72 Health, +40 Defense, +10 Strength, +4% Crit Damage | TIERED BONUS (2/3/4) Bastion Bosses always drop a Paragon Crest. |
+| Bastion Helmet | Rare | Helmet | +72 Health, +40 Defense, +10 Strength, +4% Crit Damage | TIERED BONUS (2/3/4) Bastion The Wither and the Ender Dragon always drop a Paragon Crest. |
 | Cultivator Helmet | Rare | Helmet | +30 Health, +16 Defense, +4 Speed, +16 Farming Fortune | TIERED BONUS (2/3/4) Seedkeeper Harvesting mature crops has a small chance to drop a Verdant Seed. |
 | Deepdelver Helmet | Rare | Helmet | +32 Health, +30 Defense, +24 Mining Speed, +16 Mining Fortune | TIERED BONUS (2/3/4) Deep Echoes Mining ores has a small chance to drop a Geode Shard. |
 | Druid Helmet | Rare | Helmet | +40 Health, +16 Defense, +6 Farming Fortune, +1 Health Regen | FULL SET BONUS Grove Blessing Healing wands heal you 50% more. Heals nearby players for 1% of their max Health every 5s. |
@@ -125,7 +125,7 @@ All armor pieces. Set bonuses: [[Sets]].
 | Scavenger Leggings | Uncommon | Leggings | +48 Health, +30 Defense, +6 Magic Find | FULL SET BONUS Scavenger Magic Find grows with your kills while wearing this set. +10% Coins from mobs. |
 | Vanguard Leggings | Uncommon | Leggings | +60 Health, +36 Defense, +6 Strength | FULL SET BONUS Vanguard Grants +10% Combat XP. |
 | Woodsman Leggings | Uncommon | Leggings | +27 Health, +21 Defense, +1 Speed, +12 Woodchopping Fortune, +1 Sweep | FULL SET BONUS Canopy Clear Every log you fell makes nearby leaves decay within a set radius. Player-placed leaves stay. |
-| Bastion Leggings | Rare | Leggings | +108 Health, +60 Defense, +15 Strength, +6% Crit Damage | TIERED BONUS (2/3/4) Bastion Bosses always drop a Paragon Crest. |
+| Bastion Leggings | Rare | Leggings | +108 Health, +60 Defense, +15 Strength, +6% Crit Damage | TIERED BONUS (2/3/4) Bastion The Wither and the Ender Dragon always drop a Paragon Crest. |
 | Cultivator Leggings | Rare | Leggings | +45 Health, +24 Defense, +5 Speed, +24 Farming Fortune | TIERED BONUS (2/3/4) Seedkeeper Harvesting mature crops has a small chance to drop a Verdant Seed. |
 | Deepdelver Leggings | Rare | Leggings | +48 Health, +45 Defense, +36 Mining Speed, +24 Mining Fortune | TIERED BONUS (2/3/4) Deep Echoes Mining ores has a small chance to drop a Geode Shard. |
 | Druid Leggings | Rare | Leggings | +60 Health, +24 Defense, +9 Farming Fortune, +1 Health Regen | FULL SET BONUS Grove Blessing Healing wands heal you 50% more. Heals nearby players for 1% of their max Health every 5s. |

@@ -87,7 +87,7 @@ Refined, compressed and special materials. Explanation: [[Refined and Compressed
 | Geode Shard | Legendary | Mining | Found deep inside ore veins. |
 | Heartwood | Epic | Woodchopping | The living core of an old tree. |
 | Hollow Heart | Legendary | Combat | It still beats, slowly. Dropped by the Hollow Warden in dungeons. |
-| Paragon Crest | Epic | Combat | Taken from a fallen boss. |
+| Paragon Crest | Epic | Combat | Taken from the Wither or the Ender Dragon. They only drop it if you wear Bastion armor. |
 | Refined Acacia Log | Uncommon | Woodchopping | Compressed from 80 Acacia Log. |
 | Refined Armadillo Scute | Uncommon | Mining | Compressed from 40 Armadillo Scutes. |
 | Refined Bamboo | Uncommon | Woodchopping | Compressed from 320 Bamboo. |
